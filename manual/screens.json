@@ -48,7 +48,7 @@
     "childExternalLinks": {
       "website-home": "../home.html"
     },
-    "description": "Up to five heroes. Pick an empty slot to create one, or an existing hero to enter the Gates."
+    "description": "Up to five heroes. Pick an empty slot to create one, or a hero to enter the Gates. 6 Hero Archive (squires from the demo wait here too), 7 About & Links, 8 Help & Options, 9 Exit."
   },
   "gates": {
     "id": "gates",
@@ -74,12 +74,13 @@
     },
     "childDisplayNames": {
       "sanctum": "Enter the Sanctum — <span class='gold-text'>continue studies</span>",
-      "review-gates": "Review Modes"
+      "review-gates": "Review Modes",
+      "tier-skip": "Challenges (1 Weekly, 2 Tier Skip)"
     },
     "childColors": {
       "sanctum": "gold"
     },
-    "description": "Each day your master meets you here. Head in to study, branch to another class, or take the Tier Skip placement test.",
+    "description": "Each day your master meets you here. 5 the Sanctum for daily study and bosses, 6 revision, 7 another course, 8 the challenges. A number in gold is waiting for you.",
     "learnMore": "session"
   },
   "create-username": {
@@ -101,7 +102,7 @@
     "childDisplayNames": {
       "profile-select": "And Enter to cancel"
     },
-    "description": "Name your hero — it shows on your profile and the leaderboards."
+    "description": "Name your hero, in any script: Japanese and Chinese through your input method, Arabic, Persian, Cyrillic. The quick door, 2 Follow Master Luna, skips this: you start as Squire and are asked your name after a win."
   },
   "create-avatar": {
     "id": "create-avatar",
@@ -277,7 +278,7 @@
     },
     "walkthroughThumbnail": "images/selection.png",
     "walkthroughLink": "walkthrough/select.html",
-    "description": "Every installed pack appears here. A regular pack is three sets — Core (the 1,000 essential words) plus Pareto 1 and 2. English Packs are standalone.",
+    "description": "Every installed course appears here, three to a page. A full course is three parts: Core (the first 1,000 words), Pareto 1 and Pareto 2. The course in your interface language is grey. A course with a tier 0 then asks: Do you know the alphabet?",
     "learnMore": "packs"
   },
   "profile-data": {
@@ -286,33 +287,34 @@
     "subheader": "Manage Your Profile",
     "image": "screenshots/common/profile-data.png",
     "parents": [
-      "gates"
+      "sanctum"
     ],
     "children": [
-      "tier-skip",
       "achievements",
       "export-progress",
       "meet-masters",
       "back-sanctum",
-      "back-vault"
+      "back-vault",
+      "delete-profile"
     ],
     "childLabels": {
-      "tier-skip": "5",
       "achievements": "6",
       "export-progress": "7",
       "meet-masters": "8",
       "back-sanctum": "9",
-      "back-vault": "9"
+      "back-vault": "9",
+      "delete-profile": "0"
     },
     "childDisplayNames": {
       "back-sanctum": "Sanctum",
-      "back-vault": "Vault"
+      "back-vault": "Hero Archive"
     },
     "childTargets": {
       "back-sanctum": "sanctum",
       "back-vault": "vault"
     },
-    "descriptionHTML": "Your hero's stats — pack, tier, streak, velocity, trajectory. Toggle frozen/active with <b>7</b>; the other options shift to match."
+    "descriptionHTML": "Your hero's stats — pack, tier, streak, velocity, trajectory. Toggle frozen/active with <b>7</b>; the other options shift to match.",
+    "description": "Your Records: streak, best streak, cards a day and an estimate of the tier's end. 6 achievements, 7 move to the Hero Archive, 8 change master, 0 delete (a Squire also gets 4, Take a name)."
   },
   "sanctum": {
     "id": "sanctum",
@@ -326,18 +328,18 @@
       "know-your-enemy",
       "spaced-repetition",
       "profile-data",
-      "profile-select"
+      "gates"
     ],
     "childLabels": {
       "know-your-enemy": "4",
       "spaced-repetition": "5",
       "profile-data": "6",
-      "profile-select": "9"
+      "gates": "9"
     },
     "childDisplayNames": {
       "spaced-repetition": "Continue Your Studies"
     },
-    "description": "Your desk — where daily study happens. Choose an option below.",
+    "description": "Your desk, where daily study happens: 4 Know Your Enemy, 5 Review Cards, 6 Your Records, 7 Preferences, 9 back to the Gates.",
     "learnMore": "session"
   },
   "know-your-enemy": {
@@ -482,7 +484,7 @@
       "boss-defeat": "sanctum",
       "boss-surrender": "sanctum"
     },
-    "description": "Four steps — easy, easy, hard, hard. Each correct answer advances you; a wrong one drops you back two.",
+    "description": "Four steps: your two strongest words, then your two weakest. Right moves you one step forward. Wrong on step 3 or 4 drops you back two; wrong on step 1 or 2 and you fall.",
     "learnMore": "fight"
   },
   "kye-page2": {
@@ -630,7 +632,7 @@
     "childExternalLinks": {
       "walkthrough-session": "walkthrough/select.html"
     },
-    "description": "Your first task is your streak requirement. Once that is completed, further session options are available.",
+    "description": "The session chooser. 5 completes today's streak: exactly what the day still needs. 3 and 4 are smaller, 6 and 7 larger, 8 cluster training. When the day is done, the Grimoire.",
     "learnMore": "session"
   },
   "grimoire": {
@@ -658,7 +660,7 @@
     "childTargets": {
       "grimoire-session": "spaced-repetition"
     },
-    "description": "A bonus session that pulls tomorrow's cards forward and banks Drive. You clear all available cards in one sitting.",
+    "description": "When today's cards are done, the Sanctum's 5 opens the Grimoire: a bonus session that pulls tomorrow's cards forward and earns a Drive when you finish. Leaving early costs a streak day.",
     "learnMore": "effective"
   },
   "grimoire-rules": {
@@ -699,15 +701,15 @@
     "childLabels": {
       "review-srs": "4",
       "review-ddd": "5",
-      "review-gauntlet": "6",
+      "review-gauntlet": "3",
       "gates": "9"
     },
     "childDisplayNames": {
       "review-srs": "Spaced Repetition Training - Revision",
       "review-ddd": "Der Die Das - Gender for German Nouns",
-      "review-gauntlet": "The Gauntlet - BOSSRUN!!"
+      "review-gauntlet": "The Gauntlet"
     },
-    "description": "Extra practice: spaced-repetition revision for conquered cards, plus the Gauntlet.",
+    "description": "REVISION OPTIONS: 3 the Gauntlet, 4 spaced-repetition revision of beaten cards, 5 to 7 the course's own games, 8 the revision pool. Grey until your first boss falls.",
     "learnMore": "session"
   },
   "review-srs": {
@@ -753,7 +755,7 @@
   "review-gauntlet": {
     "id": "review-gauntlet",
     "title": "The Gauntlet",
-    "subheader": "BOSSRUN!!",
+    "subheader": "Every boss of a finished tier",
     "image": "images/review/bossrun1.png",
     "layout": "slideshow",
     "slideshowImages": [
@@ -769,7 +771,7 @@
     "childLabels": {
       "review-gates": "9"
     },
-    "description": "A relentless BossRun — your best performances stand.",
+    "description": "Every boss of a finished tier, one after another. One fall ends the run; your best runs stand.",
     "learnMore": "fight"
   },
   "tier-skip": {
@@ -794,8 +796,8 @@
   },
   "bossrun-challenge": {
     "id": "bossrun-challenge",
-    "title": "BossRun Challenge",
-    "subheader": "Prepare for Battle",
+    "title": "Tier Skip Challenge",
+    "subheader": "Prepare for battle",
     "image": "screenshots/common/tierskip2.png",
     "parents": [
       "tier-skip"
@@ -809,14 +811,14 @@
       "tier-skip": "9"
     },
     "childDisplayNames": {
-      "bossfight": "Start the Bossfights!!"
+      "bossfight": "Start the fights"
     },
     "description": "Placement battle — clear it to skip the tier.",
     "learnMore": "fight"
   },
   "bossfight": {
     "id": "bossfight",
-    "title": "BossRun",
+    "title": "Tier Skip run",
     "subheader": "Fight!",
     "image": "images/bossfight/23_screenshot.png",
     "layout": "slideshow",
@@ -845,7 +847,7 @@
     "childDisplayNames": {
       "sanctum": "Skip to Sanctum"
     },
-    "description": "Back-to-back fights until the tier's clear — for placement or revision. Right answer steps you forward; wrong steps you back two.",
+    "description": "Every boss of your tier, back to back, with three lives. Win and the tier is yours. Right steps you forward; wrong steps you back two.",
     "learnMore": "fight"
   },
   "achievements": {
@@ -941,7 +943,7 @@
   },
   "export-progress": {
     "id": "export-progress",
-    "title": "Export Progress",
+    "title": "Move to the Hero Archive",
     "image": "screenshots/common/export.png",
     "parents": [
       "profile-data"
@@ -970,7 +972,7 @@
     "disabledTooltips": {
       "8": "Disabled"
     },
-    "description": "Back this hero up to the Vault — restorable any time."
+    "description": "Frees this hero's slot and keeps everything: restore it from the Hero Archive at any time."
   },
   "meet-masters": {
     "id": "meet-masters",
@@ -998,7 +1000,7 @@
       "mm-aquila": "6",
       "profile-data": "9"
     },
-    "description": "You found it — the beta-key screen (the full game, free for life). Pick the master you'd play with.",
+    "description": "Change your master at any time: your cards stay as they are, and today's streak is measured against the new number.",
     "learnMore": "masters"
   },
   "mm-luna": {
@@ -1111,7 +1113,7 @@
   },
   "vault": {
     "id": "vault",
-    "title": "Backup Vault",
+    "title": "Hero Archive",
     "image": "screenshots/common/vault.png",
     "layout": "terminal",
     "parents": [
@@ -1129,11 +1131,11 @@
       "empty-vault": "screenshots/common/vault-empty.png",
       "first-time": "walkthrough/unsorted images/first.png"
     },
-    "description": "Backed-up heroes, kept safe for later restoration."
+    "description": "Heroes put away to free a slot, and squires from the FlashBoss demo, ready to restore or bring in."
   },
   "profile-data-vault": {
     "id": "profile-data-vault",
-    "title": "Profile Data (Vault)",
+    "title": "Profile Data (Hero Archive)",
     "subheader": "Frozen Profile",
     "image": "screenshots/common/profile-data-vault.png",
     "parents": [
@@ -1155,7 +1157,7 @@
     },
     "childDisplayNames": {
       "restore-profile": "Restore Profile",
-      "back-vault": "Vault",
+      "back-vault": "Hero Archive",
       "back-profile-data": "Profile Data"
     },
     "childTargets": {
@@ -1191,7 +1193,7 @@
       "back-vault-del": "vault",
       "back-profile-data-del": "profile-data"
     },
-    "description": "Permanently delete this hero. This can't be undone."
+    "description": "Delete this hero for good: type the word delete to confirm. Enter on an empty line deletes nothing."
   },
   "profile-deleted": {
     "id": "profile-deleted",
@@ -1244,7 +1246,7 @@
       "about-3": "6",
       "profile-select": "9"
     },
-    "description": "In development: French, Italian and Spanish Core; English expansions (roots and terminology packs)."
+    "description": "What is in development next. The website's In development page keeps the current list."
   },
   "about-3": {
     "id": "about-3",
@@ -1267,7 +1269,7 @@
   },
   "about-4": {
     "id": "about-4",
-    "title": "Third-Party Software",
+    "title": "Credits",
     "image": "screenshots/common/about-4.png",
     "parents": [
       "about-3"
@@ -1280,12 +1282,12 @@
       "about-3": "4",
       "profile-select": "9"
     },
-    "description": "Text-to-Speech powered by Piper TTS (MIT License) and eSpeak-ng (GPL v3).\n\nVoice Models: German (Thorsten Mueller, CC0), Polish (Darkman, CC0)."
+    "description": "Text-to-speech by Piper and its voices, each listed with its licence and the voice it was trained from; most FlashBoss voices are trained at home on Mozilla Common Voice. Also eSpeak NG, the sound effects (Freesound, CC0) and the content licences."
   },
   "hints-tips": {
     "id": "hints-tips",
-    "title": "Hints & Tips",
-    "subheader": "Navigation and Appendix",
+    "title": "Help & Options",
+    "subheader": "Lessons, audio cache, Preferences",
     "image": "screenshots/common/hints-tips.png",
     "parents": [
       "profile-select"
@@ -1298,7 +1300,8 @@
       "lesson-pack-select": "1",
       "profile-select": "9"
     },
-    "descriptionHTML": "FlashBoss is a small map. Think of shortcuts as phone numbers — <b>555</b> for your daily session, <b>54</b> for boss fights. 5 forward, 9 back."
+    "descriptionHTML": "FlashBoss is a small map. Think of shortcuts as phone numbers — <b>555</b> for your daily session, <b>54</b> for boss fights. 5 forward, 9 back.",
+    "description": "1 Access All Lessons (tier 0 is there too, as Letters and sounds), 2 Audio Cache Manager, 3 Preferences."
   },
   "lesson-pack-select": {
     "id": "lesson-pack-select",
@@ -1379,7 +1382,7 @@
       "terminal-audio": "images/terminal/FlashBoss audio.png",
       "terminal-workshop": "images/terminal/workshop.png"
     },
-    "description": "Press 9 to exit and you'll land here - your terminal, in the FlashBoss directory. This is where the CLI commands live.",
+    "description": "FlashBoss in a terminal is the second option in Steam's launch chooser. From a command line in the FlashBoss folder, these commands work.",
     "windowsNote": "Windows commands: FlashBoss.exe, FlashBoss.exe audio, FlashBoss.exe workshop"
   },
   "terminal-audio": {
@@ -1418,6 +1421,6 @@
       "entrance": "./FlashBoss",
       "terminal-audio": "./FlashBoss audio"
     },
-    "description": "Standalone tools for language learning. Run independently of the main program.\n\nTools: pronounce (Piper TTS Studio), cards (Card Viewer). More coming soon...\n\nWindows: Use backslash (\\) for paths. Commands take the form FlashBoss.exe workshop."
+    "description": "A standalone tool, run apart from the game.\n\nTools: pronounce (the Piper window; Ctrl+P in the game).\n\nWindows: commands take the form FlashBoss.exe workshop."
   }
 }

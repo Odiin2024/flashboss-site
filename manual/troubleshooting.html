@@ -3,64 +3,52 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Troubleshooting - FlashBoss Manual</title>
+    <title>Troubleshooting - FlashBoss manual</title>
 <link rel="canonical" href="https://odiin2024.github.io/flashboss-site/manual/troubleshooting.html">
     <link rel="stylesheet" href="style.css">
     <link rel="icon" type="image/png" href="../favicon.png"><link rel="apple-touch-icon" href="../apple-touch-icon.png">
 </head>
 <body>
     <div class="container">
-        <a href="index.html" class="back-link">&larr; Back to Manual</a>
+        <a href="index.html" class="back-link">&larr; Back to the manual</a>
 
         <div class="content">
             <h2>Troubleshooting</h2>
 
-            <h3>Windows: Emojis display as boxes or question marks</h3>
-            <p>Install Windows Terminal for proper emoji support:</p>
-            <ol>
-                <li>Open Microsoft Store</li>
-                <li>Search for "Windows Terminal"</li>
-                <li>Click Install</li>
-            </ol>
-            <p>Alternatively, run in PowerShell: <code>winget install Microsoft.WindowsTerminal</code></p>
+            <h3>There is no sound</h3>
+            <p>On a card press <strong>S</strong>, then 5, or press <strong>Ctrl+A</strong>. The same switch is in Preferences (Sanctum 7), 8 Audio and voice. Tier 0's boss fight is by ear and needs it on.</p>
+            <p>If the game says <em>Your sound device did not answer</em>, it carries on without sound. A Bluetooth headset in hands-free mode can cause this: switch the headset to its stereo (A2DP) profile, or use another output, and start the game again.</p>
 
-            <h3>macOS: Colors look wrong or text is invisible</h3>
-            <p>FlashBoss is designed for dark terminal themes. To change your terminal theme:</p>
-            <ol>
-                <li>Open Terminal</li>
-                <li>Go to Terminal &rarr; Settings (or Preferences)</li>
-                <li>Click the Profiles tab</li>
-                <li>Select a dark theme like "Pro" or "Homebrew"</li>
-            </ol>
+            <h3>The voice pauses before it speaks</h3>
+            <p>The game keeps every clip it has spoken, so the second time is instant. To prepare a whole course in advance: list of heroes, 8 Help &amp; Options, <strong>2 Audio Cache Manager</strong>. Choose another voice with <strong>Ctrl+O</strong>.</p>
 
-            <h3>macOS Apple Silicon: Audio not working</h3>
-            <p>Apple Silicon Macs (M1/M2/M3/M4) require Rosetta 2 for the audio engine. Install it by running:</p>
-            <p><code>softwareupdate --install-rosetta</code></p>
-            <p>Then restart FlashBoss.</p>
+            <h3>Every menu is in another language</h3>
+            <p>Press <strong>Ctrl+L</strong> on any screen and choose yours. The language of the card text is separate: Preferences, 7 Language preferences.</p>
 
-            <h3>macOS: "Cannot be opened" or "Unidentified developer"</h3>
-            <p>If installing outside Steam:</p>
-            <ol>
-                <li>Right-click (or Control+click) on FlashBoss</li>
-                <li>Select "Open"</li>
-                <li>Click "Open" in the dialog that appears</li>
-            </ol>
-            <p>Or go to System Settings &rarr; Privacy &amp; Security and click "Open Anyway".</p>
+            <h3>Japanese or Chinese input on Windows</h3>
+            <p>Names can be typed with your input method on, in kana, kanji or hanzi, and menu keys act at once. If menus misbehave with the input method on, <strong>Ctrl+Shift+F9</strong> tries the next of three ways of reading them, and please tell us which works for you. On Mac and Linux, menu keys go by their place on the keyboard, so input methods and AZERTY layouts do not get in their way.</p>
 
-            <h3>Audio plays but sounds wrong</h3>
-            <p>The audio system will automatically fall back to simpler engines if the neural TTS fails. If audio quality is poor, check that all files were downloaded correctly.</p>
+            <h3>The animals are gone, or the frame is small</h3>
+            <p><strong>F8</strong> shows or hides the animals, <strong>F11</strong> is full screen, <strong>F9</strong> puts the frame in the centre or at the left, and <strong>F2</strong> lists every window key. A narrow window hides the animals by itself.</p>
 
-            <h3>Progress not saving</h3>
-            <p>FlashBoss saves automatically. If progress isn't saving:</p>
-            <ul>
-                <li>Make sure you have write permissions in the install directory</li>
-                <li>Check that the <code>local_db</code> folder exists and is writable</li>
-                <li>Don't force-quit the application - exit normally</li>
-            </ul>
+            <h3>My progress is not on my other computer</h3>
+            <p>With Steam Cloud on, heroes follow you. Leave through the game's own 9 <em>Exit</em> on the list of heroes and give Steam a moment before shutting down, so the newest copy travels. If a course says its progress <em>hasn't arrived from Steam Cloud yet</em>, quit, wait a minute and launch again: the game will not start that course empty in the meantime.</p>
+
+            <h3>My hero is gone from the list</h3>
+            <p>It was moved to the Hero Archive. List of heroes, <strong>6 Hero Archive</strong>, the hero's number, then 7 Restore This Profile. Heroes from the demo wait there too.</p>
+
+            <h3>The game closed by itself</h3>
+            <p>9 on the list of heroes is Exit, and it closes the game without asking. Nothing is lost: every card is saved the moment you rate it.</p>
+
+            <h3>The terminal version</h3>
+            <p>Steam's launch chooser offers FlashBoss in a terminal as a second option. It is kept working, but the newer features, such as the Arabic interface, need the Fullscreen display.</p>
+
+            <h3>Something else</h3>
+            <p>Tell us, even about small things: the <a href="../report.html">report form</a>, the Steam community hub, or flashbosscontact@gmail.com.</p>
         </div>
 
         <footer>
-            <p><a href="index.html">Back to Manual</a> | <a href="../index.html">FlashBoss Home</a></p>
+            <p><a href="index.html">Back to the manual</a> | <a href="../index.html">FlashBoss home</a></p>
         </footer>
     </div>
 </body>
