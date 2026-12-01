@@ -1,0 +1,19 @@
+<script>
+// folios, place tabs and the contents list
+const TABS = {start:'Start here', study:'Daily study', fight:'Bosses', extra:'Extras', ref:'Reference'};
+const pages = [...document.querySelectorAll('.page')]; const toc = document.querySelector('.toc'); let lastSec = '';
+pages.forEach((p, i) => {
+  const t = p.dataset.tab;
+  if (t) { const d = document.createElement('div'); d.className = 'tab ' + t; d.innerHTML = '<span>' + TABS[t] + '</span>'; p.appendChild(d); }
+  if (!p.classList.contains('nofolio')) { const f = document.createElement('div'); f.className = 'folio';
+    f.innerHTML = '<span>FLASHBOSS · PLAYER’S MANUAL' + (t ? ' · ' + TABS[t].toUpperCase() : '') + '</span><b>' + (i + 1) + '</b>'; p.appendChild(f); }
+  const h = p.querySelector('h1'); if (h && toc && !p.dataset.notoc) {
+    if (t && t !== lastSec) { const s = document.createElement('li'); s.className = 'sec'; s.style.color = getComputedStyle(p.querySelector('.tab')).backgroundColor; s.textContent = TABS[t]; toc.appendChild(s); lastSec = t; }
+    const li = document.createElement('li'); li.innerHTML = '<span>' + (h.dataset.toc || h.textContent) + '</span><i></i><b>' + (i + 1) + '</b>'; toc.appendChild(li); }
+});
+document.querySelectorAll('span.ref[data-to]').forEach(r => { const t = document.getElementById(r.dataset.to); r.textContent = t ? (pages.indexOf(t.closest('.page')) + 1) : '??'; });
+const bad = []; pages.forEach((p, i) => { const f = p.querySelector('.folio'); if (!f) return; const lim = f.getBoundingClientRect().top - 4; let mx = 0;
+  [...p.children].forEach(c => { if (c.classList.contains('folio') || c.classList.contains('tab')) return; mx = Math.max(mx, c.getBoundingClientRect().bottom); });
+  bad.push((i + 1) + ':' + Math.round((lim - mx) / 3.78)); });
+const o = document.createElement('pre'); o.id = 'ovf'; o.style.display = 'none'; o.textContent = 'ROOM_MM ' + bad.join(' '); document.body.appendChild(o);
+</script></body></html>
