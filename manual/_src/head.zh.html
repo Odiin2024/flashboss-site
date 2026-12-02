@@ -1,0 +1,23 @@
+<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><title>FlashBoss：玩家手册</title><link rel="stylesheet" href="style.css">
+<style>
+/* Simplified Chinese: the Latin faces stay; CJK glyphs come from Noto CJK SC inside the same families */
+@font-face { font-family: "JBM"; src: local("Noto Sans CJK SC Bold"); font-weight: 800; unicode-range: U+2E80-2FFF, U+3000-303F, U+3040-31FF, U+3400-4DBF, U+4E00-9FFF, U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF; }
+@font-face { font-family: "DVM"; src: local("Noto Sans CJK SC"); font-weight: 400; unicode-range: U+2E80-2FFF, U+3000-303F, U+3040-31FF, U+3400-4DBF, U+4E00-9FFF, U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF; }
+@font-face { font-family: "DVM"; src: local("Noto Sans CJK SC Bold"); font-weight: 700; unicode-range: U+2E80-2FFF, U+3000-303F, U+3040-31FF, U+3400-4DBF, U+4E00-9FFF, U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF; }
+@font-face { font-family: "Hand"; src: local("Noto Sans CJK SC"); unicode-range: U+2E80-2FFF, U+3000-303F, U+3040-31FF, U+3400-4DBF, U+4E00-9FFF, U+F900-FAFF, U+FE30-FE4F, U+FF00-FFEF; }
+body { font-family: "Noto Serif", "Noto Serif CJK SC", serif; }
+h1, h2, h3, h4 { font-family: "JBM", "Noto Sans CJK SC", sans-serif; }
+em { font-style: normal; }
+.tab span { transform: none; writing-mode: vertical-rl; letter-spacing: .3em; font-size: 8pt; }
+</style>
+<script>
+// tail.html writes the tabs, folios and contents sections in English; give them their Chinese words
+document.addEventListener('DOMContentLoaded', () => {
+  const W = {'Start here':'从这里开始', 'Daily study':'每日学习', 'Bosses':'头目', 'Extras':'附加内容', 'Reference':'参考'};
+  document.querySelectorAll('.tab span, .toc li.sec').forEach(e => { if (W[e.textContent]) e.textContent = W[e.textContent]; });
+  document.querySelectorAll('.folio span').forEach(e => {
+    let t = e.textContent.replace('FLASHBOSS · PLAYER’S MANUAL', 'FLASHBOSS · 玩家手册');
+    for (const k in W) t = t.replace(' · ' + k.toUpperCase(), ' · ' + W[k]);
+    e.textContent = t; });
+});
+</script></head><body>

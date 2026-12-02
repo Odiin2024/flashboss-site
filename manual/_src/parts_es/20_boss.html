@@ -1,0 +1,90 @@
+<section class="page" data-tab="fight">
+ <div class="kicker">Jefes · cómo avanzas</div><h1 id="boss">Conoce a tu enemigo</h1>
+ <p class="lead">Las palabras vienen en grupos de una docena, más o menos. Cada grupo tiene un jefe. Vence al jefe y el grupo queda terminado para siempre.</p>
+ <div class="cols w64"><div>
+  <p>Desde el Santuario, <kbd>4</kbd> abre <em class="t">CONOCE A TU ENEMIGO</em>: los grupos del nivel en que estás, cada uno con una barra y un estado.</p>
+  <table class="small">
+   <tr><td class="k">👾 <em class="t">ENTRENAMIENTO</em></td><td>Aún aprendes estas palabras. La barra se llena: sólida para las dominadas, tenue para las ya vistas.</td></tr>
+   <tr><td class="k">👹 <em class="t">¡A LUCHAR!</em></td><td>Cuatro quintos de las palabras dominadas. El jefe te espera.</td></tr>
+   <tr><td class="k">🏆 <em class="t">JEFE VENCIDO</em></td><td>Hecho. Estas palabras dejaron tus tarjetas diarias.</td></tr>
+  </table>
+  <p class="small">El número de una fila abre ese grupo. <kbd>&larr;</kbd> <kbd>&rarr;</kbd> pasan la página si hay más de ocho grupos. <kbd class="back">9</kbd> vuelve al Santuario.</p>
+  <div class="note"><b class="h">No hace falta venir aquí</b><p class="small">Las barras se llenan solo con el estudio diario. Asómate si quieres ver cuánto falta: una barra necesita dieciséis de sus veinte celdas sólidas.</p></div>
+ </div><div>
+  <figure><div class="crop frame"><img src="../shots/B/20_kye_list_mixed_bars.png"></div><figcaption>Tres jefes listos, un grupo a medio aprender, cuatro sin tocar.</figcaption></figure>
+ </div></div>
+ <h2 style="margin-top:3mm">Dentro de un grupo</h2>
+ <div class="cols w46"><div>
+  <figure><div class="crop frame"><img src="../shots/B/21_wordlist_mixed_status.png"></div><figcaption>La lista de palabras de un grupo, las más débiles primero.</figcaption></figure>
+ </div><div>
+  <p>Un grupo en entrenamiento abre en su <strong>lista de palabras</strong>. Cada palabra lleva <em class="t">↘ Débil</em>, <em class="t">↗ Fuerte</em> (8 días o más) o <em class="t">★ Dominada</em> (13 días o más).</p>
+  <table class="small">
+   <tr><td class="k"><kbd>8</kbd></td><td>Alterna entre las palabras y sus significados.</td></tr>
+   <tr><td class="k"><kbd>4</kbd> <kbd>6</kbd></td><td>Página anterior y siguiente de la lista.</td></tr>
+   <tr><td class="k"><kbd class="go">5</kbd></td><td><strong>¡Luchar!</strong> Solo aparece cuando el jefe está listo.</td></tr>
+   <tr><td class="k"><kbd class="back">9</kbd></td><td>Vuelve a la lista de grupos.</td></tr>
+  </table>
+  <p>Un grupo listo abre en <em class="t">¡COMBATE LISTO!</em>: <kbd>4</kbd> para ver antes la lista, <kbd class="go">5</kbd> para empezar la batalla. Ahí tus cuatro palabras más débiles aparecen como <em class="t">C E N S U R A D O</em>. El jefe te preguntará por ellas.</p>
+  <div class="lost"><b class="h">5 empieza el combate al instante</b><p class="small">No hay otro «¿seguro?». Si solo querías mirar, presiona <kbd>4</kbd> y sal de la lista con <kbd class="back">9</kbd>.</p></div>
+ </div></div>
+</section>
+
+<section class="page" data-tab="fight">
+ <div class="kicker">Jefes</div><h1 id="fight">El combate</h1>
+ <p class="lead">Un combate contra un jefe es un examen corto sobre una cornisa estrecha. Ves un significado y ocho palabras. Cuatro aciertos seguidos lo ganan.</p>
+ <div class="cols w46"><div>
+  <figure><div class="crop frame"><img src="../shots/B/10_boss_question_pos3.png"></div><figcaption>Dos aciertos. El búho está en el escalón 3, el jefe en el 4.</figcaption></figure>
+ </div><div>
+  <p>El recuadro de arriba da el significado y una frase que lo usa. Presiona el número de la palabra que corresponde, de <kbd>1</kbd> a <kbd>8</kbd>. No hay reloj: tómate tu tiempo.</p>
+  <div class="ledge">
+   <div class="st r"><b>1</b><span>fallo = caída</span></div><div class="st r"><b>2</b><span>fallo = caída</span></div><div class="st a"><b>3</b><span>fallo = al 1</span></div><div class="st a"><b>4</b><span>fallo = al 2</span></div><div class="st w"><b>⚔</b><span>victoria</span></div>
+  </div>
+  <ul class="small">
+   <li><strong>Acierto:</strong> un escalón adelante. Acertar en el escalón 4 es el golpe mortal.</li>
+   <li><strong>Fallo en el escalón 3 o 4:</strong> dos escalones atrás, y se repite la misma palabra.</li>
+   <li><strong>Fallo en el escalón 1 o 2:</strong> no hay adónde retroceder. Caes, y pierdes el combate.</li>
+   <li>Los escalones 1 y 2 preguntan tus palabras <strong>más fuertes</strong> del grupo; el 3 y el 4, las <strong>más débiles</strong>.</li>
+  </ul>
+  <p class="small">No hay una página aparte para acierto y fallo. La pregunta siguiente aparece con una línea bajo la cornisa, <em class="t">¡Correcto! Avanzando...</em> o <em class="t">¡Error! ¡Uno más y caes!</em>, y tu maestro muestra una marca o una cruz.</p>
+ </div></div>
+ <div class="cols" style="margin-top:2mm"><div>
+  <h2 style="margin-top:0">Si ganas</h2>
+  <p><em class="t">V I C T O R I A</em>, luego <em class="t">¡JEFE DERROTADO!</em> con las ocho palabras más difíciles, que ya no volverás a ver. <kbd>Enter</kbd> te devuelve al Santuario.</p>
+  <ul class="small">
+   <li>Cada palabra del grupo queda dominada para siempre y sale de tus tarjetas diarias.</li>
+   <li>Todas cuentan como repasadas hoy, así que una victoria puede completar tu día por sí sola.</li>
+   <li>Las palabras pasan al repaso (página <span class="ref" data-to="extras"></span>), donde puedes mantenerlas frescas.</li>
+  </ul>
+  <figure style="margin-top:3mm"><div class="crop frame" style="aspect-ratio:884/520"><img src="../shots/B/14_victory_page2_boss_defeated.png" style="top:-4%"></div></figure>
+ </div><div>
+  <h2 style="margin-top:0">Si caes</h2>
+  <p><em class="t">¡GANA EL JEFE! EL JEFE TE VENCIÓ</em>. La palabra que fallaste se muestra en rojo. <kbd>Enter</kbd> te devuelve al Santuario.</p>
+  <ul class="small">
+   <li>Ese jefe queda bloqueado hasta mañana. Los demás jefes listos se pueden enfrentar hoy.</li>
+   <li>Tus tarjetas no cambian. Una derrota no cuesta progreso.</li>
+   <li>El estudio sigue como siempre. La palabra fallada merece una mirada en la lista de palabras.</li>
+  </ul>
+  <div class="lost"><b class="h">9 en un combate es una retirada</b><p class="small"><kbd class="back">9</kbd> durante una pregunta abre <em class="t">¿HUYENDO, EH?</em>. Ahí, <kbd class="go">5</kbd> vuelve al combate y un segundo <kbd class="back">9</kbd> se rinde. Una retirada cuenta igual que una caída: el jefe queda bloqueado hasta mañana. Si presionaste 9 sin querer, presiona 5.</p></div>
+ </div></div>
+</section>
+
+<section class="page" data-tab="fight">
+ <div class="kicker">Jefes</div><h1 id="tiers">Niveles: el camino largo</h1>
+ <p class="lead">Los grupos se apilan en niveles. Un curso completo son quince niveles y 3.000 palabras: Core son los niveles 1 a 5, Pareto 1 los niveles 6 a 10, Pareto 2 los niveles 11 a 15.</p>
+ <div class="cols"><div>
+  <h2 style="margin-top:0">El primer día de un nivel</h2>
+  <p>La primera vez que presionas <kbd class="go">5</kbd> en el Santuario en un nivel nuevo, el juego reparte el nivel entero: un desfile de nombres de grupos, luego <em class="t">NIVEL 2 IMPORTACIÓN COMPLETA</em> y luego una página de consejos. Pásalas con <kbd>Enter</kbd>. En la página de importación un dígito te deja echar antes un vistazo a un grupo.</p>
+  <p>Ese primer día es el <strong>Día de Cimientos</strong>. Tu maestro permite hasta el triple de tarjetas de lo normal, para que el nivel arranque con impulso. Para tu racha solo necesitas el número de siempre. Si terminas todas las tarjetas que ofrece el día, el juego te declara <strong>ÉPICO</strong>, su mayor honor diario.</p>
+  <h2>Superar un nivel</h2>
+  <p>Cuando cae el último jefe de un nivel ves <em class="t">¡NIVEL 1 CONQUISTADO!</em>. El Día de Cimientos del nivel siguiente empieza mañana. Por lo que queda de hoy, <kbd class="go">5</kbd> en el Santuario lleva al repaso.</p>
+  <p class="small">Las palabras nuevas llegan siempre en orden, unas pocas al día, grupo a grupo. Vencer a un jefe no desbloquea tarjetas nuevas: todas las del nivel se repartieron el primer día, y tu estudio diario ya las está trabajando.</p>
+ </div><div>
+  <figure><div class="crop frame"><img src="../shots/B/31_tier_victory_page.png"></div><figcaption>Cae un nivel. Descansa, o repasa, hasta mañana.</figcaption></figure>
+ </div></div>
+ <div class="cols" style="margin-top:1mm"><div>
+  <h3>¿Ya sabes algo del idioma?</h3>
+  <p class="small">No tienes que empezar por la primera palabra. El <strong>salto de nivel</strong> te deja enfrentar a todos los jefes de un nivel de una vez y, si ganas, saltarlo (página <span class="ref" data-to="extras2"></span>). O viaja directamente: desde el Santuario, <kbd>7</kbd> Preferencias, luego <kbd>4</kbd> <em class="t">Elegir tu nivel</em>. Escribe el número del nivel y presiona <kbd>Enter</kbd>. El nivel que dejas descansa, sin borrar nada, hasta que vuelvas.</p>
+ </div><div>
+  <div class="lost" style="margin-top:4mm"><b class="h">Una pantalla donde 9 no es «volver»</b><p class="small">En <em class="t">ELIGE TU NIVEL</em> los dígitos son números de nivel, así que 9 significa nivel 9. Sal de esa pantalla con <kbd>Enter</kbd> en una línea vacía. Y <kbd>0</kbd> ahí reinicia un nivel, lo que borra: antes te pide escribir el nombre de tu héroe.</p></div>
+ </div></div>
+</section>

@@ -1,0 +1,52 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><title>FlashBoss: دليل اللعب</title><link rel="stylesheet" href="style.css">
+<style>
+/* (the space U+0020 is left out so that Arabic words are not set with monospaced gaps)
+   DejaVu Sans Mono carries its own (monospaced) Arabic; use it for Latin and symbols only, Arabic goes to Noto */
+@font-face { font-family: "DVML"; src: url("fonts/DejaVuSansMono.ttf"); font-weight: 400; unicode-range: U+0021-05FF, U+1E00-1FFF, U+2000-2BFF; }
+@font-face { font-family: "DVML"; src: url("fonts/DejaVuSansMono-Bold.ttf"); font-weight: 700; unicode-range: U+0021-05FF, U+1E00-1FFF, U+2000-2BFF; }
+@font-face { font-family: "JBML"; src: url("fonts/JetBrainsMono-ExtraBold.ttf"); font-weight: 800; unicode-range: U+0021-05FF, U+2000-2BFF; }
+/* Arabic: Naskh for reading, Sans Arabic for headings and labels; the Latin faces stay first so keys and digits keep their look */
+body { font-family: "Noto Naskh Arabic", "Noto Serif", serif; }
+h1, h2, h3, h4 { font-family: "JBML", "Noto Sans Arabic", sans-serif; font-weight: 700; letter-spacing: 0; line-height: 1.3; }
+.kicker, .note b.h, .lost b.h, th, .toc li.sec, .tag, .folio, .toc li b, em.t, .map .kid b, .map .kid em, .map .hub i, .ledge span, .numpad span {
+  font-family: "DVML", "Noto Sans Arabic", sans-serif; letter-spacing: 0; }
+.map .hub b, .tab span, .rung, .ledge b, .numpad b, .steps > li::before, .pin, .pinl, .strip .n { font-family: "JBML", "Noto Sans Arabic", sans-serif; letter-spacing: 0; }
+figcaption, .chalk, .strip .cap { font-family: "Hand", "Noto Naskh Arabic", serif; }
+kbd { font-family: "DVML", "Noto Sans Arabic", monospace; }
+/* Arabic letters must join: no tracking on Arabic text, even where an inline style asks for it */
+.page [style*="letter-spacing"]:not([style*="JBM"]) { letter-spacing: 0 !important; padding-left: 0 !important; }
+.page [style*="font-family:DVM"] { font-family: "DVML", "Noto Sans Arabic", sans-serif !important; }
+.page [style*="font-family:Hand"] { font-family: "Hand", "Noto Naskh Arabic", serif !important; }
+/* right to left: mirror the side-specific rules of style.css */
+th { text-align: right; }
+ul, ol { padding-left: 0; padding-right: 5.2mm; }
+.steps { padding: 0; }
+.steps > li { padding-left: 0; padding-right: 9.5mm; }
+.steps > li::before { left: auto; right: 0; }
+.note { border-left: 0; border-right: 2.4pt solid var(--amber-l); border-radius: 1.6mm 0 0 1.6mm; }
+.lost { border-left: 0; border-right: 2.4pt solid var(--red); border-radius: 1.6mm 0 0 1.6mm; }
+.pinl { margin-right: 0; margin-left: 1mm; }
+.strip .n { margin-right: 0; margin-left: 1mm; }
+.sw { margin-right: 0; margin-left: 1mm; }
+.tab { right: auto; left: 0; }
+.tab span { transform: rotate(-90deg); }
+.map .kids { margin: 0 4mm 0 0; border-left: 0; border-right: 1.4pt solid #b9b1c9; }
+.map .kid { margin: 0 4mm 2mm 0; }
+.map .kid::before { left: auto; right: -4.2mm; }
+/* the number pad is a picture of real keys: keep its physical order */
+.chalk[style*="margin-left:3mm"] { margin-right: 3mm; }
+.numpad { direction: ltr; }
+.numpad span { direction: rtl; text-align: left; }
+</style>
+<script>
+// Labels that tail.html writes in English (place tabs, folios, contents sections): give them in Arabic once the page is built.
+document.addEventListener('DOMContentLoaded', () => {
+  const T = {'Start here': 'البداية', 'Daily study': 'الدراسة اليومية', 'Bosses': 'الزعماء', 'Extras': 'إضافات', 'Reference': 'مرجع'};
+  document.querySelectorAll('.tab span, .toc li.sec').forEach(e => { if (T[e.textContent]) e.textContent = T[e.textContent]; });
+  document.querySelectorAll('.folio span').forEach(e => {
+    let s = e.textContent.replace('FLASHBOSS · PLAYER’S MANUAL', 'FLASHBOSS · دليل اللعب');
+    for (const [en, ar] of Object.entries(T)) s = s.replace(' · ' + en.toUpperCase(), ' · ' + ar);
+    e.textContent = s; });
+});
+</script>
+</head><body>

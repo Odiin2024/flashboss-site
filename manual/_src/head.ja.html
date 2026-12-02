@@ -1,0 +1,28 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><title>FlashBoss：プレイヤーズマニュアル</title><link rel="stylesheet" href="style.css">
+<style>
+body { font-family: "Noto Serif", "Noto Serif CJK JP", serif; line-break: strict; }
+h1, h2, h3, h4, .map .hub b, .rung, .ledge b, .numpad b, .tab span { font-family: "JBM", "Noto Sans CJK JP", sans-serif; }
+h1 { letter-spacing: 0; }
+em.t, kbd, th, .kicker, .folio, .note b.h, .lost b.h, .toc li.sec, .toc li b, .tag, .numpad span, .ledge span, .map .hub i, .map .kid b, .map .kid em { font-family: "DVM", "Noto Sans CJK JP", sans-serif; }
+figcaption, .chalk, .strip .cap { font-family: "Hand", "Noto Sans CJK JP", sans-serif; }
+.kicker { letter-spacing: .12em; }
+.note b.h, .lost b.h { letter-spacing: .08em; }
+th { letter-spacing: .04em; }
+.toc li.sec { letter-spacing: .1em; }
+.tab span { transform: none; writing-mode: vertical-rl; letter-spacing: .2em; font-size: 8pt; }
+[style*="font-family:Hand"] { font-family: "Hand", "Noto Sans CJK JP", sans-serif !important; }
+[style*="font-family:DVM"] { font-family: "DVM", "Noto Sans CJK JP", sans-serif !important; }
+[style*="font-family:JBM"] { font-family: "JBM", "Noto Sans CJK JP", sans-serif !important; }
+</style>
+<script>
+// Japanese labels for the place tabs, folios and contents sections that tail.html writes in English.
+document.addEventListener('DOMContentLoaded', () => {
+  const J = {'Start here':'はじめに', 'Daily study':'毎日の学習', 'Bosses':'ボス', 'Extras':'おまけ', 'Reference':'資料'};
+  const U = {}; Object.keys(J).forEach(k => U[k.toUpperCase()] = J[k]);
+  document.querySelectorAll('.tab span, .toc li.sec').forEach(e => { if (J[e.textContent]) e.textContent = J[e.textContent]; });
+  document.querySelectorAll('.folio span').forEach(e => {
+    const parts = e.textContent.split(' · '); parts[1] = 'プレイヤーズマニュアル'; if (parts[2] && U[parts[2]]) parts[2] = U[parts[2]];
+    e.textContent = parts.join(' · '); });
+});
+</script>
+</head><body>

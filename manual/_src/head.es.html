@@ -1,0 +1,14 @@
+<!doctype html><html lang="es"><head><meta charset="utf-8"><title>FlashBoss: manual del jugador</title><link rel="stylesheet" href="style.css">
+<script>
+// Spanish section tabs, folios and contents headings (tail.html writes them in English).
+document.addEventListener('DOMContentLoaded', () => {
+  const T = {start:'Empieza aquí', study:'Estudio diario', fight:'Jefes', extra:'Extras', ref:'Referencia'};
+  const E = {'Start here':T.start, 'Daily study':T.study, 'Bosses':T.fight, 'Extras':T.extra, 'Reference':T.ref};
+  document.querySelectorAll('.page').forEach(p => {
+    const t = p.dataset.tab;
+    const tb = p.querySelector('.tab span'); if (tb && t) tb.textContent = T[t];
+    const f = p.querySelector('.folio span'); if (f) f.textContent = 'FLASHBOSS · MANUAL DEL JUGADOR' + (t ? ' · ' + T[t].toUpperCase() : '');
+  });
+  document.querySelectorAll('.toc li.sec').forEach(li => { if (E[li.textContent]) li.textContent = E[li.textContent]; });
+});
+</script></head><body>

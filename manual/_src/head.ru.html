@@ -1,0 +1,13 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><title>FlashBoss: руководство игрока</title><link rel="stylesheet" href="style.css">
+<script>
+// Russian labels for the side tabs, folios and contents sections that tail.html writes in English.
+document.addEventListener('DOMContentLoaded', () => {
+  const T = {'Start here':'С чего начать', 'Daily study':'Ежедневная учёба', 'Bosses':'Боссы', 'Extras':'Дополнительно', 'Reference':'Справочник'};
+  const U = Object.fromEntries(Object.entries(T).map(([k, v]) => [k.toUpperCase(), v.toUpperCase()]));
+  document.querySelectorAll('.tab span, .toc li.sec').forEach(e => { if (T[e.textContent]) e.textContent = T[e.textContent]; });
+  document.querySelectorAll('.folio span').forEach(e => {
+    let s = e.textContent.replace('FLASHBOSS · PLAYER’S MANUAL', 'FLASHBOSS · РУКОВОДСТВО ИГРОКА');
+    for (const k in U) s = s.replace(' · ' + k, ' · ' + U[k]);
+    e.textContent = s; });
+});
+</script></head><body>
