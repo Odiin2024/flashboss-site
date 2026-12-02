@@ -1,275 +1,287 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Report an Issue - FlashBoss</title>
-    <meta name="description" content="Report flashcard errors, typos, or audio issues in FlashBoss.">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Report a Problem | FlashBoss</title>
+<meta name="description" content="Report a wrong card or a game bug in FlashBoss: a short form, no account needed. Or write to flashbosscontact@gmail.com or the Steam discussion board.">
+<link rel="canonical" href="https://odiin2024.github.io/flashboss-site/report.html">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   FlashBoss — report.html (rebuilt 2026-12-02).
 
-    <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
+   Reports still land in the owner's Google Form "FlashBoss Card
+   Report" (the form and its sheet are unchanged; scripts/
+   pull_corrections.py reads the sheet). This page collects the
+   triage fields the form lacks, then opens the form PREFILLED in a
+   new tab: the player checks it and presses Submit there. Nothing
+   is sent from this page itself. The same text can go by email
+   instead (mailto), and the Steam board is offered for screenshots.
 
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-            background: url('manual/images/fog.jpeg') center center / cover no-repeat fixed;
-            background-color: #0a0a19;
-            position: relative;
-        }
+   Form entry ids (from the live form, 2026-12-02):
+     34372997   Card / Word            (short text, required)
+     1334969639 Issue Type             (dropdown, required; options below)
+     467984141  What's wrong?          (paragraph, required)
+     2040860959 Suggested corrections  (paragraph, optional)
+     500146803  Email (for follow-up)  (short text, optional)
+   If the form's questions change, update FORM below.
+   Palette and type follow voices.html.
+   ============================================================ */
+:root{
+  --mono:'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --bg:#100d08; --panel:#16120b; --ink:#ecdcb6; --dim:#b3a075; --faint:#7a6c4d;
+  --accent:#e0a93f; --line:#3a3120; --rule:#2a2417;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+body{font-family:var(--mono); background:var(--bg); color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased;}
+.overlay{position:fixed; inset:0; pointer-events:none; z-index:9999;
+  background:repeating-linear-gradient(to bottom,rgba(0,0,0,0) 0 2px,rgba(0,0,0,.04) 3px,rgba(0,0,0,0) 4px); mix-blend-mode:multiply;}
+.wrap{max-width:760px; margin:0 auto; padding:0 24px;}
+a{color:var(--accent);}
+nav{padding:18px 24px; font-size:13px; letter-spacing:.04em; border-bottom:1px solid var(--line); background:var(--bg); position:relative; z-index:3;}
 
-        body::before {
-            content: '';
-            position: fixed;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: rgba(255, 255, 255, 0.4);
-            pointer-events: none;
-            z-index: 0;
-            color: #f0e6d3;
-            min-height: 100vh;
-            line-height: 1.6;
-        }
+.hero{padding:56px 0 8px;}
+.crumb{font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--accent);}
+h1{font-size:clamp(32px,7vw,56px); margin:12px 0 0; font-weight:800; letter-spacing:-.01em; line-height:1.15;}
+.lede{font-size:clamp(14px,2vw,16px); max-width:60ch; margin:16px 0 0; color:var(--dim);}
+.updated{font-size:11px; letter-spacing:.1em; text-transform:uppercase; color:var(--faint); margin-top:14px;}
 
-        .container {
-            position: relative;
-            z-index: 1;
-            max-width: 800px;
-            margin: 0 auto;
-            padding: 2rem 1.5rem 4rem;
-        }
+form{margin-top:34px; display:grid; gap:18px;}
+fieldset{border:0; display:grid; gap:18px;}
+fieldset[hidden]{display:none;}
+.kind{display:flex; gap:10px; flex-wrap:wrap;}
+.kind label{flex:1 1 220px; display:flex; gap:10px; align-items:flex-start; padding:14px 16px; background:var(--panel); border:1px solid var(--line); cursor:pointer; font-size:14px;}
+.kind label:has(input:checked){border-color:var(--accent);}
+.kind input{accent-color:var(--accent); margin-top:5px;}
+.kind small{display:block; color:var(--faint); font-size:12px;}
+.row{display:grid; grid-template-columns:1fr 1fr; gap:14px 18px;}
+@media(max-width:600px){ .row{grid-template-columns:1fr;} }
+.f{display:grid; gap:6px; min-width:0;}
+.f > span{font-size:12px; letter-spacing:.08em; text-transform:uppercase; color:var(--dim);}
+.f > span i{font-style:normal; text-transform:none; letter-spacing:0; color:var(--faint);}
+input[type=text], input[type=email], input[type=date], select, textarea{
+  width:100%; font:14px/1.5 var(--mono); color:var(--ink); background:var(--panel); border:1px solid var(--line); padding:10px 12px; border-radius:0;}
+textarea{min-height:96px; resize:vertical;}
+input:focus, select:focus, textarea:focus{outline:none; border-color:var(--accent);}
+select{appearance:none; background-image:linear-gradient(45deg,transparent 50%,var(--dim) 50%),linear-gradient(135deg,var(--dim) 50%,transparent 50%);
+  background-position:calc(100% - 17px) 55%, calc(100% - 12px) 55%; background-size:5px 5px; background-repeat:no-repeat; padding-right:32px;}
+.hint{border-left:2px solid var(--accent); padding:10px 0 10px 16px; color:var(--dim); font-size:13px;}
+.hint b{color:var(--ink);}
+.kbd{border:1px solid var(--line); padding:1px 6px; font-size:12px; color:var(--ink); background:var(--bg);}
 
-        /* Header */
-        .header {
-            text-align: center;
-            margin-bottom: 2rem;
-            padding-bottom: 1.5rem;
-            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
-        }
+.doors{display:flex; gap:14px; flex-wrap:wrap; margin-top:4px;}
+.btn{display:inline-block; font:700 14px var(--mono); letter-spacing:.06em; color:#15120c; background:var(--accent); padding:14px 24px; text-decoration:none; border:0; cursor:pointer;
+  box-shadow:6px 6px 0 color-mix(in oklab, var(--accent), #000 62%); transition:transform .12s ease, box-shadow .12s ease;}
+.btn:hover{transform:translate(-2px,-2px); box-shadow:8px 8px 0 color-mix(in oklab, var(--accent), #000 62%);}
+.btn.ghost{color:var(--accent); background:transparent; border:1px solid var(--accent); box-shadow:none; padding:13px 23px;}
+.btn.ghost:hover{color:var(--ink); border-color:var(--ink); box-shadow:none;}
+.msg{font-size:13px; color:var(--accent); min-height:1.6em;}
+.small{font-size:12.5px; color:var(--faint);}
 
-        .header h1 {
-            font-family: 'Fredoka', sans-serif;
-            font-size: 2.5rem;
-            font-weight: 700;
-            color: #ff66ff;
-            margin-bottom: 0.5rem;
-        }
+.other{margin-top:44px; padding-top:22px; border-top:1px solid var(--line);}
+.other h2{font-size:18px; font-weight:800; margin-bottom:10px;}
+.other ul{list-style:none; display:grid; gap:8px; font-size:14px; color:var(--dim);}
+.other li b{color:var(--ink);}
 
-        .header .tagline {
-            font-size: 1.1rem;
-            color: rgba(255, 255, 255, 0.7);
-        }
-
-        /* Intro */
-        .intro {
-            background: rgba(255, 255, 255, 0.05);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 8px;
-            padding: 1.5rem;
-            margin-bottom: 2rem;
-            text-align: center;
-        }
-
-        .intro p {
-            color: rgba(255, 255, 255, 0.9);
-            margin-bottom: 0.5rem;
-        }
-
-        .intro p:last-child {
-            margin-bottom: 0;
-            color: rgba(255, 255, 255, 0.6);
-            font-size: 0.9rem;
-        }
-
-        /* Form embed */
-        .form-section {
-            background: rgba(0, 0, 0, 0.3);
-            border: 1px solid rgba(126, 200, 255, 0.3);
-            border-radius: 8px;
-            padding: 1.5rem;
-            margin-bottom: 2rem;
-        }
-
-        .form-section h2 {
-            font-size: 1.2rem;
-            font-weight: 600;
-            color: #7ec8ff;
-            margin-bottom: 1rem;
-            text-align: center;
-        }
-
-        .form-embed {
-            background: #fff;
-            border-radius: 6px;
-            overflow: hidden;
-        }
-
-        .form-embed iframe {
-            width: 100%;
-            height: 400px;
-            border: none;
-            display: block;
-        }
-
-        .form-fallback {
-            text-align: center;
-            margin-top: 1rem;
-            font-size: 0.9rem;
-            color: rgba(255, 255, 255, 0.6);
-        }
-
-        .form-fallback a {
-            color: #7ec8ff;
-        }
-
-        /* Field guide */
-        .field-guide {
-            margin-top: 1.5rem;
-            padding-top: 1.5rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-        }
-
-        .field-guide h3 {
-            font-size: 1rem;
-            color: #ff66ff;
-            margin-bottom: 1rem;
-            text-align: center;
-        }
-
-        .field-guide dl {
-            display: grid;
-            grid-template-columns: auto 1fr;
-            gap: 0.5rem 1.5rem;
-        }
-
-        .field-guide dt {
-            color: #7ec8ff;
-            font-weight: 600;
-        }
-
-        .field-guide dd {
-            color: rgba(255, 255, 255, 0.7);
-            margin: 0;
-        }
-
-        /* Links */
-        a {
-            color: #7ec8ff;
-            text-decoration: none;
-        }
-
-        a:hover {
-            color: #ffffff;
-        }
-
-        /* Footer */
-        .footer {
-            margin-top: 2rem;
-            padding-top: 2rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.1);
-            text-align: center;
-        }
-
-        .footer-links {
-            display: flex;
-            justify-content: center;
-            gap: 1.5rem;
-            flex-wrap: wrap;
-        }
-
-        .footer-links a {
-            font-size: 0.9rem;
-            color: rgba(255, 255, 255, 0.6);
-        }
-
-        .footer-links a:hover {
-            color: #ffffff;
-        }
-
-        /* Responsive */
-        @media (min-width: 768px) {
-            .header h1 {
-                font-size: 3rem;
-            }
-        }
-
-        @media (max-width: 500px) {
-            .field-guide dl {
-                grid-template-columns: 1fr;
-            }
-
-            .field-guide dt {
-                margin-top: 0.75rem;
-            }
-
-            .field-guide dt:first-child {
-                margin-top: 0;
-            }
-        }
-    :where(a){color:inherit; text-decoration-color:currentColor;}  /* unstyled links inherit the text colour instead of browser blue (~2:1 on this background); zero specificity, so any page rule wins */
+footer{border-top:1px solid var(--line); padding:28px 24px; margin-top:56px; text-align:center; font-size:12px; color:var(--faint); letter-spacing:.04em;}
+footer a{color:var(--dim); text-decoration:none;} footer a:hover{color:var(--ink);}
+footer .div{opacity:.4; margin:0 8px;}
 </style>
+<!-- FBNAV:start (scripts/stamp_nav.py — edit there, not here) -->
+<style>
+nav.fbnav{display:flex; align-items:center; gap:10px 22px; flex-wrap:wrap;}
+nav.fbnav .fb-logo{color:inherit; text-decoration:none; font-weight:800; letter-spacing:.18em;}
+nav.fbnav .fb-crumbs{display:flex; align-items:baseline; flex-wrap:wrap; gap:0; font-size:13px; letter-spacing:.04em;}
+nav.fbnav .fb-crumbs a:not(.fb-logo){color:inherit; text-decoration:none; opacity:.72;}
+nav.fbnav .fb-crumbs a:not(.fb-logo):hover{opacity:1;}
+nav.fbnav .fb-pipe{opacity:.4; margin:0 10px;}
+nav.fbnav .fb-sep{opacity:.45; margin:0 .5em;}
+nav.fbnav .fb-here{opacity:1;}
+nav.fbnav .fb-links{display:flex; align-items:center; gap:8px 20px; flex-wrap:wrap; margin-left:auto;}
+nav.fbnav .fb-links a{color:inherit; text-decoration:none; opacity:.72; font-size:13px; letter-spacing:.04em; white-space:nowrap;}
+nav.fbnav .fb-links a:hover{opacity:1;}
+nav.fbnav .fb-links a[aria-current]{opacity:1; text-decoration:underline; text-underline-offset:5px;}
+nav.fbnav a.fb-steam{opacity:1; text-decoration:none; font-size:13px; letter-spacing:.04em; color:#100d08; background:#e0a93f; padding:4px 11px; border-radius:3px; font-weight:700;}
+nav.fbnav a.fb-steam:hover{background:#ecbd5c;}
+nav.fbnav .fb-steam-m{display:none;}
+nav.fbnav .lang-switch{margin-left:0;}
+@media (max-width:700px){
+  nav.fbnav .fb-links{order:3; width:100%; margin-left:0; gap:6px 16px;}
+  nav.fbnav .fb-links .fb-steam{display:none;}
+  nav.fbnav .fb-crumbs .fb-pipe, nav.fbnav .fb-crumbs a:not(.fb-logo), nav.fbnav .fb-crumbs .fb-sep, nav.fbnav .fb-crumbs .fb-here{display:none;}
+  nav.fbnav .fb-steam-m{display:inline-block; margin-left:auto;}
+}
+</style>
+<!-- FBNAV:end -->
 </head>
 <body>
-    <div class="container">
-        <header class="header">
-            <h1>Report an Issue</h1>
-            <p class="tagline">Help us improve FlashBoss</p>
-        </header>
+<div class="overlay"></div>
 
-        <div class="intro">
-            <p>Found a problem with a flashcard? Wrong translation, typo, audio glitch, or grammar error?</p>
-            <p>Your reports make FlashBoss better for everyone.</p>
-        </div>
+<nav class="fbnav">
+  <span class="fb-crumbs"><a class="fb-logo" href="index.html">FLASHBOSS</a><span class="fb-pipe">|</span><a href="home.html">home</a><span class="fb-sep"> · </span><span class="fb-here">report a problem</span></span>
+  <span class="fb-links">
+    <a href="home.html">home</a>
+    <a href="packs.html">packs</a>
+    <a href="wordlists.html">word lists</a>
+    <a href="lessons.html">lessons</a>
+    <a href="manual/">manual</a>
+    <a class="fb-steam" href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-report" target="_blank" rel="noopener">steam</a>
+  </span>
+  <a class="fb-steam fb-steam-m" href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-report" target="_blank" rel="noopener">steam</a>
+</nav>
 
-        <div class="form-section">
-            <h2>Submit a Report</h2>
+<main class="wrap">
+  <header class="hero">
+    <div class="crumb">Report</div>
+    <h1>Report a problem</h1>
+    <p class="lede">A wrong card, a typo, a voice that mispronounces, or a screen that breaks: tell us here. No account needed. Fill in what you can, then send it.</p>
+    <div class="updated">Updated December 2026</div>
+  </header>
 
-            <div class="form-embed">
-                <iframe
-                    src="https://docs.google.com/forms/d/e/1FAIpQLScLEpmVOUQOBVsorwajQsWHuMbFR6VeDssrYvDSsR1aCDlNYQ/viewform?embedded=true&hl=en"
-                    loading="lazy">
-                    Loading form...
-                </iframe>
-            </div>
-
-            <p class="form-fallback">
-                Form not loading? <a href="https://docs.google.com/forms/d/e/1FAIpQLScLEpmVOUQOBVsorwajQsWHuMbFR6VeDssrYvDSsR1aCDlNYQ/viewform" target="_blank">Open in new tab</a>
-            </p>
-
-            <div class="field-guide">
-                <h3>What to include</h3>
-                <dl>
-                    <dt>Card / Word</dt>
-                    <dd>The word or phrase with the issue</dd>
-
-                    <dt>Issue Type</dt>
-                    <dd>Translation, typo, audio, example sentence, other</dd>
-
-                    <dt>What's wrong?</dt>
-                    <dd>Describe the problem specifically</dd>
-
-                    <dt>Suggested fix</dt>
-                    <dd>Optional - if you know the correction</dd>
-                </dl>
-            </div>
-        </div>
-
-        <footer class="footer">
-            <div class="footer-links">
-                <a href="home.html">Hub</a>
-                <a href="manual/">Manual</a>
-                <a href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-report">Steam</a>
-                <a href="index.html">Entrance</a>
-            </div>
-        </footer>
+  <form id="report" novalidate>
+    <div class="kind" role="radiogroup" aria-label="What kind of problem">
+      <label><input type="radio" name="kind" value="card" checked><span>A card is wrong<small>translation, spelling, audio, example sentence</small></span></label>
+      <label><input type="radio" name="kind" value="bug"><span>Something in the game broke<small>a crash, a freeze, a screen or key that misbehaves</small></span></label>
     </div>
+
+    <fieldset id="cardFields">
+      <div class="row">
+        <label class="f"><span>Card or word</span><input type="text" id="card" maxlength="200" placeholder="e.g. der Schlüssel"></label>
+        <label class="f"><span>Issue type</span>
+          <select id="issue">
+            <option>Wrong translation</option>
+            <option>Typo/spelling error</option>
+            <option>Audio Problem</option>
+            <option>Wrong example sentence</option>
+            <option>Other</option>
+          </select>
+        </label>
+      </div>
+    </fieldset>
+
+    <div class="row">
+      <label class="f"><span>Course and pack</span><input type="text" id="course" list="courses" maxlength="80" placeholder="e.g. Russian, Pareto 1"></label>
+      <label class="f"><span>Interface language</span>
+        <select id="ui">
+          <option value="">Choose</option>
+          <option>English</option><option>Deutsch</option><option>Español</option><option>日本語</option><option>简体中文</option><option>Русский</option><option>العربية</option>
+        </select>
+      </label>
+      <label class="f"><span>Platform</span>
+        <select id="platform">
+          <option value="">Choose</option>
+          <option>Windows</option><option>Mac</option><option>Linux</option><option>Steam Deck</option>
+        </select>
+      </label>
+      <label class="f"><span>Date seen <i>(and Steam beta, if you joined one)</i></span><input type="text" id="when" maxlength="80" placeholder="e.g. Dec 2, default branch"></label>
+    </div>
+    <datalist id="courses">
+      <option value="English"><option value="English Adept"><option value="English Advance"><option value="German"><option value="Spanish"><option value="French"><option value="Italian"><option value="Esperanto"><option value="Latin"><option value="Toki Pona"><option value="Swahili"><option value="Indonesian"><option value="Russian"><option value="Arabic"><option value="Persian"><option value="Latin Roots"><option value="Greek Roots"><option value="German Roots"><option value="Norman Roots"><option value="The Guide">
+    </datalist>
+
+    <label class="f"><span>What happened</span><textarea id="what" maxlength="3000" placeholder="What you saw, and what you expected instead."></textarea></label>
+
+    <fieldset id="bugFields" hidden>
+      <label class="f"><span>Steps to get there <i>(optional)</i></span><textarea id="steps" maxlength="2000" placeholder="1. Sanctum → 2. Boss fight → 3. pressed Esc during the victory screen"></textarea></label>
+    </fieldset>
+
+    <fieldset id="fixFields">
+      <label class="f"><span>Suggested fix <i>(optional)</i></span><textarea id="fix" maxlength="1500" placeholder="The correct translation or spelling, if you know it."></textarea></label>
+    </fieldset>
+
+    <label class="f"><span>Email <i>(optional, only if you want a reply)</i></span><input type="email" id="email" maxlength="120" autocomplete="email"></label>
+
+    <p class="hint"><b>A screenshot helps most.</b> Press <span class="kbd">F12</span> in Steam to take one, or use your system's own shortcut. The report form takes text only, so attach the picture to an email or post it on the Steam board.</p>
+
+    <div class="doors">
+      <button class="btn" type="submit" id="toForm">Review and send</button>
+      <button class="btn ghost" type="button" id="toMail">Send by email instead</button>
+    </div>
+    <p class="msg" id="msg" role="status" aria-live="polite"></p>
+    <p class="small">"Review and send" opens our report form (Google Forms) in a new tab with your answers filled in; press Submit there. Nothing is sent until you do.</p>
+  </form>
+
+  <section class="other">
+    <h2>Other ways to reach us</h2>
+    <ul>
+      <li><b>Email:</b> <a href="mailto:flashbosscontact@gmail.com">flashbosscontact@gmail.com</a></li>
+      <li><b>Steam:</b> <a href="https://steamcommunity.com/app/4134440/discussions/" target="_blank" rel="noopener">FlashBoss discussion board</a>, good for screenshots and for questions other players may share</li>
+      <li><b>Plain form:</b> <a href="https://docs.google.com/forms/d/e/1FAIpQLScLEpmVOUQOBVsorwajQsWHuMbFR6VeDssrYvDSsR1aCDlNYQ/viewform" target="_blank" rel="noopener">the card report form</a>, without this page's extra fields</li>
+    </ul>
+  </section>
+</main>
+
+<footer>
+  <a href="home.html">home</a><span class="div">·</span>
+  <a href="manual/">manual</a><span class="div">·</span>
+  <a href="voices.html">voices</a><span class="div">·</span>
+  <a href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-report">steam</a>
+</footer>
+
+<script>
+(function(){
+  var FORM = 'https://docs.google.com/forms/d/e/1FAIpQLScLEpmVOUQOBVsorwajQsWHuMbFR6VeDssrYvDSsR1aCDlNYQ/viewform';
+  var E = {card:'entry.34372997', issue:'entry.1334969639', what:'entry.467984141', fix:'entry.2040860959', email:'entry.500146803'};
+  var MAIL = 'flashbosscontact@gmail.com';
+  var f = document.getElementById('report'), msg = document.getElementById('msg');
+  function v(id){ var el = document.getElementById(id); return el ? el.value.trim() : ''; }
+  function kind(){ var k = f.querySelector('input[name=kind]:checked'); return k ? k.value : 'card'; }
+
+  function sync(){
+    var bug = kind() === 'bug';
+    document.getElementById('cardFields').hidden = bug;
+    document.getElementById('fixFields').hidden = bug;
+    document.getElementById('bugFields').hidden = !bug;
+  }
+  f.querySelectorAll('input[name=kind]').forEach(function(r){ r.addEventListener('change', sync); });
+  sync();
+
+  // One text block carries every field the Google Form has no question for.
+  function details(){
+    var bug = kind() === 'bug', lines = [];
+    lines.push('Kind: ' + (bug ? 'game problem' : 'card'));
+    if(v('course'))   lines.push('Course: ' + v('course'));
+    if(v('ui'))       lines.push('Interface: ' + v('ui'));
+    if(v('platform')) lines.push('Platform: ' + v('platform'));
+    if(v('when'))     lines.push('Seen: ' + v('when'));
+    lines.push('', v('what'));
+    if(bug && v('steps')) lines.push('', 'Steps:', v('steps'));
+    return lines.join('\n');
+  }
+  function check(){
+    if(!v('what')){ msg.textContent = 'Please say what happened first.'; document.getElementById('what').focus(); return false; }
+    msg.textContent = ''; return true;
+  }
+
+  f.addEventListener('submit', function(ev){
+    ev.preventDefault();
+    if(!check()) return;
+    var bug = kind() === 'bug';
+    var p = new URLSearchParams();
+    p.set('usp', 'pp_url');
+    p.set(E.card, bug ? '(game problem)' : (v('card') || '(not given)'));
+    p.set(E.issue, bug ? 'Other' : v('issue'));
+    p.set(E.what, details());
+    if(!bug && v('fix')) p.set(E.fix, v('fix'));
+    if(v('email')) p.set(E.email, v('email'));
+    window.open(FORM + '?' + p.toString(), '_blank', 'noopener');
+    msg.textContent = 'The form opened in a new tab. Check it, then press Submit there.';
+  });
+
+  document.getElementById('toMail').addEventListener('click', function(){
+    if(!check()) return;
+    var bug = kind() === 'bug';
+    var subj = 'FlashBoss report: ' + (bug ? 'game problem' : 'card' + (v('card') ? ' "' + v('card') + '"' : ''));
+    var body = details();
+    if(!bug){ body = 'Card: ' + (v('card') || '(not given)') + '\nIssue: ' + v('issue') + '\n' + body; if(v('fix')) body += '\n\nSuggested fix:\n' + v('fix'); }
+    body += '\n\n(Attach a screenshot if you have one.)';
+    location.href = 'mailto:' + MAIL + '?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
+  });
+})();
+</script>
 </body>
 </html>
