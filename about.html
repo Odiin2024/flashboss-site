@@ -109,6 +109,7 @@ section:first-child{border-top:0;}
 h2{counter-increment:sec; font-size:clamp(22px,4.5vw,30px); font-weight:800; letter-spacing:-.01em; color:var(--ink); margin-bottom:14px;}
 h2::before{content:counter(sec) ".  "; color:var(--accent); font-weight:800;}
 h3{font-size:15px; font-weight:700; color:var(--accent); margin:22px 0 6px; letter-spacing:.02em;}
+h4{font-size:13px; font-weight:700; color:var(--ink); margin:18px 0 4px; letter-spacing:.06em; text-transform:uppercase;}
 p{margin-bottom:14px; color:color-mix(in oklab, var(--ink), var(--dim) 30%); font-size:15px;}
 p:last-child{margin-bottom:0;}
 em{color:var(--ink); font-style:italic;}
@@ -267,20 +268,36 @@ nav.fbnav .lang-switch{margin-left:0;}
       <h2>Content architecture</h2>
 
       <h3>Card</h3>
-      <p>Each card carries up to five text fields and two audio clips. Only the target-language fields are voiced:</p>
+      <p>Every card is a cascade: its five text fields appear one after another, always in the same order. There are two formats.</p>
+      <h4>Standard format</h4>
+      <p>The language courses.</p>
       <div class="spec-wrap">
       <table class="spec-table">
         <thead><tr><th>Field</th><th>Content</th><th>Voiced</th></tr></thead>
         <tbody>
           <tr><td><code>TargetWord</code></td><td>The word being trained. In gendered languages it carries its article, color-coded by gender.</td><td>Yes</td></tr>
-          <tr><td><code>Translation</code></td><td>Its meaning in your reader language.</td><td>No</td></tr>
           <tr><td><code>ExampleSentence</code></td><td>A sentence that places the word in context, built mostly from words met earlier in the course.</td><td>Yes</td></tr>
           <tr><td><code>ExampleTranslation</code></td><td>An idiomatic rendering of the sentence in your reader language.</td><td>No</td></tr>
-          <tr><td><code>Notes</code></td><td>Grammar, etymology, a second example or a synonym set. Optional.</td><td>No</td></tr>
+          <tr><td><code>Translation</code></td><td>The word&rsquo;s meaning in your reader language.</td><td>No</td></tr>
+          <tr><td><code>Notes</code></td><td>Grammar, etymology, related words. Optional.</td><td>No</td></tr>
         </tbody>
       </table>
       </div>
-      <p>The asymmetry is deliberate: you hear the target language's sounds as often as possible, while the scaffolding in your own language stays silent. The voices are Piper neural text-to-speech models that run offline on your machine; the <a href="voices.html">voices page</a> plays every one. <code>Ctrl+P</code> opens the PiperTTS window, which reads any text you paste in the voice of the course you are studying.</p>
+      <h4>Immersion format</h4>
+      <p>English Adept, English Advance and the Roots series, taught entirely in English.</p>
+      <div class="spec-wrap">
+      <table class="spec-table">
+        <thead><tr><th>Field</th><th>Content</th><th>Voiced</th></tr></thead>
+        <tbody>
+          <tr><td><code>TargetWord</code></td><td>The word being trained.</td><td>Yes</td></tr>
+          <tr><td><code>ExampleSentence</code></td><td>A sentence that places the word in context.</td><td>Yes</td></tr>
+          <tr><td><code>Definition</code></td><td>The word&rsquo;s meaning, in English.</td><td>No</td></tr>
+          <tr><td><code>SecondExample</code></td><td>A second sentence with the word. Only now can you rate the card.</td><td>Yes</td></tr>
+          <tr><td><code>Notes</code></td><td>Etymology, synonyms and antonyms. Optional.</td><td>No</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>You hear the target language&rsquo;s sounds as often as possible, while the scaffolding in your own language stays silent. The voices are Piper neural text-to-speech models that run offline on your machine; the <a href="voices.html">voices page</a> plays every one. <code>Ctrl+P</code> opens the PiperTTS window, which reads any text you paste in the voice of the course you are studying.</p>
 
       <h3>Cluster</h3>
       <p>A cluster is a themed group of about 25 cards, 20 to 33 in most courses, and the unit of progress. Its cards are trained together and graduate together through one boss fight. Themes are concrete and narrow: <em>Numbers and time</em>, <em>Greetings and commands</em>, <em>Travel and accommodation</em>, <em>Social roles and people</em>.</p>
