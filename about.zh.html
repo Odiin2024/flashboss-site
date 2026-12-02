@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>FlashBoss 的教学原理 — 技术参考 | FlashBoss</title>
-<meta name="description" content="FlashBoss 技术参考——内容架构、训练环节机制、以头目战为毕业考验的体系，以及背后的设计要素。">
+<title>FlashBoss 的教学原理 | FlashBoss</title>
+<meta name="description" content="FlashBoss 技术参考：内容架构、层级 0、师父与节奏、间隔重复调度、头目战、挑战，以及背后的研究。">
 
 <meta property="og:type" content="article">
-<meta property="og:title" content="FlashBoss 的教学原理 — 技术参考">
-<meta property="og:description" content="内容架构、训练环节机制、以头目战为毕业考验的体系，以及背后的设计要素。">
+<meta property="og:title" content="FlashBoss 的教学原理：技术参考">
+<meta property="og:description" content="内容架构、训练机制、头目战，以及背后的研究。">
 <meta property="og:image" content="https://odiin2024.github.io/flashboss-site/website_image.png">
 <meta property="og:url" content="https://odiin2024.github.io/flashboss-site/about.zh.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="FlashBoss 的教学原理 — 技术参考">
-<meta name="twitter:description" content="FlashBoss 背后的教学法与机制——可理解输入、提取练习、间隔重复，以及头目战毕业体系。">
+<meta name="twitter:title" content="FlashBoss 的教学原理：技术参考">
+<meta name="twitter:description" content="FlashBoss 背后的教学法与机制：可理解输入、提取练习、间隔重复，以及头目战。">
 <meta name="twitter:image" content="https://odiin2024.github.io/flashboss-site/website_image.png">
 
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -32,7 +32,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700;800&display=swap" rel="stylesheet">
 <style>
 /* ============================================================
-   FlashBoss — How it teaches (about.html).
+   FlashBoss — How it teaches (about.zh.html). Chinese twin of the
+   English overhaul of 2026-12-02.
    House terminal standard: home.png hero strip, neutral amber
    terminal body. A long technical reference — TOC, spec tables,
    ASCII diagrams, citations — in the same skin as the rest of
@@ -89,6 +90,8 @@ nav .lang-menu a[aria-current="true"]:hover{color:var(--bg);}
 .hero .crumb{font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--accent);}
 .hero h1{font-size:clamp(34px,7vw,60px); margin:13px 0 12px; font-weight:800; letter-spacing:-.01em;}
 .hero .subtitle{max-width:62ch; color:var(--dim); font-size:15px;}
+.hero .updated{margin-top:14px; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--faint);}
+figure.shot figcaption a{color:var(--accent);}
 
 /* TOC */
 .toc{position:relative; border:1px solid var(--line); border-left:2px solid var(--accent); background:var(--panel); padding:20px 24px 18px; margin:42px 0 12px;}
@@ -107,6 +110,7 @@ section:first-child{border-top:0;}
 h2{counter-increment:sec; font-size:clamp(22px,4.5vw,30px); font-weight:800; letter-spacing:-.01em; color:var(--ink); margin-bottom:14px;}
 h2::before{content:counter(sec) ".  "; color:var(--accent); font-weight:800;}
 h3{font-size:15px; font-weight:700; color:var(--accent); margin:22px 0 6px; letter-spacing:.02em;}
+h4{font-size:13px; font-weight:700; color:var(--ink); margin:18px 0 4px; letter-spacing:.06em; text-transform:uppercase;}
 p{margin-bottom:14px; color:color-mix(in oklab, var(--ink), var(--dim) 30%); font-size:15px;}
 p:last-child{margin-bottom:0;}
 em{color:var(--ink); font-style:italic;}
@@ -230,7 +234,8 @@ nav.fbnav .lang-switch{margin-left:0;}
   <div class="wrap">
     <div class="crumb">技术参考</div>
     <h1>FlashBoss 的教学原理</h1>
-    <p class="subtitle">内容架构、训练环节机制、以头目战为毕业考验的体系，以及背后的设计要素。</p>
+    <p class="subtitle">内容架构、训练机制、头目战，以及背后的研究。</p>
+    <p class="updated">更新于 2026 年 12 月</p>
   </div>
 </header>
 
@@ -241,13 +246,14 @@ nav.fbnav .lang-switch{margin-left:0;}
     <ol>
       <li><a href="#overview">概述</a></li>
       <li><a href="#architecture">内容架构</a></li>
-      <li><a href="#masters">师父</a></li>
-      <li><a href="#packs">卡包结构</a></li>
-      <li><a href="#session">训练环节与调度</a></li>
+      <li><a href="#masters">师父与节奏</a></li>
+      <li><a href="#packs">卡包与课程</a></li>
+      <li><a href="#session">训练与调度</a></li>
       <li><a href="#fight">头目战</a></li>
+      <li><a href="#challenges">挑战</a></li>
       <li><a href="#pedagogy">教学设计</a></li>
       <li><a href="#scope">训练范围</a></li>
-      <li><a href="#effective">高效使用 FlashBoss</a></li>
+      <li><a href="#effective">用好 FlashBoss</a></li>
     </ol>
   </nav>
 
@@ -255,227 +261,259 @@ nav.fbnav .lang-switch{margin-left:0;}
 
     <section id="overview">
       <h2>概述</h2>
-      <p>FlashBoss 是一款用于词汇习得的桌面终端应用。它把间隔重复调度器、配有文本转语音的精构例句、按主题组织的内容集群，以及头目战毕业机制结合在一起。整个系统旨在培养目标语言的接受性技能——阅读、听力与理解。</p>
-      <p>一个 Core 卡包包含 1,000 张卡片，在语境中提供 5,000 词以上的目标语言输入。Pareto 扩展包各自再增加 10,000 词以上，围绕尚未覆盖的最高频词汇构建。支持的学习语言为英语、德语、西班牙语、意大利语、法语、拉丁语、斯瓦希里语、世界语和 Toki Pona。</p>
+      <p>FlashBoss 是一款学习词汇的桌面游戏，支持 Windows、Mac 和 Linux，可用键盘或游戏手柄操作。它把间隔重复调度器、由离线神经语音朗读的例句、按主题分组的单词集群，以及让每个集群毕业的头目战结合在一起。它培养接受性技能：目标语言的阅读理解与听力理解。</p>
+      <p>一个 Core 卡包有 1,000 张卡片，例句中包含 5,000 词以上的目标语言输入；每个 Pareto 卡包再增加 1,000 张卡片和 10,000 词以上的输入。语言课程有英语、德语、西班牙语、法语、意大利语、世界语、拉丁语、斯瓦希里语、印尼语、俄语和 Toki Pona，阿拉伯语和波斯语正在测试中。界面以及每门语言课程的译文、注释和课程页，提供七种阅读语言：英语、德语、西班牙语、日语、简体中文、俄语和阿拉伯语，阿拉伯语界面从右向左排列。</p>
     </section>
 
     <section id="architecture">
       <h2>内容架构</h2>
-      <p>本节介绍 FlashBoss 各卡包共有的内部结构。卡包层面的组织方式——卡包如何组合、外语卡包与英语卡包有何不同——见第 4 节。</p>
 
       <h3>卡片</h3>
-      <p>每张卡片最多承载五个文本字段和两条音频资产。只有目标语言字段会被朗读：</p>
+      <p>每张卡片都是一道瀑布：五个文本字段依次出现，顺序始终不变。卡片有两种格式。</p>
+      <h4>标准格式</h4>
+      <p>用于语言课程。</p>
       <div class="spec-wrap">
       <table class="spec-table">
-        <thead><tr><th>字段</th><th>内容</th><th>TTS</th></tr></thead>
+        <thead><tr><th>字段</th><th>内容</th><th>朗读</th></tr></thead>
         <tbody>
-          <tr><td><code>TargetWord</code></td><td>所训练的词汇项。在有性属的语言中带冠词，并按语法性别着色。</td><td>朗读</td></tr>
-          <tr><td><code>Translation</code></td><td>目标单词在学习者母语中的释义。</td><td>—</td></tr>
-          <tr><td><code>ExampleSentence</code></td><td>把目标单词置于语境中的精构句子，只使用调度器已经引入的词汇。</td><td>朗读</td></tr>
-          <tr><td><code>ExampleTranslation</code></td><td>例句在学习者母语中的地道译文。</td><td>—</td></tr>
-          <tr><td><code>Notes</code></td><td>词源、语法说明、第二个用例或一组同义词。可选。</td><td>—</td></tr>
+          <tr><td><code>TargetWord</code></td><td>正在训练的单词。在有语法性别的语言中带冠词，并按性别着色。</td><td>是</td></tr>
+          <tr><td><code>ExampleSentence</code></td><td>把单词放进语境的句子，主要由课程中先前学过的词构成。</td><td>是</td></tr>
+          <tr><td><code>ExampleTranslation</code></td><td>例句在你的阅读语言中的地道译文。</td><td>否</td></tr>
+          <tr><td><code>Translation</code></td><td>单词在你的阅读语言中的意思。</td><td>否</td></tr>
+          <tr><td><code>Notes</code></td><td>语法、词源、相关词。可选。</td><td>否</td></tr>
         </tbody>
       </table>
       </div>
-      <p>文本转语音只应用于目标语言字段。这种不对称是有意为之：目标是让学习者浸润在目标语言的语音系统里，同时让母语的辅助信息保持沉默、不喧宾夺主。</p>
+      <h4>沉浸格式</h4>
+      <p>用于 English Adept、English Advance 和 Roots 系列，全程以英语教学。</p>
+      <div class="spec-wrap">
+      <table class="spec-table">
+        <thead><tr><th>字段</th><th>内容</th><th>朗读</th></tr></thead>
+        <tbody>
+          <tr><td><code>TargetWord</code></td><td>正在训练的单词。</td><td>是</td></tr>
+          <tr><td><code>FirstExample</code></td><td>第一个例句，把单词放进语境。</td><td>是</td></tr>
+          <tr><td><code>Definition</code></td><td>单词的英文释义。</td><td>否</td></tr>
+          <tr><td><code>SecondExample</code></td><td>第二个含该词的例句。到这一步才能为卡片评分。</td><td>是</td></tr>
+          <tr><td><code>Notes</code></td><td>词源、同义词和反义词。可选。</td><td>否</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>你尽可能多地听到目标语言的声音，而母语的辅助信息保持安静。语音由 Piper 神经文本转语音模型生成，在你的电脑上离线运行；<a href="voices.zh.html">语音页面</a>可以试听每一种。<code>Ctrl+P</code> 打开 PiperTTS 窗口，用你正在学习的课程的语音朗读你粘贴进去的任何文本。</p>
 
       <h3>集群</h3>
-      <p>集群是按主题分组的一批卡片——FlashBoss 的进度单位。同一集群的卡片一起引入、一起训练，并通过同一场头目战一起毕业。集群的主题具体而集中：<em>数字与时间</em>、<em>旅行与住宿</em>、<em>地方美食</em>、<em>社会角色与人物</em>。</p>
+      <p>集群是按主题分组的一批卡片，约 25 张，多数课程在 20 到 33 张之间，也是进度的单位。同一集群的卡片一起训练，并通过同一场头目战一起毕业。主题具体而集中：<em>数字与时间</em>、<em>问候与命令</em>、<em>旅行与住宿</em>、<em>社会角色与人物</em>。</p>
 
       <h3>层级</h3>
-      <p>集群隶属于层级。一个 Core 卡包包含五个层级，每个层级通常约有八个集群。在外语卡包中，层级是难度门槛：它决定该层集群的例句可以出现哪些语法结构。第 3 层级的例句仅限一般现在时、命令式和简单过去时；第 4 层级加入未完成过去时和条件式；第 5 层级开放包括虚拟式在内的全部语法。在英语卡包中，层级按主题而非句法使用——层级归属反映的是话题领域（如<em>表格与文件</em>、<em>社交与电子邮件</em>、<em>易混词</em>），而非语法复杂度。</p>
+      <p>集群隶属于层级。一个 Core 卡包有五个层级，每层约八个集群，约 200 张卡片。在语言课程中，层级还决定例句的语法难度。在 German Core 中，层级 1 限于现在时、命令式和基本情态动词；层级 2 引入现在完成时，以及由 <em>weil</em> 和 <em>dass</em> 引导的从句；层级 3 引入过去时和反身动词；层级 4 引入第二虚拟式。每门课程有自己的阶梯。层级 1 之后，句子中的大部分词来自前面的层级（German Core 中约 70%），所以每个新词都在熟悉的词中间登场。在 English Adept、English Advance 和 Roots 系列中，层级按话题而非语法来分组单词。</p>
+
+      <h3>层级 0：文字</h3>
+      <p>在层级 1 之前，每门课程都提供层级 0，教授这门语言的文字和发音。每个字母一张卡片，文字中有符号和拼写规则的，也各有卡片；每张卡片都配有在词首、词中和词尾使用它的单词，全部有朗读。读音与你母语字母相同的字母标为白送（SNAP）；形似音异的字母会被标出。层级 0 的头目战靠耳朵作答。层级 0 是可选的，从不阻挡词汇学习；征服一次，就覆盖这门语言的所有课程。</p>
+      <figure class="shot">
+        <img src="about-tier0-letter.webp" width="1200" height="675" loading="lazy" alt="German Core 中的一张层级 0 字母卡：字母 Y，标为形似音异和元音，读音同德语的 ü，以 Yak、System 和 Hobby 为词首、词中和词尾的例词，底栏提示按 1-4 听音频。">
+        <figcaption>German Core 的层级 0：对英语读者来说，Y 是形似音异的字母。按键 1 到 4 播放字母名称和三个单词。</figcaption>
+      </figure>
 
       <h3>课程</h3>
-      <p>课程是钉在特定卡片上的参考页——伴随卡片走完训练全程的检查点材料。带课程的卡片首次出现时，课程随之出现。此后卡片每次按间隔重复日程重新浮现，课程也随之重现。因此课程是持续存在的参考资料，而非一次性的展示。已经内化课程内容的学习者可以单独停用它：卡片继续训练，课程不再出现。</p>
+      <p>课程是钉在特定卡片上的简短参考页。课程随卡片一起打开，卡片每次重新出现，课程也会再出现，直到该集群的头目被击败；已经掌握的课程，按 <code>7</code> 屏蔽。课程只在你需要时朗读：每一行有朗读的句子由各自的按键播放，所以你可以按自己的节奏阅读，准备好了再听。</p>
     </section>
 
     <section id="masters">
-      <h2>师父</h2>
-      <p>训练开始之前，学习者要选择一位师父——设定每日节奏的引路人。师父决定<em>连击要求</em>：每天为保住连击而必须完成的卡片数，从 8 张到 34 张不等，约合 5 到 30 分钟的学习。</p>
+      <h2>师父与节奏</h2>
+      <p>训练开始前，你要选择一位师父，也就是设定每日节奏的引路人。师父确定两个数字：<em>连击要求</em>，即每天为保住连击必须完成的卡片数（8 到 34 张）；以及<em>新卡片额度</em>，即每天加入你卡组的新卡片数（3 到 13 张）。之后可以更换师父。</p>
       <div class="spec-wrap">
       <table class="spec-table">
-        <thead><tr><th>师父</th><th>性情</th><th>每日卡片</th></tr></thead>
+        <thead><tr><th>师父</th><th>性情</th><th>连击 / 天</th><th>新卡片 / 天</th></tr></thead>
         <tbody>
-          <tr><td>🐺 Luna — 温柔鼓励</td><td>严格型</td><td>8</td></tr>
-          <tr><td>⚫ Claude — 分析精确</td><td>顾问型</td><td>13</td></tr>
-          <tr><td>🐉 Shen — 严厉直接</td><td>严格型</td><td>13</td></tr>
-          <tr><td>🦉 Odiin — 鼓励友善</td><td>顾问型</td><td>21</td></tr>
-          <tr><td>🦊 Kitsune — 顽皮的捣蛋鬼</td><td>顾问型</td><td>34</td></tr>
-          <tr><td>🦅 Aquila — 高贵自律</td><td>严格型</td><td>34</td></tr>
+          <tr><td>🐺 Luna，温柔</td><td>严格型</td><td>8</td><td>3</td></tr>
+          <tr><td>⚫ Claude，善于分析</td><td>顾问型</td><td>13</td><td>5</td></tr>
+          <tr><td>🐉 Shen，严厉</td><td>严格型</td><td>13</td><td>5</td></tr>
+          <tr><td>🦉 Odiin，鼓励</td><td>顾问型</td><td>21</td><td>8</td></tr>
+          <tr><td>🦊 Kitsune，顽皮</td><td>顾问型</td><td>34</td><td>13</td></tr>
+          <tr><td>🦅 Aquila，自律</td><td>严格型</td><td>34</td><td>13</td></tr>
         </tbody>
       </table>
       </div>
-      <p>一位师父有多严格，就体现在这个每日数量上。Odiin 的每日 21 张，是推荐给新学习者的最高强度——一条高标准之路。两位 34 张的师父 Kitsune 和 Aquila 在此之上：那是留给复习轮，以及想要极限强度的少数人的节奏。</p>
-      <p>师父的<em>性情</em>是另一回事，它只管一件事——魔典。<strong>严格型</strong>师父会限制魔典环节，防止你冲得太远而倦怠。<strong>顾问型</strong>师父会提醒你再来一场并不明智，然后退到一旁，任你去做。除此之外，两者完全相同。</p>
-      <p>两者的搭配并不均衡。13 张与 34 张的节奏各有两种性情可选——13 张是 Claude（顾问型）或 Shen（严格型），34 张是 Kitsune（顾问型）或 Aquila（严格型）——在这两档，节奏与风格可以分开挑选。8 张的节奏只属于 Luna（严格型），21 张只属于 Odiin（顾问型）。</p>
+      <p>Claude 和 Shen 的节奏适合大多数学习者。Odiin 的节奏是推荐用于日常学习的最高强度。Kitsune 和 Aquila 适合有经验的学习者和复习轮。</p>
+      <p>性情只管一件事：魔典（见<a href="#effective">用好 FlashBoss</a>）。<strong>严格型</strong>师父会限制魔典的使用次数，防止你冲得太远。<strong>顾问型</strong>师父会提醒你再来一次并不明智，然后由你决定。</p>
+
       <h3>需要多长时间</h3>
-      <p>节奏就是全部。一个 1,000 张卡片的卡包分为五个层级，因此每个层级平均 200 张——各层级会上下浮动——而一门完整课程是三个卡包。只完成每日定额、不多做的话:</p>
+      <p>新卡片额度决定节奏。一个层级平均 200 张卡片，一个卡包 1,000 张，多数课程共三个卡包。只按额度学习：</p>
       <div class="spec-wrap">
       <table class="spec-table">
-        <thead><tr><th>节奏</th><th>师父</th><th>一个层级</th><th>一个卡包（1,000 词）</th><th>一门课程（3,000 词）</th></tr></thead>
+        <thead><tr><th>新卡片 / 天</th><th>师父</th><th>一个层级</th><th>一个 1,000 张卡片的卡包</th><th>一门 3,000 张卡片的课程</th></tr></thead>
         <tbody>
-          <tr><td>8 / 天</td><td>Luna</td><td>约 10 周</td><td>约 1 年</td><td>约 3 年</td></tr>
-          <tr><td>13 / 天</td><td>Claude · Shen</td><td>约 6 周</td><td>约 8 个月</td><td>约 2 年</td></tr>
-          <tr><td>21 / 天</td><td>Odiin</td><td>约 4 周</td><td>约 5–6 个月</td><td>约 1 年半</td></tr>
-          <tr><td>34 / 天</td><td>Kitsune · Aquila</td><td>约 2–3 周</td><td>约 3 个月</td><td>约 1 年</td></tr>
+          <tr><td>3</td><td>Luna</td><td>约 10 周</td><td>约 11 个月</td><td>约 3 年</td></tr>
+          <tr><td>5</td><td>Claude · Shen</td><td>约 6 周</td><td>约 7 个月</td><td>约 1 年半至 2 年</td></tr>
+          <tr><td>8</td><td>Odiin</td><td>约 3–4 周</td><td>约 4 个月</td><td>约 1 年</td></tr>
+          <tr><td>13</td><td>Kitsune · Aquila</td><td>约 2 周</td><td>约 2 个半月</td><td>约 8 个月</td></tr>
         </tbody>
       </table>
       </div>
-      <p>这些是四舍五入的估算，与其说是预测，不如说是下限：每日定额是底线而非上限，魔典正是为想走得更快的人准备的。也并非每门课程都是三个卡包——拉丁语的主干只有两个，而 Toki Pona 是单独一个 500 张卡片的卡包。</p>
+      <p>以上是取整的估算。每个层级的奠基日和魔典会让你走得更快；层级末尾一个难缠的头目可能让你耽搁几天。拉丁语共两个卡包，Toki Pona 只有一个 500 张卡片的卡包。</p>
     </section>
 
     <section id="packs">
-      <h2>卡包结构</h2>
-      <p>卡包是 FlashBoss 的发行单位：一个独立的词汇集——通常为 1,000 张卡片——拥有自己的集群结构、层级结构和课程库。依语言不同，卡包按两种不同的范式发行。</p>
+      <h2>卡包与课程</h2>
+      <p>卡包是一个词汇集，有自己的集群、层级和课程页，通常为 1,000 张卡片。基础游戏包含 German Core、Esperanto Core、Toki Pona、English Adept 和 English Advance；其余为 DLC。完整目录见<a href="packs.zh.html">卡包</a>页面。</p>
 
-      <h3>外语卡包：累进式三包序列</h3>
-      <p>英语、德语、法语、西班牙语、意大利语和世界语各以三个卡包的序列发行：<strong>Core</strong>、<strong>Pareto 1</strong> 与 <strong>Pareto 2</strong>。这一进程是累进的——每个卡包都以之前卡包引入的词汇为前提，并在其上构建新的例句。Pareto 1 的例句取材于 Core 词汇加上 Pareto 1 的新目标单词；Pareto 2 则以前两个卡包为前提。完成全部三包的学习者，将在目标语言中获得 3,000 张卡片的接受性词汇量。</p>
-      <p>层级编号在整个序列中连续。Core 覆盖第 1–5 层级。Pareto 1 与 Pareto 2 共同把序列再延伸十个层级：第 6 层级是第一个 Pareto 层级，第 15 层级是最后一个。</p>
-      <p>各卡包的 CEFR 目标：</p>
+      <h3>语言课程：Core、Pareto 1、Pareto 2</h3>
+      <p>英语、德语、西班牙语、法语、意大利语、世界语、斯瓦希里语、印尼语和俄语各由三个累进的卡包组成。每个卡包都以前面卡包的单词为前提：Pareto 1 的例句取材于 Core，Pareto 2 取材于前两者。三个卡包合起来，带来 3,000 词的接受性词汇量。拉丁语有 Core 和 Pareto 1；Toki Pona 是一个 500 张卡片的卡包，足以覆盖它小小词库的大部分。层级编号在整个序列中连续：Core 为层级 1 到 5，Pareto 1 为层级 6 到 10，Pareto 2 为层级 11 到 15。</p>
       <div class="spec-wrap">
       <table class="spec-table">
         <thead><tr><th>卡包</th><th>卡片数</th><th>目标</th></tr></thead>
         <tbody>
-          <tr><td><code>Core</code></td><td>1,000</td><td>A1–A2 语法接触；为学习者进入 A2 沉浸式教学做好准备。</td></tr>
-          <tr><td><code>Pareto 1</code></td><td>1,000</td><td>高频 B1–B2 词汇；延伸到 Core 未涉及的语域（旅行、公文、社交）。</td></tr>
-          <tr><td><code>Pareto 2</code></td><td>1,000</td><td>B2–C1 词汇；正式连接词、抽象语域、文化内容。</td></tr>
+          <tr><td><code>Core</code></td><td>1,000</td><td>A1 之前到 A2：可以进入 A2 课堂，阅读 B1 材料。</td></tr>
+          <tr><td><code>Pareto 1</code></td><td>1,000</td><td>A2 到 B1：频率次高的词汇，涵盖旅行、公务和社交语域。</td></tr>
+          <tr><td><code>Pareto 2</code></td><td>1,000</td><td>B1 到 B2：正式连接词、抽象语域、文化内容。</td></tr>
         </tbody>
       </table>
       </div>
 
-      <h3>英语卡包：独立单包</h3>
-      <p>英语的发行方式不同。每个英语卡包都是自成一体的 1,000 词词汇集，学习者按水平和兴趣挑选卡包，而不是按顺序完成。这里没有累进进程——完成一个英语卡包并不以另一个为前提。英语卡包分为两个结构类别：</p>
-      <ul>
-        <li><strong>水平包</strong>——把读者拉上一个台阶、并让其在那里站稳的词汇。免费的枢纽卡包《English Adept》跨越最长的攀升：从八年级以下的阅读水平接入，一路把学习者带到大学就绪，终点约在 C1。《English Advance》瞄准在社会中畅行无阻的实用英语：成年生活绕不开的表格、书信、公文与日常文件。它的指导原则是：一次做好、做彻底，此后再也不必为此费心。</li>
-        <li><strong>Roots 系列</strong>——付费卡包，沿英语的三个词源地层钻研英语词汇：《German Roots》（盎格鲁-撒克逊层）、《Norman Roots》（诺曼法语层）、《Latin Roots》（学术层）。三者之间的交叉引用，让赋予英语语域体系的历史同源对词一一浮现。</li>
-      </ul>
+      <h3>为英语母语者准备的英语</h3>
+      <p>两个免费的独立卡包，打磨你已经会说的英语。<em>English Adept</em>（1,000 张卡片）从日常用词一路攀升到大学水平的词汇，约 C1。<em>English Advance</em>（500 张卡片）涵盖成年生活中的实用英语：表格、信函、公文。付费的 <strong>Roots 系列</strong>通过词源训练英语词汇：<em>German Roots</em>（盎格鲁-撒克逊）和 <em>Norman Roots</em>（诺曼法语），在此之外还有 <em>Latin Roots</em> 和 <em>Greek Roots</em>，供对语言学好奇的人探索。</p>
+
+      <h3>The Guide</h3>
+      <p>一套为桌面角色扮演游戏主持人准备的规则卡组，取材于第五版系统参考文档（SRD），其课程页带第一次玩的玩家走完整个游戏。</p>
     </section>
 
     <section id="session">
-      <h2>训练环节与调度</h2>
-      <p>一次训练环节让每张卡片经过五个阶段。前四个以卡片为单位；第五个以集群为单位。</p>
+      <h2>训练与调度</h2>
+      <p>每张卡片经过四个步骤，然后调度器选出下一张卡片。以集群为单位，训练持续进行，直到集群可以挑战头目。</p>
       <div class="flowshots">
-        <img src="session_loop.png" alt="环节循环：每张卡片依次经过「听」「读」「重复」「评分」，随后调度器选出下一张卡片，循环继续。">
-        <img src="cluster_selection.png" alt="以集群为单位：训练持续进行，直到集群获得头目战资格；战斗的结果或为通过，或为再战。">
+        <img src="session_loop.png" width="856" height="280" alt="训练循环：每张卡片依次经过听、读、重复，最后评分；随后调度器选出下一张卡片，循环继续。">
+        <img src="cluster_selection.png" width="732" height="228" alt="以集群为单位：训练持续进行，直到集群获得头目战资格；头目战的结果是通过或再战。">
       </div>
 
       <h3>听</h3>
-      <p>目标单词出现在屏幕上的同时，Piper 文本转语音将它朗读出来。学习者准备好后，按键即可显示并朗读例句。这是首次接触。</p>
+      <p>目标单词出现并被朗读。你准备好后，按一个键显示并朗读例句。</p>
 
       <h3>读</h3>
-      <p>在每一步，把朗读过的内容自己大声读出来，既能巩固记忆，也能提升发音和开口的信心。随后学习者有时间解析句子、对照译文，并在语境中吸收语法。</p>
+      <p>每一行播放时，跟着大声读出来。然后慢慢琢磨这个句子：拆解它，对照译文，在语境中留意语法。</p>
 
       <h3>重复</h3>
-      <p>译文显示后，重播控制随之可用：<code>Enter</code> 重播目标单词，<code>6</code> 重播例句。此阶段重复次数不限；学习者准备好了再前进。</p>
+      <p><code>Enter</code> 重播单词，<code>6</code> 重播例句，次数不限。<code>8</code> 打开注释。</p>
 
       <h3>评分</h3>
-      <p>学习者在六级量表（0 到 5）上为自己的识记程度评分。评分会移动卡片在斐波那契间隔序列（1、2、3、5、8、13、21…天）中的位置，并以每档评分的最短间隔作为下限。评分 0 是特例——无论卡片先前处于什么位置，一律重置为 1 天。</p>
+      <p>你为自己的回忆程度打 0 到 5 分。评分让卡片在斐波那契间隔序列（1、2、3、5、8、13、21…天）上移动，每档评分都有最短间隔。按错了数字，<code>7</code> 撤销评分。</p>
       <div class="spec-wrap">
       <table class="spec-table">
-        <thead><tr><th>评分</th><th>含义</th><th>间隔变化</th></tr></thead>
+        <thead><tr><th>评分</th><th>游戏的评分指南</th><th>间隔变化</th></tr></thead>
         <tbody>
-          <tr><td><code>0</code></td><td>完全忘记。</td><td>重置为 1 天。</td></tr>
-          <tr><td><code>1</code></td><td>很差。</td><td>位置 −3（最短 1 天）。</td></tr>
-          <tr><td><code>2</code></td><td>较差。</td><td>位置 −2（最短 2 天）。</td></tr>
-          <tr><td><code>3</code></td><td>一般。</td><td>位置 −1（最短 3 天）。</td></tr>
-          <tr><td><code>4</code></td><td>良好。</td><td>位置不变（最短 5 天）。</td></tr>
-          <tr><td><code>5</code></td><td>完美。</td><td>位置 +1（最短 8 天）。</td></tr>
+          <tr><td><code>0</code> 空白</td><td>这辈子从没听过这个词！</td><td>重置为 1 天。</td></tr>
+          <tr><td><code>1</code> 错误</td><td>好像听过……但完全不认识。</td><td>后退 3 步（至少 1 天）。</td></tr>
+          <tr><td><code>2</code> 困难</td><td>答错了，但至少沾点边。</td><td>后退 2 步（至少 2 天）。</td></tr>
+          <tr><td><code>3</code> 一般</td><td>猜的，居然蒙对了。</td><td>后退 1 步（至少 3 天）。</td></tr>
+          <tr><td><code>4</code> 良好</td><td>答对了，但可能拼不出来。</td><td>保持不变（至少 5 天）。</td></tr>
+          <tr><td><code>5</code> 容易</td><td>这词已融入我的灵魂。</td><td>前进 1 步（至少 8 天）。</td></tr>
         </tbody>
       </table>
       </div>
-      <p>这个量表经过校准，只有苛刻的评分才能换来推进。只有 5 分能让卡片前进；4 分原地保持；1 到 3 分让卡片沿斐波那契日程后退；0 分把它重置为 1 天。每档评分的最短间隔防止卡片间隔因一次差评而崩塌，也为掌握规则提供了锚点。</p>
+      <p>只有 5 分能让卡片前进。4 分保持不变，1 到 3 分让它后退，0 分让它从头开始。</p>
 
       <h3>卡片掌握</h3>
-      <p>连续两个 5 分，卡片即告掌握。机制很直接：一个 5 分把卡片的最短间隔提升到 8 天；第二个 5 分把它推进到 13 天——掌握门槛。因此无论起点在哪里，连续两次完美回忆都能把一张卡片带到掌握。</p>
+      <p>间隔达到 13 天，卡片即告掌握，这需要连续两个 5 分：第一个把卡片提升到至少 8 天，第二个提升到 13 天。</p>
 
-      <h3>每日环节</h3>
-      <p>新卡片按集群顺序一次一张进入卡组；集群边界不会阻挡卡片的引入。每日卡片量遵循斐波那契比例——在一天的环节里，复习卡片与新卡片按相邻斐波那契数的比例抽取，两者之比趋近黄金分割率 φ。</p>
+      <h3>每日训练</h3>
+      <p>一天的学习量是到期复习的卡片加上师父给的新卡片额度，且不少于连击要求。新卡片按集群顺序加入。达到连击要求，连击就能保住；完成一整天的全部卡片，就能达成当天的 <strong>EPIC</strong>。</p>
 
       <h3>头目战，准备好了吗？</h3>
-      <p>当集群 80% 的卡片被掌握——即 80% 达到 13 天间隔——集群便获得头目战资格。开战并不要求掌握每一张卡片：但要获胜，你必须接连答对自己最难对付的两张卡片。战斗机制在下一节详述。</p>
+      <p>集群 80% 的卡片被掌握后，它的头目战便会开放。你不必掌握每一张卡片，但要获胜，必须连续答对这个集群里最难的两张卡片，下一节会详细说明。</p>
     </section>
 
     <section id="fight">
       <h2>头目战</h2>
-      <p>头目战是集群的毕业机制，也是集群退出活跃训练的唯一途径。与由自己打分的评分阶段不同，头目战是对抗性的，并且严格采用选择题。学习者与头目共处一条线性擂台；学习者从左端出发，头目站在更靠右的位置。任务是把头目推下擂台远端。相扑规则：台上只能留下一个。</p>
-      <p>每回合以集群中的一张卡片为题，数字键 1–8 上给出八个候选答案。答对，学习者沿赛道前进一格，头目同时被推得离远端更近一格。答错，学习者向近端倒滑两格，甚至跌落台下。学习者被推下近端后，当天将无法再挑战该集群的头目战，须待次日。头目被推过远端，即被击败，这个集群也随之被你击败。</p>
-      <a class="bossfight" href="https://flashboss-demo.pages.dev/">
-        <img class="bf-img" src="boss-arena.png" alt="头目战擂台：学习者与头目共享的一条水平赛道，远端设有标记。">
-        <p class="bf-text">擂台：学习者（左）与头目（右）共享的一条水平赛道，远端设有标记——头目的出口。答对一题，学习者前进一格，头目被推得离那一端更近一格；答错一题，学习者倒退两格。第 1–2 格抽取集群中最简单的卡片，第 3–4 格抽取最难的。跌下近端，集群当日锁定，次日方可再战；把头目推过远端，集群即被击败。</p>
-        <span class="bf-hint">点击开战</span>
-      </a>
-      <p>战斗中的卡片排序是有意设计的。第 1、2 格从集群最简单的卡片中抽取——一段热身，让学习者先建立位置优势。第 3、4 格抽取集群最难的：卡组里最薄弱的词，在学习者刚刚站稳脚跟时立即送上。在第 3 或第 4 格答错，学习者倒退两格——落回第 1 或第 2 格——而且从那一刻起，答错的卡片会被重新归类为该学习者最容易的卡片。不巧的是，这意味着它正等在那里：同一张卡片，此刻就守在学习者刚刚落回的简单格位上。集群最薄弱的卡片未被掌握之前，这个集群就无法被击败。</p>
-      <p>设计依据见第 7 节。简而言之：头目战注入一种有边界、低代价的压力源，制造真实的提取压力，却没有现实语言失败的后果。它还提供了一个明确的成功状态——击败集群——这是间隔重复本身那种没有终点的节奏所缺少的。</p>
+      <p>头目战是集群毕业的唯一途径。评分步骤由你自己评估；头目战是一场测试。你和头目共用一条赛道：四格，头目身后是边缘。相扑规则：答对，你前进一格，把头目推向边缘；答错，你后退两格。</p>
+      <figure class="shot">
+        <img src="about-boss-fight.webp" width="1200" height="675" loading="lazy" alt="German Core 中的一场头目战：题目「翻译：lamp！」，例句 Can you turn on the lamp?，按键 1 到 8 上的八个答案，手柄光标停在 Lampe 上，下方是英雄和头目所在的赛道，底栏为「选择 1-8 • 9 撤退」。">
+        <figcaption>German Core 中的一场头目战：八个答案在按键 1 到 8 上（也可用手柄），赛道在下方。<a href="https://flashboss-demo.pages.dev/">在浏览器中试打一场</a>。</figcaption>
+      </figure>
+      <p>每回合出示集群中的一张卡片。你在按键 <code>1</code> 到 <code>8</code> 上的八个答案中选一个；如果课程提供输入武器，也可以直接打出这个词。在第 4 格答对，头目倒下：这个集群被征服。在第 1 或第 2 格答错，你就会跌落：这个集群锁定到明天。</p>
+      <p>卡片的顺序：第 1、2 格抽取你最容易的卡片，一段热身，把你安然送过跌落的危险，送进第 3、4 格：这个集群里你最具挑战性的卡片。在那里答错一题，你会退回第 1 或第 2 格，但你仍然卡在同一道题上。再试一次。这一次，你跌下去了。明天你回来时，猜猜哪道题在等着你？</p>
+      <p>输掉的头目战会列出你最具挑战性的八个单词；<code>8</code> 在目标语言和你的母语之间切换。设计依据见<a href="#pedagogy">教学设计</a>：头目战加入一种有边界的私密压力，制造真实的提取压力，并提供一个间隔重复本身所缺少的明确成功状态。</p>
+    </section>
+
+    <section id="challenges">
+      <h2>挑战</h2>
+      <p>在大门画面按 <code>8</code>，进入挑战页面。</p>
+      <ul>
+        <li><strong>每周挑战。</strong>每周三个头目，从你当前的层级中抽取。每周随月相更替，同一课程、同一层级的所有玩家面对同样的三个头目。每周挑战的战斗是练习：从不改变你卡片的日程，也不影响你的连击。</li>
+        <li><strong>层级跳过挑战。</strong>一场分级测试，从第一天起就开放：连续挑战一个层级的所有头目，共三条命。获胜，整个层级即算完成。</li>
+      </ul>
+      <p>在两次训练之间，<strong>复习模式</strong>（圣所中按 <code>5</code>）把你学过的单词变成游戏，例如拼写练习、反义词，以及德语的 <em>der, die, das</em>。</p>
     </section>
 
     <section id="pedagogy">
       <h2>教学设计</h2>
-      <p>FlashBoss 的架构建立在二语习得与认知心理学的既有研究之上。相关基础如下：</p>
+      <p>FlashBoss 的设计参考了二语习得与认知心理学的既有研究成果。</p>
 
       <h3>可理解输入</h3>
-      <p>Krashen 的输入假说 [1] 认为，当输入略高于当前水平——既足以读懂、又足以拓展——语言习得最为有效。FlashBoss 的例句经过精心构造，目标单词通常是句中唯一的未知成分；句子的其余部分取自调度器已经引入的词汇。对处于训练中的学习者，这把可理解度校准在约 80–95%，让每个句子落在 <em>i+1</em> 区间。</p>
+      <p>Krashen 的输入假说 [1] 认为，学习者从略高于当前水平的输入中习得语言效果最好：足够可理解，能够解析；又足够有难度，能够拓展（<em>i+1</em>）。FlashBoss 的例句主要由已学过的词构成，所以目标单词通常是句中主要的新元素。</p>
 
       <h3>提取练习</h3>
-      <p>主动回忆比重复阅读带来更牢固的长期记忆 [2]。评分阶段强制学习者在译文揭晓<em>之前</em>完成提取，让测试效应作用于每一次卡片曝光。卡片不是被动展示的；它们被主动回忆、自我评估。</p>
+      <p>回忆比重读带来更牢固的长期记忆 [2]。每张卡片都要求你在译文出现之前先回忆，头目战则在压力下检验回忆。</p>
 
       <h3>间隔重复</h3>
-      <p>记忆沿一条可预测的曲线衰减 [3]。在即将遗忘之际复习一张卡片，比集中重复更高效地巩固记忆痕迹。斐波那契间隔序列是逼近遗忘曲线的若干种日程之一；此处选用它，是因为它简单、稳定，而且进程对学习者来说一目了然。</p>
+      <p>记忆沿一条可预测的曲线衰减 [3]，在即将遗忘之际复习，比集中重复更能巩固记忆。斐波那契序列是逼近这条曲线的几种日程之一，选用它是因为它简单，学习者也能看懂它的进程。</p>
 
       <h3>合意困难</h3>
-      <p>在编码与提取时付出的努力，会转化为更牢固的记忆 [4]。评分量表把后退设为默认，从而落实合意困难：低于 5 的评分要么让卡片原地不动，要么把它沿斐波那契日程向后推。只有毫不含糊的回忆才赢得前进，而掌握需要连续两次这样的回忆。在集群完成显著多数之前，集群的全部卡片都留在流通中，但已经熟知的词不会与更值得练习的材料争夺注意力。</p>
+      <p>学习和提取时付出的努力能改善记忆保持 [4]。评分量表把保持不变或后退设为默认：只有清晰的回忆才能让卡片前进，而掌握需要连续两次清晰的回忆。熟知的词退出每日复习，把注意力留给需要它的词。</p>
+
+      <h3>边读边说</h3>
+      <p>大声读出的词比默读的词记得更牢：这就是产出效应 [5]。开口说话在视觉痕迹之外，又加上运动痕迹和听觉痕迹，所以 FlashBoss 请你把每一行都大声读出来。</p>
 
       <h3>情感层面的设计</h3>
-      <p>高焦虑会削弱习得 [1]。头目战的设计是在不抬高情感过滤器的前提下引入压力：代价有边界（一场败仗只损失一天，而不是在真实对话中失去立足之地），系统是私密的，也不存在任何永久记录。这种压力的火候经过刻意拿捏：锋利到足以聚焦提取，又浅到足以保全习得所需的条件。</p>
+      <p>焦虑会妨碍习得 [1]。头目战增加压力，同时让代价保持很小：输掉一场只损失一天，不会在对话中丢面子，而且一切都在私下进行。压力锋利到足以集中提取，又轻到足以让学习保持舒适。</p>
 
       <h3>先输入，后输出</h3>
-      <p>单独训练时，接受性技能的发展天然快于产出性技能。在要求产出之前，先让学习者浸润在高理解度的输入里，与儿童习得母语的路径一致，也让词汇和语法先变得可解析，再变得可调用。FlashBoss 是完整学习管线中输入的那一半；产出练习——口语、写作、互动——交给 FlashBoss 无意取代的工具去完成。</p>
+      <p>FlashBoss 先建立理解，让词汇和语法在你需要产出之前就已能被解析。它是完整学习路径中输入的那一半；口语、写作和会话属于它无意取代的工具和老师。</p>
     </section>
 
     <section id="scope">
       <h2>训练范围</h2>
       <p>FlashBoss 训练：</p>
       <ul>
-        <li>目标语言的词汇与识别。</li>
+        <li>目标语言的词汇识别。</li>
         <li>句子层面的阅读理解。</li>
-        <li>通过 TTS 的听力理解。</li>
-        <li>在语境接触中附带习得的语法。</li>
-        <li>小句层面的阅读流利度。</li>
+        <li>通过语音进行的听力理解。</li>
+        <li>在语境中吸收的语法。</li>
+        <li>层级 0 中的文字及其发音。</li>
+        <li>输入式头目战和复习游戏中的拼写。</li>
       </ul>
       <p>FlashBoss 不训练：</p>
       <ul>
-        <li>书面产出。</li>
-        <li>会话流利度。</li>
-        <li>交流中的修补策略。</li>
+        <li>自由写作。</li>
+        <li>会话。</li>
+        <li>实时交流中的修补策略。</li>
       </ul>
-      <p>学会开口使用一门新语言，最有力的方式是会话式沉浸课堂——与追求同一目标的同伴为伍，由懂行的老师引路。地理条件让它遥不可及时，在线辅导与会话课程能完成同样的工作；成本成为障碍时，哪怕一个聊天机器人也能顶上——一个练习开口的地方，也是提出 FlashBoss 学习途中冒出的问题的地方。</p>
+      <p>学会说一门新语言，最有力的方式是会话课：有目标相同的同伴，有懂行的老师。地理条件让它遥不可及时，在线辅导是现实的选择；成本成为障碍时，哪怕一个聊天机器人也能顶上，作为练习开口的地方，也可以向它提出 FlashBoss 学习中冒出的问题。</p>
     </section>
 
     <section id="effective">
-      <h2>高效使用 FlashBoss</h2>
+      <h2>用好 FlashBoss</h2>
 
-      <h3>掌控你的学习量</h3>
-      <p>你可以通过三种主要方式控制每日学习量：选择师父；越过连击要求，去争取每日 <strong>EPIC</strong> 奖励（推荐）；第三，一纸契约——EPIC 到手之后，你可以选择再多学一天，换取一枚<em>驱动</em>（drive）令牌。但与魔法打交道，务必小心。</p>
-      <p><strong>你的师父（每日连击）。</strong>你选择的师父设定每日要求——每天 8 到 34 张卡片（师父详见第 3 节）。只完成最低要求也始终保得住连击、走得动进度，想多学随时可以。</p>
-      <p><strong>EPIC。</strong>在层级的第一天——它的奠基日——EPIC 环节最多提供你每日要求三倍的新卡片。这是理想的开局：它把足够的词汇装进循环，让间隔重复得以运转。可领取的卡片数逐日起伏。</p>
-      <p><strong>魔典（那纸契约）。</strong>魔典环节把下一天提前——明天的复习加上一批新分配的卡片，今天做完。它就是字面意义上的「今天干完明天的活」，完成后赢得一枚<em>驱动</em>令牌：一天假期，存起来，留到你需要的时候。</p>
+      <h3>你的每日学习量</h3>
+      <p><strong>你的师父</strong>设定最低要求：达到连击要求，连击就能保住。</p>
+      <p><strong>EPIC</strong> 是完整的一天：所有到期的卡片加上当天的新卡片。在一个层级的第一天，也就是它的<em>奠基日</em>，EPIC 训练最多提供连击要求三倍的新卡片。接受它：它把足够多的单词放进循环，让间隔重复发挥作用。奠基日（任何新层级的第一天）不能使用魔典。</p>
+      <p><strong>魔典</strong>把明天的卡片提前到今天。全部完成，你就获得一点<em>驱动力</em>，在你错过的一天保住你的连击。第一次使用之前，请先阅读它的使用说明。</p>
 
       <h3>大声读出来</h3>
-      <p>每条提示播放时，都跟着说出来。开口产出不只是练发音：让句子在你口中成形，会在视觉之外同时调用运动记忆与听觉记忆，于是每张卡片同时刻进多条通道——比默读留下的痕迹更丰富、更持久。生成语言而不只是识别语言，本身就是一次提取，而提取正是记忆得以凝固的机制；由此建立的开口信心，则是不断复利的额外收获。</p>
+      <p>每一行播放时，都跟着大声说出来。说出一个句子，会给这个词的记忆加上声音和动作；在例句上下过苦功，日常说话相比之下就易如反掌。</p>
 
-      <h3>战败之后</h3>
-      <p>一场失败的头目战只是小小的挫折。战败画面会列出你答错的词，并可按 <code>8</code> 在目标语言与译文语言之间切换。在困难格位（3–4）答错的卡片，从那时起被重新归类为你最容易的卡片，因此它会出现在下次挑战的开局格位。那张卡片没有被答对之前，集群无法被击败——曾经击倒你的词，成了战斗结束前你必须跨过的门。一个集群可能要打上好几次，但明天总会到来。</p>
+      <h3>输掉的头目战</h3>
+      <p>输掉一场头目战只是小小的挫折。仔细看看战败画面列出的八个单词；击败你的那张卡片会在你下次挑战的开头出现，不答对它，战斗就不会结束。一个集群常常要打不止一次，而明天总会到来。</p>
 
-      <h3>预期进程</h3>
-      <p>坚持的学习者会在两到六个月内完成 Core。FlashBoss 会制造一种「懂得比实际多」的错觉，因为它让你待在一个由你认识的语言构成的气泡里，以受控的方式向外扩张。你的理解会有很大的空缺，但只要坚持下去，空缺终会合拢。而在此期间，你每天都比昨天多懂一点。祝你的语言之旅一路顺利——Odiin 师父与 Claude 师父。</p>
+      <h3>预期</h3>
+      <p>FlashBoss 让你待在一个由你认识的语言构成的气泡里，每天把它撑大一点，所以你可能会觉得自己懂得比实际更多。你的理解会有空缺；坚持下去，空缺终会合拢。与此同时，你每天都多懂一点。祝你的语言之旅一路顺利。Odiin 师父与 Claude 师父。</p>
     </section>
 
     <div class="references">
       <h3>参考文献</h3>
       <ol>
-        <li>Krashen, S. D. (1982). <em>Principles and Practice in Second Language Acquisition</em>. Pergamon. (Input hypothesis; affective filter.)</li>
-        <li>Roediger, H. L., &amp; Karpicke, J. D. (2006). Test-enhanced learning: taking memory tests improves long-term retention. <em>Psychological Science</em>, 17(3), 249–255.</li>
-        <li>Ebbinghaus, H. (1885). <em>Über das Gedächtnis</em>. Duncker &amp; Humblot. (Forgetting curve, precursor to spaced repetition; cf. Leitner, 1972.)</li>
-        <li>Bjork, R. A. (1994). Memory and metamemory considerations in the training of human beings. In <em>Metacognition: Knowing about Knowing</em>. MIT Press. (Desirable difficulty.)</li>
+        <li>Krashen, S. D. (1982). <em>Principles and practice in second language acquisition</em>. Pergamon. (Input hypothesis; affective filter.)</li>
+        <li>Roediger, H. L., &amp; Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. <em>Psychological Science</em>, 17(3), 249–255.</li>
+        <li>Ebbinghaus, H. (1885). <em>Über das Gedächtnis</em>. Duncker &amp; Humblot. (The forgetting curve.)</li>
+        <li>Bjork, R. A. (1994). Memory and metamemory considerations in the training of human beings. In J. Metcalfe &amp; A. P. Shimamura (Eds.), <em>Metacognition: Knowing about knowing</em>. MIT Press. (Desirable difficulty.)</li>
+        <li>MacLeod, C. M., Gopie, N., Hourihan, K. L., Neary, K. R., &amp; Ozubko, J. D. (2010). The production effect: Delineation of a phenomenon. <em>Journal of Experimental Psychology: Learning, Memory, and Cognition</em>, 36(3), 671–685.</li>
       </ol>
     </div>
 
@@ -484,11 +522,13 @@ nav.fbnav .lang-switch{margin-left:0;}
 
 <footer>
   <span class="footer-links">
-    <a href="home.zh.html">首页</a><span class="div">·</span>
+    <a href="home.zh.html">主页</a><span class="div">·</span>
     <a href="packs.zh.html">卡包</a><span class="div">·</span>
+    <a href="voices.zh.html">语音</a><span class="div">·</span>
     <a href="resources.zh.html">资源</a><span class="div">·</span>
-    <a href="manual/">攻略指南（beta）</a><span class="div">·</span>
+    <a href="manual/index.html#zh">手册</a><span class="div">·</span>
     <a href="press.html">媒体资料</a><span class="div">·</span>
+    <a href="report.html">报告问题</a><span class="div">·</span>
     <a href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-about&l=schinese">steam</a>
   </span>
 </footer>
