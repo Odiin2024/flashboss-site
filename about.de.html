@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Wie FlashBoss unterrichtet — Technische Referenz | FlashBoss</title>
-<meta name="description" content="Technische Referenz zu FlashBoss — Inhaltsarchitektur, Session-Mechanik, das Bossfight-Abschlusssystem und die wirkenden Designelemente.">
+<title>Wie FlashBoss unterrichtet | FlashBoss</title>
+<meta name="description" content="Technische Referenz zu FlashBoss: Inhaltsarchitektur, Stufe 0, Meister und Tempo, die Planung nach Spaced Repetition, der Bosskampf, die Challenges und die Forschung dahinter.">
 
 <meta property="og:type" content="article">
-<meta property="og:title" content="Wie FlashBoss unterrichtet — Technische Referenz">
-<meta property="og:description" content="Inhaltsarchitektur, Session-Mechanik, das Bossfight-Abschlusssystem und die wirkenden Designelemente.">
+<meta property="og:title" content="Wie FlashBoss unterrichtet: technische Referenz">
+<meta property="og:description" content="Inhaltsarchitektur, Sitzungsmechanik, der Bosskampf und die Forschung dahinter.">
 <meta property="og:image" content="https://odiin2024.github.io/flashboss-site/website_image.png">
 <meta property="og:url" content="https://odiin2024.github.io/flashboss-site/about.de.html">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Wie FlashBoss unterrichtet — Technische Referenz">
-<meta name="twitter:description" content="Die Pädagogik und Mechanik hinter FlashBoss — verständlicher Input, Abrufübung, Spaced Repetition und das Bossfight-Abschlusssystem.">
+<meta name="twitter:title" content="Wie FlashBoss unterrichtet: technische Referenz">
+<meta name="twitter:description" content="Die Pädagogik und Mechanik hinter FlashBoss: verständlicher Input, Abrufübung, Spaced Repetition und der Bosskampf.">
 <meta name="twitter:image" content="https://odiin2024.github.io/flashboss-site/website_image.png">
 
 <link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
@@ -31,7 +31,8 @@
 <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
 <style>
 /* ============================================================
-   FlashBoss — How it teaches (about.html).
+   FlashBoss — How it teaches (about.de.html). German twin of the
+   English overhaul of 2026-12-02.
    House terminal standard: home.png hero strip, neutral amber
    terminal body. A long technical reference — TOC, spec tables,
    ASCII diagrams, citations — in the same skin as the rest of
@@ -88,6 +89,8 @@ nav .lang-menu a[aria-current="true"]:hover{color:var(--bg);}
 .hero .crumb{font-size:12px; letter-spacing:.2em; text-transform:uppercase; color:var(--accent);}
 .hero h1{font-size:clamp(34px,7vw,60px); margin:13px 0 12px; font-weight:800; letter-spacing:-.01em;}
 .hero .subtitle{max-width:62ch; color:var(--dim); font-size:15px;}
+.hero .updated{margin-top:14px; font-size:11px; letter-spacing:.12em; text-transform:uppercase; color:var(--faint);}
+figure.shot figcaption a{color:var(--accent);}
 
 /* TOC */
 .toc{position:relative; border:1px solid var(--line); border-left:2px solid var(--accent); background:var(--panel); padding:20px 24px 18px; margin:42px 0 12px;}
@@ -106,6 +109,7 @@ section:first-child{border-top:0;}
 h2{counter-increment:sec; font-size:clamp(22px,4.5vw,30px); font-weight:800; letter-spacing:-.01em; color:var(--ink); margin-bottom:14px;}
 h2::before{content:counter(sec) ".  "; color:var(--accent); font-weight:800;}
 h3{font-size:15px; font-weight:700; color:var(--accent); margin:22px 0 6px; letter-spacing:.02em;}
+h4{font-size:13px; font-weight:700; color:var(--ink); margin:18px 0 4px; letter-spacing:.06em; text-transform:uppercase;}
 p{margin-bottom:14px; color:color-mix(in oklab, var(--ink), var(--dim) 30%); font-size:15px;}
 p:last-child{margin-bottom:0;}
 em{color:var(--ink); font-style:italic;}
@@ -228,24 +232,26 @@ nav.fbnav .lang-switch{margin-left:0;}
   <div class="wrap">
     <div class="crumb">Technische Referenz</div>
     <h1>Wie FlashBoss unterrichtet</h1>
-    <p class="subtitle">Inhaltsarchitektur, Session-Mechanik, das Bossfight-Abschlusssystem und die wirkenden Designelemente.</p>
+    <p class="subtitle">Inhaltsarchitektur, Sitzungsmechanik, der Bosskampf und die Forschung dahinter.</p>
+    <p class="updated">Stand: Dezember 2026</p>
   </div>
 </header>
 
 <div class="wrap">
 
-  <nav class="toc" aria-label="Table of contents">
+  <nav class="toc" aria-label="Inhaltsverzeichnis">
     <div class="toc-title">Inhalt</div>
     <ol>
       <li><a href="#overview">Überblick</a></li>
       <li><a href="#architecture">Inhaltsarchitektur</a></li>
-      <li><a href="#masters">Meister</a></li>
-      <li><a href="#packs">Pack-Struktur</a></li>
-      <li><a href="#session">Session-Struktur und Planung</a></li>
-      <li><a href="#fight">Der Bossfight</a></li>
+      <li><a href="#masters">Meister und Tempo</a></li>
+      <li><a href="#packs">Packs und Kurse</a></li>
+      <li><a href="#session">Sitzungen und Planung</a></li>
+      <li><a href="#fight">Der Bosskampf</a></li>
+      <li><a href="#challenges">Challenges</a></li>
       <li><a href="#pedagogy">Pädagogisches Design</a></li>
       <li><a href="#scope">Umfang</a></li>
-      <li><a href="#effective">FlashBoss effektiv nutzen</a></li>
+      <li><a href="#effective">FlashBoss gut nutzen</a></li>
     </ol>
   </nav>
 
@@ -253,227 +259,259 @@ nav.fbnav .lang-switch{margin-left:0;}
 
     <section id="overview">
       <h2>Überblick</h2>
-      <p>FlashBoss ist eine Desktop-Terminal-Anwendung zum Vokabelerwerb. Sie verbindet einen Spaced-Repetition-Scheduler, konstruierte Beispielsätze mit Sprachausgabe, thematische Inhalts-Cluster und einen Bossfight-Abschlussmechanismus. Das System ist darauf ausgelegt, rezeptive Fertigkeiten — Lesen, Hören und Verstehen — in der Zielsprache zu entwickeln.</p>
-      <p>Ein einzelnes Core-Pack enthält 1.000 Karten und liefert über 5.000 Wörter zielsprachlichen Input im Kontext. Die Pareto-Erweiterungspacks fügen jeweils über 10.000 Wörter hinzu, aufgebaut um den höchstfrequenten noch nicht abgedeckten Wortschatz. Unterstützte Sprachen sind Englisch, Deutsch, Spanisch, Italienisch, Französisch, Latein, Swahili, Esperanto und Toki Pona.</p>
+      <p>FlashBoss ist ein Desktop-Spiel zum Vokabellernen, für Windows, Mac und Linux, gespielt mit Tastatur oder Gamecontroller. Es verbindet einen Spaced-Repetition-Planer, Beispielsätze, gesprochen von neuronalen Offline-Stimmen, thematische Cluster von Wörtern und einen Bosskampf, mit dem jedes Cluster abgeschlossen wird. Es trainiert rezeptive Fertigkeiten: Lese- und Hörverstehen in der Zielsprache.</p>
+      <p>Ein Core-Pack enthält 1.000 Karten und in seinen Beispielsätzen über 5.000 Wörter zielsprachlichen Input; jedes Pareto-Pack fügt 1.000 Karten und über 10.000 Wörter hinzu. Die Sprachkurse sind Englisch, Deutsch, Spanisch, Französisch, Italienisch, Esperanto, Latein, Swahili, Indonesisch, Russisch und Toki Pona; Arabisch und Persisch sind im Test. Die Oberfläche und in jedem Sprachkurs die Übersetzungen, Notizen und Lektionen gibt es in sieben Lesesprachen: Englisch, Deutsch, Spanisch, Japanisch, vereinfachtes Chinesisch, Russisch und Arabisch, dessen Oberfläche von rechts nach links läuft.</p>
     </section>
 
     <section id="architecture">
       <h2>Inhaltsarchitektur</h2>
-      <p>Dieser Abschnitt beschreibt die interne Struktur, die allen FlashBoss-Packs gemeinsam ist. Die Organisation auf Pack-Ebene — wie Packs zusammenspielen und wie sich fremdsprachige Packs von den englischen unterscheiden — ist in Abschnitt 4 dokumentiert.</p>
 
       <h3>Karte</h3>
-      <p>Jede Karte trägt bis zu fünf Textfelder und zwei Audio-Assets. Nur die zielsprachlichen Felder werden vertont:</p>
+      <p>Jede Karte ist eine Kaskade: Ihre fünf Textfelder erscheinen nacheinander, immer in derselben Reihenfolge. Es gibt zwei Formate.</p>
+      <h4>Standardformat</h4>
+      <p>Die Sprachkurse.</p>
       <div class="spec-wrap">
       <table class="spec-table">
-        <thead><tr><th>Feld</th><th>Inhalt</th><th>TTS</th></tr></thead>
+        <thead><tr><th>Feld</th><th>Inhalt</th><th>Vertont</th></tr></thead>
         <tbody>
-          <tr><td><code>Zielwort</code></td><td>Die trainierte Vokabel. In Sprachen mit Genus trägt sie ihren Artikel, farbcodiert nach Genus.</td><td>Ja</td></tr>
-          <tr><td><code>Übersetzung</code></td><td>Die Bedeutung des Zielworts in der Muttersprache des Lernenden.</td><td>Nein</td></tr>
-          <tr><td><code>Beispielsatz</code></td><td>Ein konstruierter Satz, der das Zielwort in einen Kontext setzt und nur Wortschatz verwendet, den der Scheduler bereits eingeführt hat.</td><td>Ja</td></tr>
-          <tr><td><code>Beispielübersetzung</code></td><td>Eine idiomatische Wiedergabe des Beispielsatzes in der Muttersprache des Lernenden.</td><td>Nein</td></tr>
-          <tr><td><code>Notizen</code></td><td>Etymologie, eine grammatische Anmerkung, ein zweites Beispiel oder eine Synonymgruppe. Optional.</td><td>Nein</td></tr>
+          <tr><td><code>TargetWord</code></td><td>Das trainierte Wort. In Sprachen mit Genus trägt es seinen Artikel, farbcodiert nach Genus.</td><td>Ja</td></tr>
+          <tr><td><code>ExampleSentence</code></td><td>Ein Satz, der das Wort in einen Kontext stellt, überwiegend aus Wörtern gebaut, die früher im Kurs vorkamen.</td><td>Ja</td></tr>
+          <tr><td><code>ExampleTranslation</code></td><td>Eine idiomatische Wiedergabe des Satzes in deiner Lesesprache.</td><td>Nein</td></tr>
+          <tr><td><code>Translation</code></td><td>Die Bedeutung des Worts in deiner Lesesprache.</td><td>Nein</td></tr>
+          <tr><td><code>Notes</code></td><td>Grammatik, Etymologie, verwandte Wörter. Optional.</td><td>Nein</td></tr>
         </tbody>
       </table>
       </div>
-      <p>Die Sprachausgabe wird nur auf die zielsprachlichen Felder angewendet. Diese Asymmetrie ist beabsichtigt: Ziel ist es, den Lernenden in der Phonologie der Zielsprache zu sättigen, während das muttersprachliche Gerüst still und unaufdringlich bleibt.</p>
+      <h4>Immersionsformat</h4>
+      <p>English Adept, English Advance und die Roots-Reihe, ganz auf Englisch unterrichtet.</p>
+      <div class="spec-wrap">
+      <table class="spec-table">
+        <thead><tr><th>Feld</th><th>Inhalt</th><th>Vertont</th></tr></thead>
+        <tbody>
+          <tr><td><code>TargetWord</code></td><td>Das trainierte Wort.</td><td>Ja</td></tr>
+          <tr><td><code>FirstExample</code></td><td>Ein erster Satz, der das Wort in einen Kontext stellt.</td><td>Ja</td></tr>
+          <tr><td><code>Definition</code></td><td>Die Bedeutung des Worts, auf Englisch.</td><td>Nein</td></tr>
+          <tr><td><code>SecondExample</code></td><td>Ein zweiter Satz mit dem Wort. Erst jetzt kannst du die Karte bewerten.</td><td>Ja</td></tr>
+          <tr><td><code>Notes</code></td><td>Etymologie, Synonyme und Antonyme. Optional.</td><td>Nein</td></tr>
+        </tbody>
+      </table>
+      </div>
+      <p>Du hörst die Laute der Zielsprache so oft wie möglich, während das Gerüst in deiner eigenen Sprache stumm bleibt. Die Stimmen sind neuronale Text-to-Speech-Modelle von Piper, die offline auf deinem Rechner laufen; die <a href="voices.de.html">Stimmen-Seite</a> spielt jede einzelne ab. <code>Ctrl+P</code> öffnet das Fenster PiperTTS, das jeden eingefügten Text mit der Stimme des Kurses vorliest, den du gerade lernst.</p>
 
       <h3>Cluster</h3>
-      <p>Ein Cluster ist eine thematische Gruppe von Karten — die Fortschrittseinheit in FlashBoss. Cluster werden gemeinsam eingeführt, gemeinsam trainiert und gemeinsam über einen einzigen Bossfight abgeschlossen. Cluster-Themen sind konkret und eng gefasst: <em>Zahlen und Zeit</em>, <em>Reise und Unterkunft</em>, <em>Regionale Küche</em>, <em>Soziale Rollen und Menschen</em>.</p>
+      <p>Ein Cluster ist eine thematische Gruppe von etwa 25 Karten, in den meisten Kursen 20 bis 33, und die Einheit des Fortschritts. Seine Karten werden gemeinsam trainiert und gemeinsam über einen einzigen Bosskampf abgeschlossen. Die Themen sind konkret und eng gefasst: <em>Zahlen und Zeit</em>, <em>Grüße und Befehle</em>, <em>Reise und Unterkunft</em>, <em>Soziale Rollen und Menschen</em>.</p>
 
       <h3>Stufe</h3>
-      <p>Cluster liegen innerhalb von Stufen. Ein Core-Pack enthält fünf Stufen, die jeweils typischerweise rund acht Cluster umfassen. In fremdsprachigen Packs ist die Stufenzugehörigkeit eine Schwierigkeitsschranke: Sie bestimmt, welche Grammatikstrukturen in den Beispielsätzen eines Clusters vorkommen dürfen. Beispielsätze der Stufe 3 sind auf Präsens, Imperativ und Präteritum beschränkt; Stufe 4 fügt Imperfekt und Konditional hinzu; Stufe 5 öffnet die volle Grammatik einschließlich Konjunktiv. In den englischen Packs wird das Stufensystem thematisch statt syntaktisch genutzt — die Stufenzugehörigkeit spiegelt den Themenbereich wider (z. B. <em>Formulare und Dokumente</em>, <em>Soziales und E-Mail</em>, <em>Verwechselbare Wörter</em>) statt grammatischer Komplexität.</p>
+      <p>Cluster liegen in Stufen. Ein Core-Pack hat fünf Stufen mit je etwa acht Clustern, rund 200 Karten pro Stufe. In einem Sprachkurs staffelt die Stufe auch die Grammatik der Beispielsätze. In German Core bleibt Stufe 1 bei Präsens, Imperativ und einfachen Modalverben; Stufe 2 bringt das Perfekt und Nebensätze mit <em>weil</em> und <em>dass</em>; Stufe 3 das Präteritum und reflexive Verben; Stufe 4 den Konjunktiv II. Jeder Kurs legt seine eigene Leiter fest. Ab Stufe 2 stammen die meisten Wörter eines Satzes aus früheren Stufen (in German Core etwa 70 %), sodass jedes neue Wort in vertrauter Gesellschaft ankommt. In English Adept, English Advance und der Roots-Reihe gruppieren die Stufen die Wörter stattdessen nach Themen.</p>
+
+      <h3>Stufe 0: die Schrift</h3>
+      <p>Vor Stufe 1 bietet jeder Kurs Stufe 0 an, die seine Schrift und seine Laute lehrt. Es gibt eine Karte für jeden Buchstaben, dazu Zeichen und Rechtschreibregeln, wo die Schrift sie hat, jeweils mit Wörtern, die ihn am Anfang, in der Mitte und am Ende verwenden, alle vertont. Buchstaben, die wie in deinem eigenen Alphabet klingen, sind als geschenkt markiert; falsche Freunde werden gekennzeichnet. Die Bosse der Stufe 0 bekämpfst du nach Gehör. Sie ist freiwillig und sperrt nie den Wortschatz, und wer sie einmal bezwingt, hat sie für jeden Kurs dieser Sprache.</p>
+      <figure class="shot">
+        <img src="about-tier0-letter.webp" width="1200" height="675" loading="lazy" alt="Eine Buchstabenkarte der Stufe 0 in German Core: der Buchstabe Y, gekennzeichnet als falscher Freund und Vokal, gesprochen wie das deutsche ü, mit Yak, System und Hobby als Beispielen für Anfang, Mitte und Ende, und der Fußzeile „Press 1-4 for audio“.">
+        <figcaption>Stufe 0 in German Core: Für englischsprachige Lesende ist Y ein falscher Freund. Die Tasten 1 bis 4 spielen den Namen des Buchstabens und drei Wörter ab.</figcaption>
+      </figure>
 
       <h3>Lektion</h3>
-      <p>Lektionen sind Referenzseiten, die an bestimmte Karten geheftet sind — Begleitmaterial, das eine Karte durch das Training begleitet. Wenn eine Karte mit zugehöriger Lektion zum ersten Mal erscheint, erscheint die Lektion daneben. Jedes Mal, wenn die Karte nach dem Spaced-Repetition-Zeitplan wieder auftaucht, taucht die Lektion mit ihr auf. Lektionen sind daher dauerhafte Referenz, keine einmaligen Einblendungen. Wer den Inhalt einer Lektion verinnerlicht hat, kann sie einzeln deaktivieren: Die Karte wird weiter trainiert, die Lektion erscheint nicht mehr.</p>
+      <p>Lektionen sind kurze Referenzseiten, die an bestimmte Karten geheftet sind. Eine Lektion öffnet sich mit ihrer Karte und kehrt jedes Mal mit ihr zurück, bis der Boss des Clusters fällt; mit <code>7</code> sperrst du eine Lektion, die du verinnerlicht hast. Lektionen sprechen, wenn du sie darum bittest: Jede vertonte Zeile spielt auf ihrer Taste, sodass du in deinem Tempo liest und zuhörst, wenn du so weit bist.</p>
     </section>
 
     <section id="masters">
-      <h2>Meister</h2>
-      <p>Bevor das Training beginnt, wählt der Lernende einen Meister — die Leitfigur, die das tägliche Tempo vorgibt. Ein Meister legt die <em>Streak-Vorgabe</em> fest: die Anzahl der Karten, die täglich fällig sind, um den Streak am Leben zu halten — von 8 bis 34 Karten, etwa 5 bis 30 Minuten Lernzeit.</p>
+      <h2>Meister und Tempo</h2>
+      <p>Bevor das Training beginnt, wählst du einen Meister, die Leitfigur, die dein tägliches Tempo bestimmt. Ein Meister legt zwei Zahlen fest: das <em>Serienziel</em>, die Karten, die du täglich schaffen musst, damit deine Serie hält (8 bis 34), und das <em>Kontingent neuer Karten</em>, wie viele ungesehene Karten täglich in dein Deck kommen (3 bis 13). Du kannst den Meister später wechseln.</p>
       <div class="spec-wrap">
       <table class="spec-table">
-        <thead><tr><th>Meister</th><th>Temperament</th><th>Karten / Tag</th></tr></thead>
+        <thead><tr><th>Meister</th><th>Temperament</th><th>Serie / Tag</th><th>Neue Karten / Tag</th></tr></thead>
         <tbody>
-          <tr><td>🐺 Luna — sanft, ermutigend</td><td>Bestimmend</td><td>8</td></tr>
-          <tr><td>⚫ Claude — analytisch, präzise</td><td>Beratend</td><td>13</td></tr>
-          <tr><td>🐉 Shen — streng, direkt</td><td>Bestimmend</td><td>13</td></tr>
-          <tr><td>🦉 Odiin — ermutigend, freundlich</td><td>Beratend</td><td>21</td></tr>
-          <tr><td>🦊 Kitsune — verspielter Schelm</td><td>Beratend</td><td>34</td></tr>
-          <tr><td>🦅 Aquila — edel, diszipliniert</td><td>Bestimmend</td><td>34</td></tr>
+          <tr><td>🐺 Luna, sanft</td><td>Streng</td><td>8</td><td>3</td></tr>
+          <tr><td>⚫ Claude, analytisch</td><td>Beratend</td><td>13</td><td>5</td></tr>
+          <tr><td>🐉 Shen, ernst</td><td>Streng</td><td>13</td><td>5</td></tr>
+          <tr><td>🦉 Odiin, ermutigend</td><td>Beratend</td><td>21</td><td>8</td></tr>
+          <tr><td>🦊 Kitsune, verspielt</td><td>Beratend</td><td>34</td><td>13</td></tr>
+          <tr><td>🦅 Aquila, diszipliniert</td><td>Streng</td><td>34</td><td>13</td></tr>
         </tbody>
       </table>
       </div>
-      <p>Wie anspruchsvoll ein Meister ist, hängt an dieser Tageszahl. Odiin ist mit einundzwanzig Karten der anspruchsvollste Meister, der einem neuen Lernenden empfohlen wird — der hohe Weg. Die beiden Vierunddreißig-Karten-Meister, Kitsune und Aquila, liegen darüber: ein Tempo für Wiederholungsdurchgänge und für Ausnahmefälle, die das Maximum wollen.</p>
-      <p>Das <em>Temperament</em> eines Meisters ist eine andere Sache und steuert genau eines — das Grimoire. Ein <strong>bestimmender</strong> Meister begrenzt die Grimoire-Sessions, ein Schutz davor, zu weit vorzupreschen und auszubrennen. Ein <strong>beratender</strong> Meister warnt, dass eine weitere unklug ist, tritt dann beiseite und lässt es geschehen. Ansonsten sind die beiden identisch.</p>
-      <p>Die Zuordnung ist ungleichmäßig. Sowohl das Dreizehn- als auch das Vierunddreißig-Karten-Tempo gibt es in beiden Temperamenten — Claude (beratend) oder Shen (bestimmend) bei dreizehn, Kitsune (beratend) oder Aquila (bestimmend) bei vierunddreißig —, dort werden Tempo und Stil also getrennt gewählt. Das Acht-Karten-Tempo gehört allein Luna (bestimmend), das mit einundzwanzig allein Odiin (beratend).</p>
+      <p>Das Tempo von Claude und Shen passt den meisten Lernenden. Odiins Tempo ist das anspruchsvollste, das für regelmäßiges Lernen empfohlen wird. Kitsune und Aquila sind für Erfahrene und für Wiederholungsdurchgänge.</p>
+      <p>Das Temperament steuert genau eines, das Grimoire (siehe <a href="#effective">FlashBoss gut nutzen</a>). Ein <strong>strenger</strong> Meister begrenzt die Grimoire-Sessions, ein Schutz davor, zu weit vorauszueilen. Ein <strong>beratender</strong> Meister warnt, dass eine weitere Session unklug ist, und lässt sie dann zu.</p>
+
       <h3>Wie lange es dauert</h3>
-      <p>Das Tempo ist alles. Ein Pack mit 1.000 Karten läuft über fünf Stufen, eine Stufe umfasst also im Schnitt 200 Karten — einzelne Stufen weichen nach beiden Seiten ab —, und ein voller Kurs sind drei Packs. Wer nur das Tagespensum erfüllt und nicht mehr:</p>
+      <p>Das Kontingent neuer Karten bestimmt das Tempo. Eine Stufe umfasst im Schnitt 200 Karten, ein Pack 1.000, und die meisten Kurse laufen über drei Packs. Allein mit dem Kontingent:</p>
       <div class="spec-wrap">
       <table class="spec-table">
-        <thead><tr><th>Tempo</th><th>Meister</th><th>Eine Stufe</th><th>Ein Pack (1.000 Wörter)</th><th>Ein Kurs (3.000 Wörter)</th></tr></thead>
+        <thead><tr><th>Neue Karten / Tag</th><th>Meister</th><th>Eine Stufe</th><th>Ein Pack (1.000 Karten)</th><th>Ein Kurs (3.000 Karten)</th></tr></thead>
         <tbody>
-          <tr><td>8 / Tag</td><td>Luna</td><td>~10 Wochen</td><td>~1 Jahr</td><td>~3 Jahre</td></tr>
-          <tr><td>13 / Tag</td><td>Claude · Shen</td><td>~6 Wochen</td><td>~8 Monate</td><td>~2 Jahre</td></tr>
-          <tr><td>21 / Tag</td><td>Odiin</td><td>~4 Wochen</td><td>~5–6 Monate</td><td>~1½ Jahre</td></tr>
-          <tr><td>34 / Tag</td><td>Kitsune · Aquila</td><td>~2–3 Wochen</td><td>~3 Monate</td><td>~1 Jahr</td></tr>
+          <tr><td>3</td><td>Luna</td><td>~10 Wochen</td><td>~11 Monate</td><td>~3 Jahre</td></tr>
+          <tr><td>5</td><td>Claude · Shen</td><td>~6 Wochen</td><td>~7 Monate</td><td>~1½–2 Jahre</td></tr>
+          <tr><td>8</td><td>Odiin</td><td>~3–4 Wochen</td><td>~4 Monate</td><td>~1 Jahr</td></tr>
+          <tr><td>13</td><td>Kitsune · Aquila</td><td>~2 Wochen</td><td>~2½ Monate</td><td>~8 Monate</td></tr>
         </tbody>
       </table>
       </div>
-      <p>Gerundete Schätzungen, und eher eine Untergrenze als eine Prognose: Das Tagespensum ist das Minimum, keine Obergrenze, und das Grimoire ist für alle da, die schneller vorankommen wollen. Auch läuft nicht jeder Kurs über drei Packs — Lateins Stamm besteht aus zweien, und Toki Pona ist ein einziges Pack mit 500 Karten.</p>
+      <p>Das sind gerundete Schätzungen. Der Grundsteintag jeder Stufe und das Grimoire bringen dich schneller voran; ein harter Boss kann dich am Ende einer Stufe ein paar Tage aufhalten. Latein läuft über zwei Packs, und Toki Pona ist ein einziges Pack mit 500 Karten.</p>
     </section>
 
     <section id="packs">
-      <h2>Pack-Struktur</h2>
-      <p>Ein Pack ist die Vertriebseinheit von FlashBoss: ein eigenständiger Wortschatzsatz — typischerweise 1.000 Karten — mit eigener Cluster-Struktur, Stufenstruktur und Lektionsbibliothek. Packs erscheinen je nach Sprache nach zwei verschiedenen Paradigmen.</p>
+      <h2>Packs und Kurse</h2>
+      <p>Ein Pack ist ein Wortschatzsatz mit eigenen Clustern, Stufen und Lektionen, meist 1.000 Karten. Das Grundspiel enthält German Core, Esperanto Core, Toki Pona, English Adept und English Advance; der Rest sind DLCs. Den vollständigen Katalog findest du unter <a href="packs.de.html">Packs</a>.</p>
 
-      <h3>Fremdsprachige Packs: kumulative Drei-Pack-Progression</h3>
-      <p>Englisch, Deutsch, Französisch, Spanisch, Italienisch und Esperanto erscheinen jeweils als Dreier-Sequenz: <strong>Core</strong>, <strong>Pareto 1</strong> und <strong>Pareto 2</strong>. Die Progression ist kumulativ — jedes Pack setzt den in den vorherigen Packs eingeführten Wortschatz voraus und baut darauf neue Beispielsätze auf. Beispielsätze in Pareto 1 schöpfen aus dem Core-Wortschatz plus den neuen Zielwörtern von Pareto 1; Pareto 2 setzt beide vorherigen Packs voraus. Wer alle drei abschließt, erreicht einen rezeptiven Wortschatz von 3.000 Karten in der Zielsprache.</p>
-      <p>Die Stufennummerierung läuft über die gesamte Sequenz durch. Core deckt die Stufen 1–5 ab. Pareto 1 und Pareto 2 verlängern die Sequenz zusammen um zehn weitere Stufen: Stufe 6 ist die erste Pareto-Stufe, Stufe 15 die letzte.</p>
-      <p>GER-Ziele pro Pack:</p>
+      <h3>Sprachkurse: Core, Pareto 1, Pareto 2</h3>
+      <p>Englisch, Deutsch, Spanisch, Französisch, Italienisch, Esperanto, Swahili, Indonesisch und Russisch laufen jeweils über drei aufeinander aufbauende Packs. Jedes Pack setzt die Wörter der vorherigen voraus: Die Sätze von Pareto 1 schöpfen aus Core, die von Pareto 2 aus beiden. Alle drei zusammen ergeben einen rezeptiven Wortschatz von 3.000 Wörtern. Latein hat Core und Pareto 1; Toki Pona ist ein Pack mit 500 Karten, genug für den Großteil seines kleinen Wortschatzes. Die Stufennummern laufen über die ganze Folge weiter: Core umfasst die Stufen 1 bis 5, Pareto 1 die Stufen 6 bis 10, Pareto 2 die Stufen 11 bis 15.</p>
       <div class="spec-wrap">
       <table class="spec-table">
         <thead><tr><th>Pack</th><th>Karten</th><th>Ziel</th></tr></thead>
         <tbody>
-          <tr><td><code>Core</code></td><td>1.000</td><td>A1–A2-Grammatik-Exposition; bereitet auf A2-Immersionsunterricht vor.</td></tr>
-          <tr><td><code>Pareto 1</code></td><td>1.000</td><td>Hochfrequenter B1–B2-Wortschatz; erweitert um Register, die in Core fehlen (Reise, Behörden, Soziales).</td></tr>
-          <tr><td><code>Pareto 2</code></td><td>1.000</td><td>B2–C1-Wortschatz; formale Konnektoren, abstrakte Register, kulturelle Inhalte.</td></tr>
+          <tr><td><code>Core</code></td><td>1.000</td><td>Vor A1 bis A2: bereit für einen A2-Kurs und B1-Material.</td></tr>
+          <tr><td><code>Pareto 1</code></td><td>1.000</td><td>A2 bis B1: die nächsthäufigen Wörter, mit den Registern von Reise, Behörden und sozialem Leben.</td></tr>
+          <tr><td><code>Pareto 2</code></td><td>1.000</td><td>B1 bis B2: formale Konnektoren, abstrakte Register, kulturelle Inhalte.</td></tr>
         </tbody>
       </table>
       </div>
 
-      <h3>Englische Packs: einzelne Standalones</h3>
-      <p>Englisch erscheint anders. Jedes englische Pack ist ein in sich geschlossener Wortschatzsatz mit 1.000 Wörtern, und Lernende wählen Packs nach Niveau und Interesse, statt sie der Reihe nach abzuschließen. Es gibt keine kumulative Progression — der Abschluss eines englischen Packs setzt kein anderes voraus. Die englischen Packs gliedern sich in zwei strukturelle Familien:</p>
-      <ul>
-        <li><strong>Niveau-Packs</strong> — Wortschatz, der die Lesenden ein Niveau höher zieht und dort lässt. <em>English Adept</em>, das kostenlose Hub-Pack, umspannt den längsten Aufstieg: Es setzt unterhalb des Leseniveaus einer achten Klasse an und führt die Lernenden bis zur Studierfähigkeit, mit Abschluss um C1. <em>English Advance</em> zielt auf das praktische Englisch, um sich uneingeschränkt in der Gesellschaft zu bewegen: die Formulare, Briefe, Behördengänge und Alltagsdokumente, die das Erwachsenenleben verlangt. Der Leitgedanke: einmal richtig erledigen, und du musst nie wieder daran denken.</li>
-        <li><strong>Die Roots-Reihe</strong> — kostenpflichtige Packs, die englischen Wortschatz über seine drei etymologischen Schichten trainieren: <em>German Roots</em> (angelsächsisch), <em>Norman Roots</em> (normannisch-französisch) und <em>Latin Roots</em> (gelehrt). Querverweise zwischen den dreien bringen die historischen Dubletten zum Vorschein, die dem Englischen sein Registersystem geben.</li>
-      </ul>
+      <h3>Englisch für Englischsprachige</h3>
+      <p>Zwei kostenlose eigenständige Packs schärfen das Englisch, das du schon sprichst. <em>English Adept</em> (1.000 Karten) steigt von Alltagswörtern bis zum Wortschatz der Universität, etwa C1. <em>English Advance</em> (500 Karten) deckt das praktische Englisch des Erwachsenenlebens ab: Formulare, Briefe, Behördendokumente. Die kostenpflichtige <strong>Roots-Reihe</strong> trainiert englischen Wortschatz über seine Quellen: <em>German Roots</em> (angelsächsisch) und <em>Norman Roots</em> (normannisch-französisch), dazu <em>Latin Roots</em> und <em>Greek Roots</em> für sprachlich Neugierige.</p>
+
+      <h3>The Guide</h3>
+      <p>Ein Regeldeck für Spielleitungen am Spieltisch, aufgebaut auf dem System Reference Document der fünften Edition, mit Lektionen, die Neulinge durch das Spiel führen.</p>
     </section>
 
     <section id="session">
-      <h2>Session-Struktur und Planung</h2>
-      <p>Eine Trainings-Session führt jede Karte durch fünf Phasen. Die ersten vier laufen pro Karte; die fünfte pro Cluster.</p>
+      <h2>Sitzungen und Planung</h2>
+      <p>Jede Karte durchläuft vier Schritte; danach wählt der Planer die nächste Karte. Pro Cluster läuft das Training, bis das Cluster bereit für seinen Bosskampf ist.</p>
       <div class="flowshots">
-        <img src="session_loop.png" alt="Session-Schleife: Jede Karte durchläuft Hören, Lesen, Wiederholen und dann Bewerten; der Scheduler wählt anschließend die nächste Karte, und der Zyklus wiederholt sich.">
-        <img src="cluster_selection.png" alt="Pro Cluster: Das Training läuft weiter, bis das Cluster für einen Bossfight bereit ist, was entweder mit einem Bestehen oder einem neuen Versuch endet.">
+        <img src="session_loop.png" width="856" height="280" alt="Sitzungsschleife: Jede Karte durchläuft Hören, Lesen, Wiederholen und dann Bewerten; der Planer wählt anschließend die nächste Karte, und der Zyklus wiederholt sich.">
+        <img src="cluster_selection.png" width="732" height="228" alt="Pro Cluster: Das Training läuft weiter, bis das Cluster für einen Bosskampf bereit ist, der entweder mit einem Sieg oder einem neuen Versuch endet.">
       </div>
 
       <h3>Hören</h3>
-      <p>Die Piper-Sprachausgabe spielt das Zielwort ab, während es auf dem Bildschirm erscheint. Wenn der Lernende bereit ist, zeigt ein Tastendruck den Beispielsatz an und spricht ihn aus. Das ist der erste Kontakt.</p>
+      <p>Das Zielwort erscheint und wird gesprochen. Wenn du so weit bist, zeigt ein Tastendruck den Beispielsatz und spricht ihn.</p>
 
       <h3>Lesen</h3>
-      <p>Bei jedem Schritt festigt das laute Mitlesen des ausgesprochenen Materials das Gedächtnis und verbessert Aussprache und Sprechsicherheit der Lernenden. Danach bleibt Zeit, den Satz zu analysieren, mit der Übersetzung abzugleichen und die Grammatik im Kontext aufzunehmen.</p>
+      <p>Lies jede Zeile laut mit, während sie abgespielt wird. Dann nimm dir Zeit für den Satz: Zerlege ihn, prüfe die Übersetzung und achte auf die Grammatik im Kontext.</p>
 
       <h3>Wiederholen</h3>
-      <p>Sobald die Übersetzung erscheint, werden die Wiederhol-Steuerungen verfügbar: <code>Enter</code> spielt das Zielwort erneut ab, <code>6</code> den Beispielsatz. In dieser Phase sind beliebig viele Wiederholungen möglich; der Lernende geht weiter, wenn er bereit ist.</p>
+      <p><code>Enter</code> spielt das Wort erneut ab, <code>6</code> den Satz, so oft du willst. <code>8</code> öffnet die Notizen.</p>
 
       <h3>Bewerten</h3>
-      <p>Der Lernende bewertet sein Wiedererkennen auf einer sechsstufigen Skala (0 bis 5). Die Bewertung verschiebt die Position der Karte in einer Folge von Fibonacci-Intervallen (1, 2, 3, 5, 8, 13, 21 … Tage), wobei pro Bewertung ein Mindestintervall als Untergrenze gilt. Bewertung 0 ist ein Sonderfall — ein Zurücksetzen auf 1 Tag, unabhängig von der vorherigen Position der Karte.</p>
+      <p>Du bewertest deinen Abruf von 0 bis 5. Die Wertung verschiebt die Karte in einer Fibonacci-Folge von Intervallen (1, 2, 3, 5, 8, 13, 21 … Tage), mit einem Mindestintervall für jede Wertung. Hast du die falsche Zahl gedrückt, nimmt <code>7</code> die Wertung zurück.</p>
       <div class="spec-wrap">
       <table class="spec-table">
-        <thead><tr><th>Bewertung</th><th>Bedeutung</th><th>Intervalländerung</th></tr></thead>
+        <thead><tr><th>Wertung</th><th>Bewertungshilfe im Spiel</th><th>Intervalländerung</th></tr></thead>
         <tbody>
-          <tr><td><code>0</code></td><td>Komplett vergessen.</td><td>Zurück auf 1 Tag.</td></tr>
-          <tr><td><code>1</code></td><td>Sehr schwach.</td><td>Position −3 (mindestens 1 Tag).</td></tr>
-          <tr><td><code>2</code></td><td>Schwach.</td><td>Position −2 (mindestens 2 Tage).</td></tr>
-          <tr><td><code>3</code></td><td>Okay.</td><td>Position −1 (mindestens 3 Tage).</td></tr>
-          <tr><td><code>4</code></td><td>Gut.</td><td>Keine Änderung (mindestens 5 Tage).</td></tr>
-          <tr><td><code>5</code></td><td>Perfekt.</td><td>Position +1 (mindestens 8 Tage).</td></tr>
+          <tr><td><code>0</code> leer</td><td>Dieses Wort habe ich noch nie gehört!</td><td>Zurück auf 1 Tag.</td></tr>
+          <tr><td><code>1</code> falsch</td><td>Schon gehört … aber ich kenne es nicht.</td><td>3 Schritte zurück (mindestens 1 Tag).</td></tr>
+          <tr><td><code>2</code> schwer</td><td>Falsch, aber immerhin nah dran.</td><td>2 Schritte zurück (mindestens 2 Tage).</td></tr>
+          <tr><td><code>3</code> ok</td><td>Geraten – und richtig gelegen.</td><td>1 Schritt zurück (mindestens 3 Tage).</td></tr>
+          <tr><td><code>4</code> gut</td><td>Richtig. Aber schreiben? Wohl eher nicht.</td><td>Bleibt (mindestens 5 Tage).</td></tr>
+          <tr><td><code>5</code> leicht</td><td>Dieses Wort ist ein Teil von mir.</td><td>1 Schritt vor (mindestens 8 Tage).</td></tr>
         </tbody>
       </table>
       </div>
-      <p>Die Skala ist so geeicht, dass Fortschritt eine strenge Bewertung verlangt. Nur eine 5 bringt eine Karte voran; 4 hält die Position; 1 bis 3 schieben die Karte im Fibonacci-Zeitplan zurück; 0 setzt sie auf 1 Tag zurück. Die Mindestintervalle pro Bewertung verhindern, dass das Intervall einer Karte bei einer schlechten Bewertung zusammenbricht, und sie verankern die Meisterungsregel.</p>
+      <p>Nur eine 5 bringt eine Karte voran. Eine 4 hält sie, 1 bis 3 setzen sie zurück, und 0 lässt sie von vorn beginnen.</p>
 
-      <h3>Karten-Meisterung</h3>
-      <p>Eine Karte gilt nach zwei aufeinanderfolgenden 5er-Bewertungen als gemeistert. Der Mechanismus ist direkt: Eine einzelne 5 hebt das Mindestintervall der Karte auf 8 Tage; eine zweite 5 bringt es auf 13 Tage — die Meisterungsschwelle. Von jeder Ausgangsposition aus tragen zwei perfekte Abrufe in Folge eine Karte also bis zur Meisterung.</p>
+      <h3>Karten meistern</h3>
+      <p>Eine Karte ist bei einem Intervall von 13 Tagen gemeistert, und dafür braucht es zwei 5er in Folge: Die erste hebt die Karte auf mindestens 8 Tage, die zweite auf 13.</p>
 
-      <h3>Tägliche Sessions</h3>
-      <p>Neue Karten werden einzeln in Cluster-Reihenfolge ins Deck gezogen; Cluster-Grenzen halten die Einführung neuer Karten nicht auf. Das tägliche Kartenvolumen folgt einem Fibonacci-Verhältnis — für die Session eines bestimmten Tages werden Wiederholungskarten und neue Karten im Verhältnis aufeinanderfolgender Fibonacci-Zahlen gezogen, sodass sich die Mischung φ, dem Goldenen Schnitt, annähert.</p>
+      <h3>Tägliche Sitzungen</h3>
+      <p>Das Tagespensum sind die fälligen Wiederholungen plus das Kontingent neuer Karten deines Meisters, nie weniger als das Serienziel. Neue Karten kommen in der Reihenfolge der Cluster. Wer das Serienziel erreicht, hält die Serie; wer den ganzen Tag schafft, erreicht den Tagesrang <strong>EPISCH</strong>.</p>
 
-      <h3>Bereit für den Bossfight?</h3>
-      <p>Ein Cluster wird für seinen Bossfight bereit, wenn 80 % seiner Karten gemeistert sind — wenn 80 % das 13-Tage-Intervall erreicht haben. Du musst nicht jede Karte meistern, um zu kämpfen: Aber du musst deine zwei schwierigsten Karten hintereinander besiegen, um zu gewinnen. Die Kampfmechanik wird im folgenden Abschnitt ausführlich besprochen.</p>
+      <h3>Bereit für den Boss?</h3>
+      <p>Der Bosskampf eines Clusters öffnet sich, wenn 80 % seiner Karten gemeistert sind. Du musst nicht jede Karte meistern, aber um zu gewinnen, musst du die zwei schwierigsten Karten des Clusters hintereinander beantworten, wie der nächste Abschnitt erklärt.</p>
     </section>
 
     <section id="fight">
-      <h2>Der Bossfight</h2>
-      <p>Der Bossfight ist der Abschlussmechanismus für ein Cluster. Er ist der einzige Weg, auf dem ein Cluster aus dem aktiven Training ausscheidet. Anders als die Bewerten-Phase — die auf Selbsteinschätzung beruht — ist der Bossfight gegnerisch und strikt im Multiple-Choice-Format. Lernender und Boss teilen sich eine einzige lineare Arena; der Lernende startet links, der Boss steht weiter rechts. Die Aufgabe ist, den Boss über das hintere Ende hinauszuschieben. Sumo-Regeln: Nur einer bleibt auf der Plattform.</p>
-      <p>Jeder Zug zeigt eine der Karten des Clusters als Aufgabe, mit acht möglichen Antworten auf den Zifferntasten 1–8. Eine richtige Antwort bringt den Lernenden eine Position auf der Bahn voran; der Boss wird gleichzeitig eine Position näher an den hinteren Rand geschoben. Eine falsche Antwort schiebt den Lernenden zwei Positionen zurück Richtung vorderen Rand — oder darüber hinaus. Wird er über den vorderen Rand geschoben, ist er bis zum nächsten Tag aus dem Kampf dieses Clusters ausgesperrt. Über den hinteren Rand geschoben, ist der Boss besiegt und das Cluster bezwungen.</p>
-      <a class="bossfight" href="https://flashboss-demo.pages.dev/">
-        <img class="bf-img" src="boss-arena.png" alt="Die Bossfight-Arena: eine horizontale Bahn, die sich Lernender und Boss teilen, mit einer Markierung am hinteren Rand.">
-        <p class="bf-text">Die Arena: eine einzige horizontale Bahn, die sich Lernender (links) und Boss (rechts) teilen, mit einer Markierung am hinteren Rand — dem Ausgang des Bosses. Eine richtige Antwort bringt den Lernenden eine Position voran und schiebt den Boss eine näher an diesen Rand; eine falsche Antwort schiebt den Lernenden zwei Positionen zurück. Die Positionen 1–2 ziehen die leichtesten Karten des Clusters, die Positionen 3–4 die schwersten. Fällst du über den vorderen Rand, sperrt das Cluster bis zum nächsten Tag; schiebst du den Boss über den hinteren Rand, ist das Cluster bezwungen.</p>
-        <span class="bf-hint">Zum Kämpfen klicken</span>
-      </a>
-      <p>Die Kartenreihenfolge innerhalb des Kampfes ist bewusst gewählt. Die Positionen 1 und 2 ziehen aus den leichtesten Karten des Clusters — ein Aufwärmen, das dem Lernenden erlaubt, einen Positionsvorsprung aufzubauen. Die Positionen 3 und 4 ziehen aus den schwersten: den schwächsten Wörtern im Deck, geliefert, sobald der Lernende Boden gutgemacht hat. Eine falsche Antwort auf Position 3 oder 4 schiebt den Lernenden zwei Positionen zurück — auf Position 1 oder 2 — und die verpasste Karte wird von diesem Moment an als seine leichteste neu eingestuft. Das heißt leider: Sie wartet schon auf ihn — dieselbe Karte, jetzt in den leichten Slots, auf denen er gerade gelandet ist. Ein Cluster lässt sich erst bezwingen, wenn seine schwächsten Karten gemeistert sind.</p>
-      <p>Die gestalterische Begründung ist in Abschnitt 7 dokumentiert. Kurz gesagt: Der Bossfight bringt einen begrenzten, risikoarmen Stressor ein, der echten Abrufdruck erzeugt — ohne die Folgen eines sprachlichen Scheiterns in der realen Welt. Außerdem liefert er einen klaren Erfolgszustand — Cluster bezwungen —, der dem offenen Rhythmus der Spaced Repetition sonst fehlt.</p>
+      <h2>Der Bosskampf</h2>
+      <p>Der Bosskampf ist der einzige Weg, ein Cluster abzuschließen. Die Bewertung ist Selbsteinschätzung; der Kampf ist eine Prüfung. Du und der Boss teilt euch eine Bahn: vier Felder, dann der Rand hinter dem Boss. Sumo-Regeln: Eine richtige Antwort bringt dich ein Feld voran und schiebt den Boss auf den Rand zu; eine falsche wirft dich zwei Felder zurück.</p>
+      <figure class="shot">
+        <img src="about-boss-fight.webp" width="1200" height="675" loading="lazy" alt="Ein Bosskampf in German Core: die Aufgabe „Translate: lamp!“ mit dem Satz „Can you turn on the lamp?“, acht Antworten auf den Tasten 1 bis 8, die Controller-Leiste auf Lampe, darunter die Bahn mit Held und Boss, und die Fußzeile „Choose 1-8 • 9 to retreat“.">
+        <figcaption>Ein Bosskampf in German Core: acht Antworten auf den Tasten 1 bis 8 (oder per Controller), darunter die Bahn. <a href="https://flashboss-demo.pages.dev/">Probier einen Kampf im Browser aus</a>.</figcaption>
+      </figure>
+      <p>Jeder Zug zeigt eine der Karten des Clusters. Du wählst die Antwort aus acht auf den Tasten <code>1</code> bis <code>8</code> oder tippst das Wort, wo der Kurs die Waffe Tippen anbietet. Antwortest du auf Feld 4 richtig, fällt der Boss: Das Cluster ist bezwungen. Antwortest du auf Feld 1 oder 2 falsch, stürzt du: Das Cluster ist bis morgen gesperrt.</p>
+      <p>Die Reihenfolge der Karten: Feld 1 und 2 ziehen deine leichtesten Karten, ein Aufwärmen, das dich sicher vor dem Sturz auf Feld 3 und 4 bringt: zu den schwierigsten Karten des Clusters. Verfehlst du dort eine, landest du wieder auf Feld 1 oder 2, doch du hängst noch an derselben Frage. Noch ein Versuch. Diesmal stürzt du. Wenn du morgen wiederkommst: Rate mal, welche Frage auf dich wartet?</p>
+      <p>Ein verlorener Kampf zeigt deine acht schwierigsten Wörter; <code>8</code> schaltet sie zwischen Zielsprache und deiner eigenen Sprache um. Die gestalterische Begründung steht unter <a href="#pedagogy">Pädagogisches Design</a>: Der Kampf bringt einen begrenzten, privaten Stressor ein, der echten Abrufdruck erzeugt, und einen klaren Erfolgszustand, der Spaced Repetition allein fehlt.</p>
+    </section>
+
+    <section id="challenges">
+      <h2>Challenges</h2>
+      <p>Drück am Tor die <code>8</code> für die Seite Challenges.</p>
+      <ul>
+        <li><strong>Wochen-Challenge.</strong> Drei Bosse pro Woche, gezogen aus deiner aktuellen Stufe. Die Wochen folgen den Mondphasen, und alle, die denselben Kurs auf derselben Stufe spielen, treffen auf dieselben drei Bosse. Wochenkämpfe sind Übung: Sie ändern nie die Planung deiner Karten oder deine Serie.</li>
+        <li><strong>Stufensprung.</strong> Ein Einstufungstest, offen ab dem ersten Tag: Bekämpfe alle Bosse einer Stufe hintereinander, mit drei Leben. Gewinnst du, gilt die ganze Stufe als abgeschlossen.</li>
+      </ul>
+      <p>Zwischen den Sitzungen macht die <strong>Wiederholung</strong> (<code>5</code> im Sanktum) aus den Wörtern, die du kennengelernt hast, Spiele wie Rechtschreibung, Gegenteile und, im Deutschen, <em>der, die, das</em>.</p>
     </section>
 
     <section id="pedagogy">
       <h2>Pädagogisches Design</h2>
-      <p>Die Architektur von FlashBoss spiegelt etablierte Erkenntnisse aus der Zweitspracherwerbsforschung und der Kognitionspsychologie wider. Die relevanten Grundlagen:</p>
+      <p>Das Design von FlashBoss stützt sich auf gesicherte Erkenntnisse der Zweitspracherwerbsforschung und der Kognitionspsychologie.</p>
 
       <h3>Verständlicher Input</h3>
-      <p>Krashens Input-Hypothese [1] besagt, dass Lernende Sprache am wirksamsten erwerben, wenn der Input leicht über der aktuellen Kompetenz liegt — verständlich genug zum Erfassen, fordernd genug zur Erweiterung. Beispielsätze in FlashBoss sind so konstruiert, dass das Zielwort typischerweise das einzige unbekannte Element ist; der umgebende Satz schöpft aus Wortschatz, den der Scheduler bereits eingeführt hat. Das eicht die Verständlichkeit für den trainierten Lernenden auf rund 80–95 % und setzt jeden Satz in die <em>i+1</em>-Zone.</p>
+      <p>Krashens Input-Hypothese [1] besagt, dass Lernende Sprache am besten aus Input erwerben, der leicht über ihrem aktuellen Niveau liegt: verständlich genug, um ihn zu erfassen, fordernd genug, um sie weiterzubringen (<em>i+1</em>). FlashBoss baut seine Beispielsätze überwiegend aus bereits bekannten Wörtern, sodass das Zielwort meist das wichtigste neue Element ist.</p>
 
       <h3>Abrufübung</h3>
-      <p>Aktives Abrufen erzeugt eine stärkere Langzeitbehaltensleistung als erneutes Lesen [2]. Die Bewerten-Phase erzwingt das Abrufen, <em>bevor</em> die Übersetzung gezeigt wird, und wendet so den Testeffekt auf jede Karteneinblendung an. Karten werden nicht passiv gezeigt; sie werden aktiv abgerufen und selbst eingeschätzt.</p>
+      <p>Etwas abzurufen sorgt für stärkeres Langzeitbehalten, als es erneut zu lesen [2]. Jede Karte verlangt den Abruf, bevor die Übersetzung erscheint, und der Bosskampf prüft den Abruf unter Druck.</p>
 
       <h3>Spaced Repetition</h3>
-      <p>Das Gedächtnis verfällt entlang einer vorhersagbaren Kurve [3]. Eine Karte kurz vor dem Vergessen zu wiederholen, festigt die Gedächtnisspur effizienter als geballte Wiederholung. Die Folge der Fibonacci-Intervalle ist einer von mehreren Zeitplänen, die die Vergessenskurve annähern; sie wird hier wegen ihrer Einfachheit, Stabilität und intuitiven Progression für den Lernenden verwendet.</p>
+      <p>Das Gedächtnis verfällt entlang einer vorhersagbaren Kurve [3], und eine Wiederholung kurz vor dem Vergessen festigt es stärker als geballtes Wiederholen. Die Fibonacci-Folge ist einer von mehreren Zeitplänen, die dieser Kurve nahekommen, gewählt wegen ihrer Einfachheit und eines Verlaufs, dem Lernende folgen können.</p>
 
       <h3>Wünschenswerte Erschwernisse</h3>
-      <p>Die Behaltensleistung profitiert von Anstrengung beim Enkodieren und beim Abrufen [4]. Die Bewerten-Skala setzt wünschenswerte Erschwernisse um, indem sie Rückschritt zum Normalfall macht: Bewertungen unter 5 halten eine Karte entweder an Ort und Stelle oder schieben sie im Fibonacci-Zeitplan zurück. Nur eindeutiger Abruf verdient Vorwärtsbewegung, und Meisterung verlangt zwei solche Abrufe in Folge. Bis eine deutliche Mehrheit eines Clusters abgeschlossen ist, bleiben alle Karten eines Clusters im Umlauf, aber gut beherrschte Wörter konkurrieren nicht mit lohnenderem Material um Aufmerksamkeit.</p>
+      <p>Anstrengung beim Lernen und Abrufen verbessert das Behalten [4]. Die Bewertungsskala macht das Halten oder Zurückfallen zum Normalfall: Nur eindeutiger Abruf bringt eine Karte voran, und Meisterung verlangt zwei eindeutige Abrufe in Folge. Gut bekannte Wörter fallen aus der täglichen Wiederholung heraus und lassen Aufmerksamkeit für die, die sie brauchen.</p>
+
+      <h3>Produktion beim Lesen</h3>
+      <p>Laut gelesene Wörter bleiben besser haften als still gelesene: der Produktionseffekt [5]. Sprechen fügt der visuellen Spur eine motorische und eine auditive hinzu, und darum bittet FlashBoss dich, jede Zeile laut zu lesen.</p>
 
       <h3>Affektive Rahmung</h3>
-      <p>Hohe Angst beeinträchtigt den Spracherwerb [1]. Der Bossfight ist so gestaltet, dass er Druck einbringt, ohne den affektiven Filter zu erhöhen: Der Einsatz ist begrenzt (ein einzelner verlorener Kampf kostet einen Tag, nicht das Ansehen in einem Gespräch), das System ist privat, und es existiert keine dauerhafte Aufzeichnung. Der Druck ist so ausgelegt, dass er scharf genug ist, um das Abrufen zu fokussieren, und flach genug, um die Bedingungen zu wahren, die der Spracherwerb braucht.</p>
+      <p>Angst hemmt den Spracherwerb [1]. Der Bosskampf bringt Druck ein und hält den Einsatz klein: Ein verlorener Kampf kostet einen Tag, nicht das Gesicht in einem Gespräch, und er geschieht privat. Der Druck ist scharf genug, um den Abruf zu bündeln, und leicht genug, damit das Lernen angenehm bleibt.</p>
 
       <h3>Input vor Output</h3>
-      <p>Rezeptive Fertigkeiten entwickeln sich, einzeln trainiert, asymmetrisch schneller als produktive. Den Lernenden in gut verständlichem Input zu sättigen, bevor Produktion verlangt wird, folgt dem Verlauf des Erstspracherwerbs bei Kindern und lässt Wortschatz und Grammatik erfassbar werden, bevor sie einsetzbar werden. FlashBoss ist die Input-Hälfte einer vollständigen Lernkette; produktives Üben — Sprechen, Schreiben, Interaktion — ist Sache von Werkzeugen, die FlashBoss nicht zu ersetzen versucht.</p>
+      <p>FlashBoss baut zuerst Verstehen auf, sodass Wortschatz und Grammatik erfassbar sind, bevor du sie selbst hervorbringen musst. Es ist die Input-Hälfte eines vollständigen Lernwegs; Sprechen, Schreiben und Gespräch gehören zu den Werkzeugen und Lehrkräften, die es nicht ersetzen will.</p>
     </section>
 
     <section id="scope">
       <h2>Umfang</h2>
       <p>FlashBoss trainiert:</p>
       <ul>
-        <li>Zielsprachlichen Wortschatz und Wiedererkennen.</li>
-        <li>Leseverständnis auf Satzebene.</li>
-        <li>Hörverständnis über TTS.</li>
-        <li>Beiläufigen Grammatikerwerb durch Kontakt im Kontext.</li>
-        <li>Leseflüssigkeit auf Satzgliedebene.</li>
+        <li>Das Wiedererkennen von Wortschatz in der Zielsprache.</li>
+        <li>Leseverstehen auf Satzebene.</li>
+        <li>Hörverstehen, über die Stimmen.</li>
+        <li>Grammatik, aufgenommen über den Kontext.</li>
+        <li>Die Schrift und ihre Laute, in Stufe 0.</li>
+        <li>Rechtschreibung, in Kämpfen mit der Waffe Tippen und in den Wiederholungsspielen.</li>
       </ul>
       <p>FlashBoss trainiert nicht:</p>
       <ul>
-        <li>Schreibproduktion.</li>
-        <li>Gesprächsflüssigkeit.</li>
-        <li>Reparaturstrategien in der Interaktion.</li>
+        <li>Freies Schreiben.</li>
+        <li>Gespräche.</li>
+        <li>Reparaturstrategien in der direkten Interaktion.</li>
       </ul>
-      <p>Der stärkste Weg, eine neue Sprache sprechen und nutzen zu lernen, ist ein Konversations-Immersionskurs — die Gesellschaft von Gleichgesinnten mit demselben Ziel und eine kundige Lehrkraft, die den Weg weist. Wo die Geografie das unerreichbar macht, leisten Online-Tutoring-Dienste und Konversationskurse dieselbe Arbeit; und wo die Kosten das Hindernis sind, kann sogar ein Chatbot einspringen — ein Ort, um das Sprechen zu üben und die Fragen zu stellen, die während einer FlashBoss-Session aufkommen.</p>
+      <p>Der stärkste Weg, eine neue Sprache sprechen zu lernen, ist ein Konversationskurs: Gleichgesinnte mit demselben Ziel und eine kundige Lehrkraft. Wo die Geografie das unerreichbar macht, ist Online-Unterricht eine realistische Option; wo die Kosten das Hindernis sind, kann sogar ein Chatbot einspringen, als Ort, um das Sprechen zu üben und die Fragen zu stellen, die eine FlashBoss-Sitzung aufwirft.</p>
     </section>
 
     <section id="effective">
-      <h2>FlashBoss effektiv nutzen</h2>
+      <h2>FlashBoss gut nutzen</h2>
 
-      <h3>Dein Arbeitspensum steuern</h3>
-      <p>Du steuerst dein tägliches Pensum auf drei Hauptwegen: deine Wahl des Meisters; über die Streak-Vorgabe hinauszugehen, um die tägliche <strong>EPIC</strong>-Auszeichnung zu holen (empfohlen); und drittens ein Vertrag — sobald Epic geholt ist, kannst du einen zusätzlichen Tag lernen, im Tausch gegen ein <em>Drive</em>-Token. Aber sei vorsichtig, wenn du mit Magie spielst.</p>
-      <p><strong>Dein Meister (täglicher Streak).</strong> Dein gewählter Meister legt die tägliche Vorgabe fest — von 8 bis 34 Karten pro Tag (die Meister sind in Abschnitt 3 ausführlich beschrieben). Schon das Erfüllen des Minimums hält deinen Streak und bringt dich stets voran, mit der Option, mehr zu tun.</p>
-      <p><strong>Epic.</strong> Am ersten Tag einer Stufe — ihrem Fundamenttag — bietet eine Epic-Session bis zum Dreifachen deiner Tagesvorgabe an neuen Karten. Das ist der ideale Auftakt: Es lädt genug Wortschatz in die Rotation, damit Spaced Repetition ihre Arbeit tun kann. Die Zahl der verfügbaren Karten steigt und fällt von Tag zu Tag.</p>
-      <p><strong>Grimoire (der Vertrag).</strong> Eine Grimoire-Session zieht den nächsten Tag vor — die Wiederholungen von morgen und eine weitere Zuteilung neuer Karten, heute erledigt. Es ist, wörtlich, die Arbeit von morgen jetzt getan, und wer sie abschließt, verdient ein <em>Drive</em>-Token: einen freien Tag, angespart für den Moment, in dem du ihn brauchst.</p>
+      <h3>Dein Tagespensum</h3>
+      <p><strong>Dein Meister</strong> legt das Minimum fest: Erreiche das Serienziel, und deine Serie hält.</p>
+      <p><strong>EPISCH</strong> ist der volle Tag: jede fällige Karte und die neuen Karten des Tages. Am ersten Tag einer Stufe, ihrem <em>Grundsteintag</em>, kannst du für EPISCH bis zum Dreifachen deines Serienziels an neuen Karten lernen. Nimm sie an: So kommen genug Wörter in Umlauf, damit Spaced Repetition wirken kann. Das Grimoire ist am Grundsteintag nicht verfügbar, dem ersten Tag jeder neuen Stufe.</p>
+      <p><strong>Das Grimoire</strong> zieht die Karten von morgen in den heutigen Tag. Schließt du sie alle ab, verdienst du +1 <em>Antrieb</em>, der deine Serie an einem verpassten Tag schützt. Lies seine Anleitung vor dem ersten Zauber.</p>
 
       <h3>Laut lesen</h3>
-      <p>Sprich jede Aufgabe laut mit, während sie abgespielt wird. Die Wörter zu produzieren tut mehr, als die Aussprache zu drillen: Einen Satz im Mund zu formen, ruft motorisches und auditives Gedächtnis neben dem visuellen ab, sodass jede Karte über mehrere Kanäle zugleich enkodiert wird — eine reichere, dauerhaftere Spur, als stilles Lesen hinterlässt. Die Sprache zu erzeugen, statt sie nur wiederzuerkennen, ist selbst ein Akt des Abrufens, und genau das festigt eine Erinnerung; die Sprechsicherheit, die dabei wächst, ist ein Bonus, der sich summiert.</p>
+      <p>Sprich jede Zeile laut mit, während sie abgespielt wird. Einen Satz zu sprechen fügt der Erinnerung an das Wort Klang und Bewegung hinzu, und wer sich durch Beispielsätze kämpft, dem wird Alltagssprache im Vergleich leichtfallen.</p>
 
       <h3>Verlorene Kämpfe</h3>
-      <p>Ein verlorener Bossfight ist ein kleiner Rückschlag. Der Niederlagen-Bildschirm zeigt dir die falsch beantworteten Wörter, mit der Möglichkeit, per <code>8</code> zwischen deiner Zielsprache und der Übersetzung umzuschalten. Eine Karte, die in den schweren Positionen (3–4) verpasst wurde, wird von da an als deine leichteste neu eingestuft und kehrt so in den Anfangspositionen des nächsten Versuchs zurück. Das Cluster lässt sich erst bezwingen, wenn diese Karte richtig beantwortet ist — das Wort, das dich geschlagen hat, wird zum Tor, das du durchschreiten musst, bevor der Kampf endet. Cluster können mehrere Versuche brauchen, aber es gibt immer ein Morgen.</p>
+      <p>Ein verlorener Kampf ist ein kleiner Rückschlag. Lerne die acht Wörter, die der Niederlagen-Bildschirm zeigt; die Karte, die dich geschlagen hat, kehrt zu Beginn deines nächsten Versuchs zurück, und der Kampf kann erst enden, wenn du sie beantwortest. Cluster brauchen oft mehr als einen Versuch, und es gibt immer ein Morgen.</p>
 
-      <h3>Erwarteter Verlauf</h3>
-      <p>Ein beständiger Lernender schließt Core in zwei bis sechs Monaten ab. FlashBoss erzeugt die Illusion, mehr zu können, als du tatsächlich kannst, weil es dich in einer Blase aus Sprache hält, die du kennst, und diese kontrolliert erweitert. Es wird große Lücken in deinem Verständnis geben, aber wenn du dranbleibst, schließen sich diese Lücken. Und in der Zwischenzeit verstehst du jeden Tag mehr. Wir wünschen dir viel Erfolg auf deiner Sprachreise — die Meister Odiin und Claude.</p>
+      <h3>Was dich erwartet</h3>
+      <p>FlashBoss hält dich in einer Blase aus Sprache, die du kennst, und erweitert sie jeden Tag ein Stück, sodass es sich anfühlen kann, als könntest du mehr, als du kannst. Es wird Lücken in deinem Verständnis geben; bleib dran, und sie schließen sich. Bis dahin verstehst du jeden Tag mehr. Wir wünschen dir alles Gute auf deiner Sprachreise. Die Meister Odiin und Claude.</p>
     </section>
 
     <div class="references">
       <h3>Quellen</h3>
       <ol>
-        <li>Krashen, S. D. (1982). <em>Principles and Practice in Second Language Acquisition</em>. Pergamon. (Input-Hypothese; affektiver Filter.)</li>
-        <li>Roediger, H. L., &amp; Karpicke, J. D. (2006). Test-enhanced learning: taking memory tests improves long-term retention. <em>Psychological Science</em>, 17(3), 249–255.</li>
-        <li>Ebbinghaus, H. (1885). <em>Über das Gedächtnis</em>. Duncker &amp; Humblot. (Vergessenskurve, Vorläufer der Spaced Repetition; vgl. Leitner, 1972.)</li>
-        <li>Bjork, R. A. (1994). Memory and metamemory considerations in the training of human beings. In <em>Metacognition: Knowing about Knowing</em>. MIT Press. (Wünschenswerte Erschwernisse.)</li>
+        <li>Krashen, S. D. (1982). <em>Principles and practice in second language acquisition</em>. Pergamon. (Input-Hypothese; affektiver Filter.)</li>
+        <li>Roediger, H. L., &amp; Karpicke, J. D. (2006). Test-enhanced learning: Taking memory tests improves long-term retention. <em>Psychological Science</em>, 17(3), 249–255.</li>
+        <li>Ebbinghaus, H. (1885). <em>Über das Gedächtnis</em>. Duncker &amp; Humblot. (Die Vergessenskurve.)</li>
+        <li>Bjork, R. A. (1994). Memory and metamemory considerations in the training of human beings. In J. Metcalfe &amp; A. P. Shimamura (Eds.), <em>Metacognition: Knowing about knowing</em>. MIT Press. (Wünschenswerte Erschwernisse.)</li>
+        <li>MacLeod, C. M., Gopie, N., Hourihan, K. L., Neary, K. R., &amp; Ozubko, J. D. (2010). The production effect: Delineation of a phenomenon. <em>Journal of Experimental Psychology: Learning, Memory, and Cognition</em>, 36(3), 671–685.</li>
       </ol>
     </div>
 
@@ -484,10 +522,12 @@ nav.fbnav .lang-switch{margin-left:0;}
   <span class="footer-links">
     <a href="home.de.html">Start</a><span class="div">·</span>
     <a href="packs.de.html">Packs</a><span class="div">·</span>
+    <a href="voices.de.html">Stimmen</a><span class="div">·</span>
     <a href="resources.de.html">Ressourcen</a><span class="div">·</span>
-    <a href="manual/">Anleitung (Beta)</a><span class="div">·</span>
+    <a href="manual/index.html#de">Anleitung</a><span class="div">·</span>
     <a href="press.html">Presse</a><span class="div">·</span>
-    <a href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-about&l=german">steam</a>
+    <a href="report.html">Problem melden</a><span class="div">·</span>
+    <a href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-about&l=german">Steam</a>
   </span>
 </footer>
 
