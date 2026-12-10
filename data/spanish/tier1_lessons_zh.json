@@ -8,7 +8,7 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "欢迎！西班牙语发音是",
           "最简单的部分之一。每个字母",
@@ -40,7 +40,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "与英语不同的辅音：",
           "",
@@ -68,62 +68,6 @@
           "4": "mañana, año, niño",
           "5": "perro, carro, arroz"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 4,
-        "content": [
-          "更多辅音差异：",
-          "",
-          "v = 与 b 相同（双唇轻触）               按 1",
-          "   vivir, verde, vamos",
-          "",
-          "z = 类似「s」（拉丁美洲）               按 2",
-          "   zapato, vez, corazón",
-          "",
-          "c 在 e/i 前 = 类似「s」                 按 3",
-          "   cine, hacer, ciudad",
-          "",
-          "c 在 a/o/u 前 = 类似「k」               按 4",
-          "   casa, como, cuando",
-          "",
-          "g 在 e/i 前 = 类似「h」                 按 5",
-          "   gente, página, general",
-          "",
-          "g 在 a/o/u 前 = 如「go」中的 g"
-        ],
-        "pronunciation_mappings": {
-          "1": "vivir, verde, vamos",
-          "2": "zapato, vez, corazón",
-          "3": "cine, hacer, ciudad",
-          "4": "casa, como, cuando",
-          "5": "gente, página, general"
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "重音与重音符号——简单规则：",
-          "",
-          "以元音、n 或 s 结尾的单词：",
-          "   重音在倒数第二个音节",
-          "   CA-sa, HA-blan, CO-men",
-          "",
-          "以其他字母结尾的单词：",
-          "   重音在最后一个音节",
-          "   ha-BLAR, ciu-DAD, co-MER",
-          "",
-          "重音符号（´）= 覆盖规则！",
-          "   符号告诉你重音位置",
-          "   ca-FÉ, ra-ZÓN, te-LÉ-fo-no",
-          "",
-          "¿ 和 ¡ 是西班牙语独有的！",
-          "   ¿Cómo estás?  ¡Hola!",
-          "",
-          "一般来说，所见即所读。"
-        ],
-        "pronunciation_mappings": {}
       }
     ]
   },
@@ -192,10 +136,75 @@
     ]
   },
   {
+    "lesson_id": "057",
+    "trigger_word": "apellido",
+    "trigger_card_number": 27,
+    "title": "第3课：发音与重音",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "更多辅音差异：",
+          "",
+          "v = 与 b 相同（双唇轻触）               按 1",
+          "   vivir, verde, vamos",
+          "",
+          "z = 类似「s」（拉丁美洲）               按 2",
+          "   zapato, vez, corazón",
+          "",
+          "c 在 e/i 前 = 类似「s」                 按 3",
+          "   cine, hacer, ciudad",
+          "",
+          "c 在 a/o/u 前 = 类似「k」               按 4",
+          "   casa, como, cuando",
+          "",
+          "g 在 e/i 前 = 类似「h」                 按 5",
+          "   gente, página, general",
+          "",
+          "g 在 a/o/u 前 = 如「go」中的 g"
+        ],
+        "pronunciation_mappings": {
+          "1": "vivir, verde, vamos",
+          "2": "zapato, vez, corazón",
+          "3": "cine, hacer, ciudad",
+          "4": "casa, como, cuando",
+          "5": "gente, página, general"
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "重音与重音符号——简单规则：",
+          "",
+          "以元音、n 或 s 结尾的单词：",
+          "   重音在倒数第二个音节",
+          "   CA-sa, HA-blan, CO-men",
+          "",
+          "以其他字母结尾的单词：",
+          "   重音在最后一个音节",
+          "   ha-BLAR, ciu-DAD, co-MER",
+          "",
+          "重音符号（´）= 覆盖规则！",
+          "   符号告诉你重音位置",
+          "   ca-FÉ, ra-ZÓN, te-LÉ-fo-no",
+          "",
+          "¿ 和 ¡ 是西班牙语独有的！",
+          "   ¿Cómo estás?  ¡Hola!",
+          "",
+          "一般来说，所见即所读。"
+        ],
+        "pronunciation_mappings": {}
+      }
+    ]
+  },
+  {
     "lesson_id": "003",
     "trigger_word": "español",
     "trigger_card_number": 29,
-    "title": "第3课：疑问词",
+    "title": "第4课：疑问词",
     "header_color": "green",
     "pages": [
       {
@@ -233,7 +242,7 @@
     "lesson_id": "004",
     "trigger_word": "salir",
     "trigger_card_number": 50,
-    "title": "第4课：现在时",
+    "title": "第5课：现在时",
     "header_color": "green",
     "pages": [
       {
@@ -296,7 +305,7 @@
     "lesson_id": "005",
     "trigger_word": "mediodía",
     "trigger_card_number": 58,
-    "title": "第5课：词干变化动词",
+    "title": "第6课：词干变化动词",
     "header_color": "green",
     "pages": [
       {
@@ -333,7 +342,7 @@
     "lesson_id": "006",
     "trigger_word": "vez",
     "trigger_card_number": 76,
-    "title": "第6课：HAY 与基础句型",
+    "title": "第7课：HAY 与基础句型",
     "header_color": "green",
     "pages": [
       {
@@ -370,12 +379,12 @@
     "lesson_id": "007",
     "trigger_word": "joven",
     "trigger_card_number": 105,
-    "title": "第7课：SER VS ESTAR",
+    "title": "第8课：SER VS ESTAR",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "你已掌握规则动词变位。现在，",
           "来认识四大不规则动词。",
@@ -406,7 +415,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "西班牙语有两个表示“是”的动词：",
           "SER = 事物“是什么”",
@@ -431,36 +440,6 @@
           "1": "soy estudiante, ella es inteligente, somos de México, son las cuatro",
           "2": "estoy cansado, ella está feliz, estamos en casa"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "用 ser 还是 estar，意思大不同！",
-          "",
-          "ser aburrido = 很无聊（指人）            按 1",
-          "estar aburrido = 感到无聊（此刻）",
-          "",
-          "ser listo = 聪明                         按 2",
-          "estar listo = 准备好了",
-          "ser malo = 品行坏",
-          "estar malo = 生病了",
-          "",
-          "SER 变位：                               按 3",
-          "soy, eres, es, somos, son",
-          "",
-          "ESTAR 变位：                             按 4",
-          "estoy, estás, está, estamos, están",
-          "",
-          "这是西班牙语中最重要的两个动词，",
-          "你会在各处见到它们。"
-        ],
-        "pronunciation_mappings": {
-          "1": "ser aburrido, estar aburrido",
-          "2": "ser listo, estar listo, ser malo, estar malo",
-          "3": "soy, eres, es, somos, son",
-          "4": "estoy, estás, está, estamos, están"
-        }
       }
     ]
   },
@@ -468,7 +447,7 @@
     "lesson_id": "008",
     "trigger_word": "café",
     "trigger_card_number": 125,
-    "title": "第8课：GUSTAR 及类似动词",
+    "title": "第9课：GUSTAR 及类似动词",
     "header_color": "green",
     "pages": [
       {
@@ -503,15 +482,54 @@
     ]
   },
   {
-    "lesson_id": "009",
-    "trigger_word": "levantarse",
-    "trigger_card_number": 163,
-    "title": "第9课：命令式与近将来时",
+    "lesson_id": "058",
+    "trigger_word": "malo",
+    "trigger_card_number": 150,
+    "title": "第10课：ser/estar 与词义",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 1,
+        "content": [
+          "用 ser 还是 estar，意思大不同！",
+          "",
+          "ser aburrido = 很无聊（指人）            按 1",
+          "estar aburrido = 感到无聊（此刻）",
+          "",
+          "ser listo = 聪明                         按 2",
+          "estar listo = 准备好了",
+          "ser malo = 品行坏",
+          "estar malo = 生病了",
+          "",
+          "SER 变位：                               按 3",
+          "soy, eres, es, somos, son",
+          "",
+          "ESTAR 变位：                             按 4",
+          "estoy, estás, está, estamos, están",
+          "",
+          "这是西班牙语中最重要的两个动词，",
+          "你会在各处见到它们。"
+        ],
+        "pronunciation_mappings": {
+          "1": "ser aburrido, estar aburrido",
+          "2": "ser listo, estar listo, ser malo, estar malo",
+          "3": "soy, eres, es, somos, son",
+          "4": "estoy, estás, está, estamos, están"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "009",
+    "trigger_word": "levantarse",
+    "trigger_card_number": 163,
+    "title": "第11课：命令式与近将来时",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "非正式命令式（tú）",
           "",
@@ -541,7 +559,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "近将来时 —— ir + a + 动词原形",
           "",
@@ -566,10 +584,19 @@
           "2": "voy, vas, va, vamos, van",
           "3": "estoy hablando, está comiendo"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "059",
+    "trigger_word": "acostarse",
+    "trigger_card_number": 178,
+    "title": "第12课：自反动词",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "反身动词：动作回到自己身上。",
           "-se 以 me、te、se、nos、se 的形式",

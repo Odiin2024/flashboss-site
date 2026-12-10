@@ -7,7 +7,7 @@
         "pages": [
             {
                 "page": 1,
-                "total_pages": 3,
+                "total_pages": 2,
                 "content": [
                     "エスペラントの発音は規則的です。どの文字も",
                     "いつも同じ音を表します。母音は5つだけ --",
@@ -39,7 +39,7 @@
             },
             {
                 "page": 2,
-                "total_pages": 3,
+                "total_pages": 2,
                 "content": [
                     "一部の子音には帽子が付きます。",
                     "見た目は手ごわそうですが、音はどれも",
@@ -67,44 +67,13 @@
                     "4": "Ŝipo. Fiŝo. Ŝranko.",
                     "5": "Aŭ. Aŭto. Eŭropo."
                 }
-            },
-            {
-                "page": 3,
-                "total_pages": 3,
-                "content": [
-                    "ほかに注意したい文字:",
-                    "",
-                    "C = 「ツ」の子音(cats の ts):         1を押す",
-                    "   cent, certa, facila",
-                    "",
-                    "J = 「ヤ行」の子音(yes の y):         2を押す",
-                    "   jes, jam, jaro",
-                    "",
-                    "G = いつも「ガ行」(ジにならない):     3を押す",
-                    "   granda, legi, grava",
-                    "",
-                    "Ĥ = のどの奥でこする「ハ」(まれ):     4を押す",
-                    "   ĥoro, eĥo",
-                    "",
-                    "強勢:いつも後ろから2番目の音節。",
-                    "母音はどれも1音節に数えます:          5を押す",
-                    "   a-MI-ko, fa-CI-la, es-pe-RAN-to",
-                    "   fa-mi-LI-o"
-                ],
-                "pronunciation_mappings": {
-                    "1": "Cent. Certa. Facila.",
-                    "2": "Jes. Jam. Jaro.",
-                    "3": "Granda. Legi. Grava.",
-                    "4": "Ĥoro. Eĥo.",
-                    "5": "Amiko. Facila. Esperanto. Familio."
-                }
             }
         ]
     },
     {
         "lesson_id": "002",
-        "trigger_word": "estas",
-        "title": "第2課:現在形",
+        "trigger_word": "havi",
+        "title": "第15課:現在形",
         "header_color": "green",
         "pages": [
             {
@@ -140,8 +109,8 @@
     },
     {
         "lesson_id": "004",
-        "trigger_word": "bone",
-        "title": "第3課:語尾 -E の副詞",
+        "trigger_word": "bedaŭrinde",
+        "title": "第20課:語尾 -E の副詞",
         "header_color": "green",
         "pages": [
             {
@@ -201,8 +170,8 @@
     },
     {
         "lesson_id": "030",
-        "trigger_word": "bonvolu",
-        "title": "第4課:命令とお願い",
+        "trigger_word": "iam",
+        "title": "第7課:命令とお願い",
         "header_color": "green",
         "pages": [
             {
@@ -259,8 +228,8 @@
     },
     {
         "lesson_id": "006",
-        "trigger_word": "helpo",
-        "title": "第5課:冠詞 LA",
+        "trigger_word": "nomo",
+        "title": "第9課:冠詞 LA",
         "header_color": "green",
         "pages": [
             {
@@ -296,8 +265,8 @@
     },
     {
         "lesson_id": "005",
-        "trigger_word": "kio",
-        "title": "第6課:疑問詞(KI-)",
+        "trigger_word": "kiel",
+        "title": "第4課:疑問詞(KI-)",
         "header_color": "green",
         "pages": [
             {
@@ -361,7 +330,7 @@
     {
         "lesson_id": "007",
         "trigger_word": "ĉu",
-        "title": "第7課:はい/いいえ疑問文",
+        "title": "第2課:はい/いいえ疑問文",
         "header_color": "green",
         "pages": [
             {
@@ -399,7 +368,7 @@
     {
         "lesson_id": "013",
         "trigger_word": "kompreni",
-        "title": "第8課:対格 -N(目的語)",
+        "title": "第3課:対格 -N(目的語)",
         "header_color": "green",
         "pages": [
             {
@@ -465,7 +434,7 @@
     {
         "lesson_id": "071",
         "trigger_word": "kiom",
-        "title": "第9課:分量を表す DA",
+        "title": "第5課:分量を表す DA",
         "header_color": "green",
         "pages": [
             {
@@ -520,7 +489,7 @@
     {
         "lesson_id": "016",
         "trigger_word": "mia",
-        "title": "第10課:所有代名詞",
+        "title": "第8課:所有代名詞",
         "header_color": "green",
         "pages": [
             {
@@ -558,7 +527,7 @@
     {
         "lesson_id": "017",
         "trigger_word": "mem",
-        "title": "第11課:再帰代名詞と MEM",
+        "title": "第10課:再帰代名詞と MEM",
         "header_color": "green",
         "pages": [
             {
@@ -618,7 +587,7 @@
     {
         "lesson_id": "003",
         "trigger_word": "alia",
-        "title": "第12課:形容詞と複数形",
+        "title": "第11課:形容詞と複数形",
         "header_color": "green",
         "pages": [
             {
@@ -681,7 +650,7 @@
     {
         "lesson_id": "014",
         "trigger_word": "en",
-        "title": "第13課:方向の -N",
+        "title": "第12課:方向の -N",
         "header_color": "green",
         "pages": [
             {
@@ -742,12 +711,12 @@
     {
         "lesson_id": "018",
         "trigger_word": "kun",
-        "title": "第14課:前置詞",
+        "title": "第13課:前置詞",
         "header_color": "green",
         "pages": [
             {
                 "page": 1,
-                "total_pages": 3,
+                "total_pages": 2,
                 "content": [
                     "前置詞は語と語の関係を示します。",
                     "エスペラントでは形が決して変わりません!",
@@ -774,7 +743,7 @@
             },
             {
                 "page": 2,
-                "total_pages": 3,
+                "total_pages": 2,
                 "content": [
                     "ほかの大事な前置詞:",
                     "",
@@ -794,37 +763,13 @@
                 "pronunciation_mappings": {
                     "1": "Mi iras al la parko. La libro de mia amiko. Ni parolas pri vi. Ŝi venas kun sia frato."
                 }
-            },
-            {
-                "page": 3,
-                "total_pages": 3,
-                "content": [
-                    "KUN(〜と)と PER(〜で)の違い:          1を押す",
-                    "Mi venas kun amiko.",
-                    "= 友だちと来ます。(一緒に)",
-                    "Mi skribas per komputilo.",
-                    "= パソコンで書きます。(道具として)",
-                    "",
-                    "JE は万能選手。ほかの前置詞が合わない",
-                    "ときに使います:                       2を押す",
-                    "Je la tria horo.  = 3時に。",
-                    "",
-                    "EL = 〜の中から外へ:                  3を押す",
-                    "Ŝi venas el la domo.",
-                    "= 彼女は家から出てきます。"
-                ],
-                "pronunciation_mappings": {
-                    "1": "Mi venas kun amiko. Mi skribas per komputilo.",
-                    "2": "Je la tria horo.",
-                    "3": "Ŝi venas el la domo."
-                }
             }
         ]
     },
     {
         "lesson_id": "015",
         "trigger_word": "voli",
-        "title": "第15課:助動詞",
+        "title": "第16課:助動詞",
         "header_color": "green",
         "pages": [
             {
@@ -861,7 +806,7 @@
     {
         "lesson_id": "011",
         "trigger_word": "estis",
-        "title": "第16課:過去形",
+        "title": "第17課:過去形",
         "header_color": "green",
         "pages": [
             {
@@ -896,7 +841,7 @@
     {
         "lesson_id": "012",
         "trigger_word": "estos",
-        "title": "第17課:未来形",
+        "title": "第18課:未来形",
         "header_color": "green",
         "pages": [
             {
@@ -931,7 +876,7 @@
     {
         "lesson_id": "029",
         "trigger_word": "estus",
-        "title": "第18課:仮定形 -US",
+        "title": "第19課:仮定形 -US",
         "header_color": "green",
         "pages": [
             {
@@ -968,7 +913,7 @@
     {
         "lesson_id": "010",
         "trigger_word": "unu",
-        "title": "第19課:数の体系",
+        "title": "第21課:数の体系",
         "header_color": "green",
         "pages": [
             {
@@ -1032,7 +977,7 @@
     {
         "lesson_id": "009",
         "trigger_word": "malbona",
-        "title": "第20課:反対の接頭辞 MAL-",
+        "title": "第22課:反対の接頭辞 MAL-",
         "header_color": "green",
         "pages": [
             {
@@ -1061,6 +1006,77 @@
                 "pronunciation_mappings": {
                     "1": "Bona. Malbona. Granda. Malgranda. Nova. Malnova. Juna. Maljuna. Alta. Malalta.",
                     "2": "Fermi. Malfermi. Ami. Malami."
+                }
+            }
+        ]
+    },
+    {
+        "lesson_id": "077",
+        "trigger_word": "ĉio",
+        "title": "第6課:ほかの文字とアクセント",
+        "header_color": "green",
+        "pages": [
+            {
+                "page": 1,
+                "total_pages": 1,
+                "content": [
+                    "ほかに注意したい文字:",
+                    "",
+                    "C = 「ツ」の子音(cats の ts):         1を押す",
+                    "   cent, certa, facila",
+                    "",
+                    "J = 「ヤ行」の子音(yes の y):         2を押す",
+                    "   jes, jam, jaro",
+                    "",
+                    "G = いつも「ガ行」(ジにならない):     3を押す",
+                    "   granda, legi, grava",
+                    "",
+                    "Ĥ = のどの奥でこする「ハ」(まれ):     4を押す",
+                    "   ĥoro, eĥo",
+                    "",
+                    "強勢:いつも後ろから2番目の音節。",
+                    "母音はどれも1音節に数えます:          5を押す",
+                    "   a-MI-ko, fa-CI-la, es-pe-RAN-to",
+                    "   fa-mi-LI-o"
+                ],
+                "pronunciation_mappings": {
+                    "1": "Cent. Certa. Facila.",
+                    "2": "Jes. Jam. Jaro.",
+                    "3": "Granda. Legi. Grava.",
+                    "4": "Ĥoro. Eĥo.",
+                    "5": "Amiko. Facila. Esperanto. Familio."
+                }
+            }
+        ]
+    },
+    {
+        "lesson_id": "078",
+        "trigger_word": "per",
+        "title": "第14課:kun か per か",
+        "header_color": "green",
+        "pages": [
+            {
+                "page": 1,
+                "total_pages": 1,
+                "content": [
+                    "KUN(〜と)と PER(〜で)の違い:          1を押す",
+                    "Mi venas kun amiko.",
+                    "= 友だちと来ます。(一緒に)",
+                    "Mi skribas per komputilo.",
+                    "= パソコンで書きます。(道具として)",
+                    "",
+                    "JE は万能選手。ほかの前置詞が合わない",
+                    "ときに使います:                       2を押す",
+                    "Je la tria horo.  = 3時に。",
+                    "",
+                    "EL = 〜の中から外へ:                  3を押す",
+                    "Ŝi venas el la domo.",
+                    "= 彼女は家から出てきます。"
+                ],
+                "pronunciation_mappings": {
+                    "1": "Mi venas kun amiko. Mi skribas per komputilo.",
+                    "2": "Je la tria horo.",
+                    "3": "Ŝi venas el la domo."
                 }
             }
         ]

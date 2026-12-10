@@ -8,7 +8,7 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "أهلا بك! تبدو الكتابة الفرنسية صعبة، لكن",
           "أصواتها ثابتة. وللعربية ثلاث حركات فقط،",
@@ -40,7 +40,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "حروف العلة الأنفية: يخرج الهواء من الأنف،",
           "ويلفظ حرف العلة دون إتمام n أو m،",
@@ -67,73 +67,13 @@
           "3": "Bon. Maison. Non.",
           "4": "Un. Lundi. Parfum."
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 4,
-        "content": [
-          "حروف صامتة تستحق الانتباه:",
-          "\u200fr [ʁ] قريبة من الغين، وp غير b، وv غير f.",
-          "\u200eh = لا تلفظ أبدا\u200f\u200e                  للاستماع 1",
-          "\u200e   habiter, homme, heure",
-          "",
-          "\u200ec قبل e/i/y = سين\u200f\u200e                 للاستماع 2",
-          "\u200e   ici, cinéma, merci",
-          "\u200ec قبل a/o/u = كاف\u200f\u200e                 للاستماع 3",
-          "\u200e   café, comme, cousin",
-          "\u200eç = سين دائما، قبل أي حرف علة\u200f\u200e     للاستماع 4",
-          "\u200e   ça, français, garçon",
-          "",
-          "\u200eg قبل e/i/y = [ʒ] جيم شامية\u200f\u200e       للاستماع 5",
-          "\u200e   âge, manger, gilet",
-          "\u200eg قبل a/o/u = [g] جيم مصرية\u200f\u200e       للاستماع 6",
-          "\u200e   gauche, gomme, légume",
-          "\u200egn = [ɲ] نون ممزوجة بياء\u200f\u200e          للاستماع 8",
-          "\u200e   montagne, gagner, ligne"
-        ],
-        "pronunciation_mappings": {
-          "1": "Habiter. Homme. Heure.",
-          "2": "Ici. Cinéma. Merci.",
-          "3": "Café. Comme. Cousin.",
-          "4": "Ça. Français. Garçon.",
-          "5": "Âge. Manger. Gilet.",
-          "6": "Gauche. Gomme. Légume.",
-          "8": "Montagne. Gagner. Ligne."
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "الحروف الصامتة في آخر الكلمة لا تلفظ",
-          "في أغلب الأحيان:",
-          "",
-          "\u200etrop, beaucoup, nez, gros          للاستماع 1",
-          "(الحروف الأخيرة p و z و s هنا لا تلفظ)",
-          "",
-          "\u200ec, r, f, l: تلفظ في آخر الكلمة\u200f\u200e     للاستماع 2",
-          "\u200e   avec, professeur, chef, animal",
-          "إلا r في -er آخر الفعل، فلا تلفظ: parler.",
-          "",
-          "النبر: على المقطع الأخير دائما، من الكلمة",
-          "أو من العبارة، وهو نبر خفيف تتقارب فيه",
-          "المقاطع طولا.",
-          "",
-          "ولظاهرتين أخريين درسان لاحقان، على",
-          "البطاقات التي تحتاجهما: الحذف (élision)",
-          "مثل l'ami، والوصل (liaison) مثل les amis."
-        ],
-        "pronunciation_mappings": {
-          "1": "Trop. Beaucoup. Nez. Gros.",
-          "2": "Avec. Professeur. Chef. Animal."
-        }
       }
     ]
   },
   {
     "lesson_id": "002",
-    "trigger_word": "âge",
-    "trigger_card_number": 8,
+    "trigger_word": "père",
+    "trigger_card_number": 26,
     "title": "الدرس 2: قراءة البطاقة",
     "header_color": "green",
     "pages": [
@@ -192,9 +132,9 @@
   },
   {
     "lesson_id": "003",
-    "trigger_word": "madame",
-    "trigger_card_number": 18,
-    "title": "الدرس 3: TU و VOUS",
+    "trigger_word": "copain",
+    "trigger_card_number": 42,
+    "title": "الدرس 4: TU و VOUS",
     "header_color": "green",
     "pages": [
       {
@@ -252,69 +192,84 @@
     ]
   },
   {
-    "lesson_id": "004",
-    "trigger_word": "être",
-    "trigger_card_number": 76,
-    "title": "الدرس 4: زمن المضارع",
+    "lesson_id": "039",
+    "trigger_word": "enfant",
+    "trigger_card_number": 31,
+    "title": "الدرس 3: الحروف الساكنة",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
-          "للأفعال الفرنسية 3 مجموعات:",
-          "\u200e-ER (parler)  -IR (finir)  -RE (vendre)",
+          "حروف صامتة تستحق الانتباه:",
+          "\u200fr [ʁ] قريبة من الغين، وp غير b، وv غير f.",
+          "\u200eh = لا تلفظ أبدا\u200f\u200e                  للاستماع 1",
+          "\u200e   habiter, homme, heure",
           "",
-          "مجموعة -ER أكبرها، ومنها أغلب الأفعال",
-          "الجديدة. تحذف -er وتضاف النهايات:",
+          "\u200ec قبل e/i/y = سين\u200f\u200e                 للاستماع 2",
+          "\u200e   ici, cinéma, merci",
+          "\u200ec قبل a/o/u = كاف\u200f\u200e                 للاستماع 3",
+          "\u200e   café, comme, cousin",
+          "\u200eç = سين دائما، قبل أي حرف علة\u200f\u200e     للاستماع 4",
+          "\u200e   ça, français, garçon",
           "",
-          "\u200eje parle            = أنا أتكلم\u200f\u200e   للاستماع 1",
-          "\u200etu parles           = أنت تتكلم",
-          "\u200eil/elle parle       = هو يتكلم، هي تتكلم",
-          "\u200enous parlons        = نحن نتكلم",
-          "\u200evous parlez         = أنتم تتكلمون",
-          "\u200eils/elles parlent   = هم يتكلمون، هن يتكلمن",
-          "",
-          "والصيغ parle و parles و parlent تلفظ كلها",
-          "بصوت واحد، ولا يتغير الصوت إلا مع nous",
-          "و vous. وفي العربية يدل الفعل نفسه على فاعله",
-          "(أتكلم، نتكلم)، أما في الفرنسية فالضمير هو",
-          "الذي يبين الفاعل، ولذلك لا يستغنى عنه."
+          "\u200eg قبل e/i/y = [ʒ] جيم شامية\u200f\u200e       للاستماع 5",
+          "\u200e   âge, manger, gilet",
+          "\u200eg قبل a/o/u = [g] جيم مصرية\u200f\u200e       للاستماع 6",
+          "\u200e   gauche, gomme, légume",
+          "\u200egn = [ɲ] نون ممزوجة بياء\u200f\u200e          للاستماع 8",
+          "\u200e   montagne, gagner, ligne"
         ],
-        "pronunciation": "Leçon quatre",
         "pronunciation_mappings": {
-          "1": "je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent"
+          "1": "Habiter. Homme. Heure.",
+          "2": "Ici. Cinéma. Merci.",
+          "3": "Café. Comme. Cousin.",
+          "4": "Ça. Français. Garçon.",
+          "5": "Âge. Manger. Gilet.",
+          "6": "Gauche. Gomme. Légume.",
+          "8": "Montagne. Gagner. Ligne."
         }
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
-          "\u200e-IR: finir = ينهي\u200f\u200e                 للاستماع 1",
+          "الحروف الصامتة في آخر الكلمة لا تلفظ",
+          "في أغلب الأحيان:",
           "",
-          "\u200eje finis            = أنا أنهي",
-          "\u200etu finis            = أنت تنهي",
-          "\u200eil/elle finit       = هو ينهي، هي تنهي",
-          "\u200enous finissons      = نحن ننهي",
-          "\u200evous finissez       = أنتم تنهون",
-          "\u200eils/elles finissent = هم ينهون، هن ينهين",
+          "\u200etrop, beaucoup, nez, gros          للاستماع 1",
+          "(الحروف الأخيرة p و z و s هنا لا تلفظ)",
           "",
-          "\u200e-RE: vendre = يبيع\u200f\u200e                للاستماع 2",
+          "\u200ec, r, f, l: تلفظ في آخر الكلمة\u200f\u200e     للاستماع 2",
+          "\u200e   avec, professeur, chef, animal",
+          "إلا r في -er آخر الفعل، فلا تلفظ: parler.",
           "",
-          "\u200eje vends            = أنا أبيع",
-          "\u200etu vends            = أنت تبيع",
-          "\u200eil/elle vend        = هو يبيع، هي تبيع",
-          "\u200enous vendons        = نحن نبيع",
-          "\u200eils/elles vendent   = هم يبيعون، هن يبعن"
+          "النبر: على المقطع الأخير دائما، من الكلمة",
+          "أو من العبارة، وهو نبر خفيف تتقارب فيه",
+          "المقاطع طولا.",
+          "",
+          "ولظاهرتين أخريين درسان لاحقان، على",
+          "البطاقات التي تحتاجهما: الحذف (élision)",
+          "مثل l'ami، والوصل (liaison) مثل les amis."
         ],
         "pronunciation_mappings": {
-          "1": "je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent",
-          "2": "je vends, tu vends, il vend, nous vendons, ils vendent"
+          "1": "Trop. Beaucoup. Nez. Gros.",
+          "2": "Avec. Professeur. Chef. Animal."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "040",
+    "trigger_word": "être",
+    "trigger_card_number": 76,
+    "title": "الدرس 5: الأفعال الأربعة الكبرى",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "الأفعال الأربعة الكبرى: غير قياسية، وتستعمل",
           "في كل جملة تقريبا، فحفظها جيدا ضروري:",
@@ -345,10 +300,73 @@
     ]
   },
   {
+    "lesson_id": "004",
+    "trigger_word": "regarder",
+    "trigger_card_number": 89,
+    "title": "الدرس 6: زمن المضارع",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "للأفعال الفرنسية 3 مجموعات:",
+          "\u200e-ER (parler)  -IR (finir)  -RE (vendre)",
+          "",
+          "مجموعة -ER أكبرها، ومنها أغلب الأفعال",
+          "الجديدة. تحذف -er وتضاف النهايات:",
+          "",
+          "\u200eje parle            = أنا أتكلم\u200f\u200e   للاستماع 1",
+          "\u200etu parles           = أنت تتكلم",
+          "\u200eil/elle parle       = هو يتكلم، هي تتكلم",
+          "\u200enous parlons        = نحن نتكلم",
+          "\u200evous parlez         = أنتم تتكلمون",
+          "\u200eils/elles parlent   = هم يتكلمون، هن يتكلمن",
+          "",
+          "والصيغ parle و parles و parlent تلفظ كلها",
+          "بصوت واحد، ولا يتغير الصوت إلا مع nous",
+          "و vous. وفي العربية يدل الفعل نفسه على فاعله",
+          "(أتكلم، نتكلم)، أما في الفرنسية فالضمير هو",
+          "الذي يبين الفاعل، ولذلك لا يستغنى عنه."
+        ],
+        "pronunciation": "Leçon quatre",
+        "pronunciation_mappings": {
+          "1": "je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent"
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "\u200e-IR: finir = ينهي\u200f\u200e                 للاستماع 1",
+          "",
+          "\u200eje finis            = أنا أنهي",
+          "\u200etu finis            = أنت تنهي",
+          "\u200eil/elle finit       = هو ينهي، هي تنهي",
+          "\u200enous finissons      = نحن ننهي",
+          "\u200evous finissez       = أنتم تنهون",
+          "\u200eils/elles finissent = هم ينهون، هن ينهين",
+          "",
+          "\u200e-RE: vendre = يبيع\u200f\u200e                للاستماع 2",
+          "",
+          "\u200eje vends            = أنا أبيع",
+          "\u200etu vends            = أنت تبيع",
+          "\u200eil/elle vend        = هو يبيع، هي تبيع",
+          "\u200enous vendons        = نحن نبيع",
+          "\u200eils/elles vendent   = هم يبيعون، هن يبعن"
+        ],
+        "pronunciation_mappings": {
+          "1": "je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent",
+          "2": "je vends, tu vends, il vend, nous vendons, ils vendent"
+        }
+      }
+    ]
+  },
+  {
     "lesson_id": "005",
     "trigger_word": "essayer",
     "trigger_card_number": 99,
-    "title": "الدرس 5: النفي",
+    "title": "الدرس 7: النفي",
     "header_color": "green",
     "pages": [
       {
@@ -416,12 +434,12 @@
     "lesson_id": "006",
     "trigger_word": "heure",
     "trigger_card_number": 151,
-    "title": "الدرس 6: IL Y A وقول الساعة",
+    "title": "الدرس 8: IL Y A وقول الساعة",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "عبارة IL Y A معناها «هناك» أو «يوجد»،",
           "وهي ثابتة لا تتغير للمفرد أو الجمع،",
@@ -452,7 +470,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "لقول الساعة: il est + heure(s)",
           "",
@@ -480,10 +498,19 @@
           "4": "il est deux heures dix",
           "5": "il est trois heures moins dix"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "041",
+    "trigger_word": "été",
+    "trigger_card_number": 178,
+    "title": "الدرس 9: الوصل (liaison)",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "الوصل (liaison): حرف صامت أخير لا يلفظ،",
           "لكنه يستيقظ أمام حرف علة في الكلمة التالية:",
@@ -501,7 +528,7 @@
           "",
           "وفي العربية شيء قريب: حركة آخر الكلمة",
           "تلفظ عند الوصل وتسقط عند الوقف.",
-          "ويعود الدرس 8 إلى الوصل بالتفصيل."
+          "ويعود الدرس 12 إلى الوصل بالتفصيل."
         ],
         "pronunciation_mappings": {
           "1": "deux heures",

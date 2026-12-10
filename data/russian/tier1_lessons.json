@@ -11,35 +11,9 @@
         "total_pages": 3,
         "content": [
           "Welcome to Russian. Cyrillic is not a",
-          "code, it is an alphabet, and five of its",
-          "letters already read the way you expect:",
+          "code, it is an alphabet. А, К, М, О and Т",
+          "read the way you expect: мама, там, кто.",
           "",
-          "А = 'ah' as in father                 Press 1",
-          "   да, Анна, спасибо",
-          "К = 'k' as in kite                    Press 2",
-          "   как дела, конечно",
-          "М = 'm' as in map                     Press 3",
-          "   мы, Москва, Мария",
-          "О = 'o' as in more, when stressed     Press 4",
-          "   a pure o, no w-glide: очень, кофе",
-          "Т = 't' as in top                     Press 5",
-          "   там, Антон",
-          "",
-          "Learn these five first. They cost you",
-          "nothing at all."
-        ],
-        "pronunciation_mappings": {
-          "1": "Да. Анна. Спасибо.",
-          "2": "Как дела. Конечно.",
-          "3": "Мы. Москва. Мария.",
-          "4": "Очень. Кофе.",
-          "5": "Там. Антон."
-        }
-      },
-      {
-        "page": 2,
-        "total_pages": 3,
-        "content": [
           "Six letters betray you. They wear a Latin",
           "shape and say something else entirely.",
           "",
@@ -53,9 +27,7 @@
           "Р is rolled once, with the tongue.",
           "Х is the ch of Scottish loch, never h.",
           "",
-          "These six cause more misreadings than all",
-          "the other letters together. Read the",
-          "sound, never the shape."
+          "Read the sound, never the shape."
         ],
         "pronunciation_mappings": {
           "1": "Вы. Добрый вечер.",
@@ -67,43 +39,7 @@
         }
       },
       {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "Eleven letters, and real Russian words",
-          "already stand up on the page. Each of",
-          "these uses only the letters you know:",
-          "",
-          "как    how                            Press 1",
-          "кто    who                            Press 2",
-          "там    there                          Press 3",
-          "она    she                            Press 4",
-          "мама   mom                            Press 5",
-          "",
-          "Sound out every letter, every time.",
-          "Russian spelling is far steadier than",
-          "English: what you see is what you say,",
-          "once you know the letters."
-        ],
-        "pronunciation_mappings": {
-          "1": "Как.",
-          "2": "Кто.",
-          "3": "Там.",
-          "4": "Она.",
-          "5": "Мама."
-        }
-      }
-    ]
-  },
-  {
-    "lesson_id": "002",
-    "trigger_word": "привет",
-    "trigger_card_number": 5,
-    "title": "LESSON 2: CYRILLIC ALPHABET 2",
-    "header_color": "cyan",
-    "pages": [
-      {
-        "page": 1,
+        "page": 2,
         "total_pages": 3,
         "content": [
           "Now the letters that are Cyrillic and",
@@ -117,8 +53,12 @@
           "Л = 'l'   плохо, Лена                 Press 5",
           "П = 'p'   привет, пока, пожалуйста    Press 6",
           "",
-          "Watch Б beside В. The one that looks like",
-          "a Latin B is В, and it still says 'v'."
+          "Two habits from today. Unstressed О says",
+          "'a', so спасибо is spa-SI-ba. Unstressed",
+          "е and я thin to 'i' inside a word.",
+          "",
+          "The vowels, the hushers and the soft sign",
+          "get their own lesson a few cards on."
         ],
         "pronunciation_mappings": {
           "1": "Добрый день. Борис.",
@@ -130,43 +70,85 @@
         }
       },
       {
-        "page": 2,
+        "page": 3,
         "total_pages": 3,
         "content": [
-          "One more painless letter, and then four",
-          "vowels that are new to your eye:",
+          "Four more letters. Your very first card",
+          "already had two of them: это, моё.",
           "",
-          "Ф = 'f'   фамилия, Филипп             Press 1",
+          "Э = 'e'   это, этаж                   Press 1",
+          "Ё = 'yo'  моё, её, Пётр               Press 2",
+          "Ф = 'f'   фамилия, кофе               Press 3",
+          "Ъ = the hard sign, no sound of its    Press 4",
+          "own. It keeps a consonant and a y apart:",
+          "   подъезд, объяснять",
           "",
-          "Е = 'ye'  нет, где                    Press 2",
-          "И = 'ee'  привет, извините            Press 3",
-          "Ю = 'yu'  Юля, Юрий                   Press 4",
-          "Я = 'ya'  имя, Яна                    Press 5",
+          "Э is the plain 'e' of met. Е, as in нет,",
+          "adds a y in front: 'ye'. Hear both:   Press 5",
+          "   нет, это",
+          "",
+          "Ё is always stressed. Print often drops",
+          "its dots, but the sound stays 'yo':   Press 6",
+          "   ребенок = ребёнок, тетя = тётя",
+          "This course always writes the dots."
+        ],
+        "pronunciation_mappings": {
+          "1": "Это. Этаж.",
+          "2": "Моё. Её. Пётр.",
+          "3": "Фамилия. Кофе.",
+          "4": "Подъезд. Объяснять.",
+          "5": "Нет. Это.",
+          "6": "Ребёнок. Тётя."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "165",
+    "trigger_word": "звать",
+    "trigger_card_number": 24,
+    "title": "LESSON 2: CYRILLIC ALPHABET 2",
+    "header_color": "cyan",
+    "unless_tier0": true,
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "Four vowels are new to your eye:",
+          "",
+          "Е = 'ye'  нет, где                    Press 1",
+          "И = 'ee'  привет, извините            Press 2",
+          "Ю = 'yu'  Юля, Юрий                   Press 3",
+          "Я = 'ya'  имя, Яна                    Press 4",
           "",
           "Е, Ю and Я carry a hidden y. Е looks",
           "Latin but says 'ye': нет is NYET.",
           "Unstressed, it thins to a light 'i':",
           "вечер is VYE-chir, never VYE-cher.",
           "",
-          "Э is the y-less twin of Е, a plain 'eh'.",
-          "It is rare, and turns up mostly in это",
-          "(this) and in borrowed words."
+          "Ы = a hard, back-of-the-mouth 'i':    Press 5",
+          "say 'ee' and pull your tongue back.",
+          "   вы, мы, добрый день",
+          "Й = a short 'y', the tail of a        Press 6",
+          "diphthong, never a vowel by itself.",
+          "   добрый вечер, спокойной ночи"
         ],
         "pronunciation_mappings": {
-          "1": "Фамилия. Филипп.",
-          "2": "Нет. Где.",
-          "3": "Привет. Извините.",
-          "4": "Юля. Юрий.",
-          "5": "Имя. Яна."
+          "1": "Нет. Где.",
+          "2": "Привет. Извините.",
+          "3": "Юля. Юрий.",
+          "4": "Имя. Яна.",
+          "5": "Вы. Мы. Добрый день.",
+          "6": "Добрый вечер. Спокойной ночи."
         }
       },
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 2,
+        "total_pages": 2,
         "content": [
           "The hushers: five letters for sounds",
           "English spells with two or three.",
-          "",
           "Ж = 'zh' as in measure                Press 1",
           "   пожалуйста, Женя",
           "Ц = 'ts' as in cats                   Press 2",
@@ -178,29 +160,153 @@
           "Щ = a long, soft 'shch'               Press 5",
           "   Щукин, Щербаков",
           "",
-          "Ж and Ш are always hard. Ч and Щ are",
-          "always soft. No vowel ever changes that."
+          "Ь, the soft sign, is not a sound. It",
+          "bends the letter before it, as if a   Press 6",
+          "tiny 'y' followed. It also marks many",
+          "feminine nouns, and most infinitives.",
+          "   день, ночь"
         ],
         "pronunciation_mappings": {
           "1": "Пожалуйста. Женя.",
           "2": "Кузнецов.",
           "3": "Очень. Спокойной ночи.",
           "4": "Хорошо. Маша.",
-          "5": "Щукин. Щербаков."
+          "5": "Щукин. Щербаков.",
+          "6": "День. Ночь."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "005",
+    "trigger_word": "что",
+    "trigger_card_number": 26,
+    "title": "LESSON 3: I, YOU, IT: PRONOUNS",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "The pronouns come first: small words you",
+          "will hear in every line.",
+          "",
+          "   я = I,  ты = you (one, close)      Press 1",
+          "   он = he,  она = she,  оно = it     Press 2",
+          "   мы = we,  вы = you (polite, many)  Press 3",
+          "   они = they: они здесь (here).      Press 4",
+          "",
+          "Lesson 5 is about ты and вы. он and она",
+          "also mean 'it' for things: a thing takes",
+          "он, она or оно by its grammar, and a",
+          "later lesson shows you how to tell."
+        ],
+        "pronunciation_mappings": {
+          "1": "Я и ты.",
+          "2": "Он, она, оно.",
+          "3": "Мы и вы.",
+          "4": "Они здесь."
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "это points at something: 'this is',",
+          "'that is', 'it is'. It never changes.",
+          "",
+          "   Что это? — Это имя.                Press 1",
+          "   What is this? — A first name.",
+          "   Кто это? — Это Анна.               Press 2",
+          "   Who is that? — That's Anna.",
+          "   Это брат? — Нет, это Иван.         Press 3",
+          "   Is that your brother? — No, it's Ivan.",
+          "",
+          "Ask with что for things and кто for",
+          "people. The answer starts with это."
+        ],
+        "pronunciation_mappings": {
+          "1": "Что это? Это имя.",
+          "2": "Кто это? Это Анна.",
+          "3": "Это брат? Нет, это Иван."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "006",
+    "trigger_word": "где",
+    "trigger_card_number": 28,
+    "title": "LESSON 4: WHERE: В AND НА",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "Russian asks about place two ways: где",
+          "(where) and куда (where to). Each puts",
+          "the place in its own case.",
+          "",
+          "   Где ты? — В Москве.                Press 1",
+          "   Where are you? — In Moscow.",
+          "   Куда ты? — В Москву.               Press 2",
+          "   Where are you off to? — To Moscow.",
+          "",
+          "One city, two endings. Russian even drops",
+          "the verb of going: Куда ты? is a whole",
+          "question on its own.",
+          "",
+          "Где takes the prepositional case, куда",
+          "the accusative: где first, then куда."
+        ],
+        "pronunciation_mappings": {
+          "1": "Где ты? В Москве.",
+          "2": "Куда ты? В Москву."
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "Где? Use в or на, and the place takes the",
+          "prepositional: most nouns end in -е.",
+          "",
+          "Masculine adds -е:                    Press 1",
+          "   Лондон -> в Лондоне",
+          "   Берлин -> в Берлине",
+          "Feminine -а and -я swap it for -е:    Press 2",
+          "   Москва -> в Москве, Ялта -> в Ялте",
+          "Feminine -ь and -ия take -и:          Press 3",
+          "   Казань -> в Казани",
+          "   Россия -> в России",
+          "",
+          "   Анна в Москве, а Иван в Казани.    Press 4",
+          "   Anna is in Moscow, and Ivan in Kazan.",
+          "",
+          "This case never appears without a",
+          "preposition in front of it. That is how",
+          "it got its name."
+        ],
+        "pronunciation_mappings": {
+          "1": "В Лондоне. В Берлине.",
+          "2": "В Москве. В Ялте.",
+          "3": "В Казани. В России.",
+          "4": "Анна в Москве, а Иван в Казани."
         }
       }
     ]
   },
   {
     "lesson_id": "003",
-    "trigger_word": "здравствуйте",
-    "trigger_card_number": 14,
-    "title": "LESSON 3: ТЫ AND ВЫ",
+    "trigger_word": "как",
+    "trigger_card_number": 29,
+    "title": "LESSON 5: ТЫ AND ВЫ",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "Russian has two words for 'you', and",
           "choosing the wrong one is not a small",
@@ -225,7 +331,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "Every greeting you have learned comes in",
           "a pair: the same meaning, a different",
@@ -251,10 +357,58 @@
           "4": "Прости. Простите.",
           "5": "Добрый день."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "059",
+    "trigger_word": "куда",
+    "trigger_card_number": 33,
+    "title": "LESSON 6: WHERE TO: КУДА",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "Куда? The same в or на, and the place",
+          "goes into the accusative.",
+          "",
+          "Masculine does not move:              Press 1",
+          "   в Лондон, в Берлин",
+          "Feminine -а and -я take -у and -ю:    Press 2",
+          "   в Москву, в Ялту",
+          "Feminine -ь does not move either:     Press 3",
+          "   в Казань (and -ия: в Россию)",
+          "",
+          "   Мы в Москву, а Анна в Казань.      Press 4",
+          "   We're off to Moscow, Anna to Kazan.",
+          "   Я домой. Пока!                     Press 5",
+          "   I'm off home. Bye!",
+          "",
+          "домой is a direction already, so it",
+          "needs no в at all."
+        ],
+        "pronunciation_mappings": {
+          "1": "В Лондон. В Берлин.",
+          "2": "В Москву. В Ялту.",
+          "3": "В Казань. В Россию.",
+          "4": "Мы в Москву, а Анна в Казань.",
+          "5": "Я домой. Пока!"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "056",
+    "trigger_word": "откуда",
+    "trigger_card_number": 34,
+    "title": "LESSON 7: START WITH ВЫ",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "THE RULE: start with вы, always.",
           "",
@@ -282,151 +436,15 @@
     ]
   },
   {
-    "lesson_id": "004",
-    "trigger_word": "добрый день",
-    "trigger_card_number": 18,
-    "title": "LESSON 4: CYRILLIC ALPHABET 3",
+    "lesson_id": "057",
+    "trigger_word": "здесь",
+    "trigger_card_number": 38,
+    "title": "LESSON 8: NO 'IS', NO 'THE'",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
-        "content": [
-          "Two letters have no English twin at all.",
-          "",
-          "Ы = a hard, back-of-the-mouth 'i':    Press 1",
-          "say 'ee' and pull your tongue back.",
-          "   вы, мы, добрый день",
-          "",
-          "Й = a short 'y', the tail of a        Press 2",
-          "diphthong, never a vowel by itself.",
-          "   добрый вечер, спокойной ночи",
-          "",
-          "Ы is the plural ending you will meet on",
-          "hundreds of nouns. Й closes a syllable",
-          "instead of opening one, so добрый is",
-          "DO-bryy: two syllables, not three."
-        ],
-        "pronunciation_mappings": {
-          "1": "Вы. Мы. Добрый день.",
-          "2": "Добрый вечер. Спокойной ночи."
-        }
-      },
-      {
-        "page": 2,
-        "total_pages": 3,
-        "content": [
-          "Ё is Е wearing two dots: always 'yo', and",
-          "always the stressed syllable of its word.",
-          "FlashBoss prints the dots; Russian    Press 1",
-          "books often drop them, so learn the",
-          "word with them.",
-          "   её, моё, Пётр, Алёна",
-          "",
-          "Ь, the soft sign, is not a sound. It",
-          "bends the letter before it, as if a   Press 2",
-          "tiny 'y' followed. It also marks many",
-          "feminine nouns, and most infinitives.",
-          "   день, ночь",
-          "",
-          "Ъ, the hard sign, blocks that bending.",
-          "It is the rarest letter in Russian, and",
-          "you will meet it later."
-        ],
-        "pronunciation_mappings": {
-          "1": "Её. Моё. Пётр. Алёна.",
-          "2": "День. Ночь."
-        }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "That is all thirty-three letters. Read",
-          "these aloud; each one is a card here:",
-          "",
-          "здравствуйте  ZDRA-stvuy-tye          Press 1",
-          "спасибо       spa-SI-ba               Press 2",
-          "пожалуйста    pa-ZHA-luy-sta          Press 3",
-          "до свидания   da svi-DA-ni-ya         Press 4",
-          "добрый день   DO-bryy DYEN'           Press 5",
-          "",
-          "Two habits from today. Unstressed О says",
-          "'a', so спасибо is spa-SI-ba. Unstressed",
-          "е and я thin to 'i' inside a word.",
-          "And a few everyday words drop what the",
-          "mouth does not need: здравствуйте",
-          "silences its first в, and пожалуйста is",
-          "often said pa-ZHAL-sta. The spelling",
-          "stays; the tongue takes the short road."
-        ],
-        "pronunciation_mappings": {
-          "1": "Здравствуйте.",
-          "2": "Спасибо.",
-          "3": "Пожалуйста.",
-          "4": "До свидания.",
-          "5": "Добрый день."
-        }
-      }
-    ]
-  },
-  {
-    "lesson_id": "005",
-    "trigger_word": "что",
-    "trigger_card_number": 26,
-    "title": "LESSON 5: I, YOU, IT: PRONOUNS",
-    "header_color": "cyan",
-    "pages": [
-      {
-        "page": 1,
-        "total_pages": 5,
-        "content": [
-          "The pronouns come first: small words you",
-          "will hear in every line.",
-          "",
-          "   я = I,  ты = you (one, close)      Press 1",
-          "   он = he,  она = she,  оно = it     Press 2",
-          "   мы = we,  вы = you (polite, many)  Press 3",
-          "   они = they: они здесь (here).      Press 4",
-          "",
-          "Lesson 3 gave you ты and вы. он and она",
-          "also mean 'it' for things: a thing takes",
-          "он, она or оно by its grammar, and a",
-          "later lesson shows you how to tell."
-        ],
-        "pronunciation_mappings": {
-          "1": "Я и ты.",
-          "2": "Он, она, оно.",
-          "3": "Мы и вы.",
-          "4": "Они здесь."
-        }
-      },
-      {
-        "page": 2,
-        "total_pages": 5,
-        "content": [
-          "это points at something: 'this is',",
-          "'that is', 'it is'. It never changes.",
-          "",
-          "   Что это? — Это имя.                Press 1",
-          "   What is this? — A first name.",
-          "   Кто это? — Это Анна.               Press 2",
-          "   Who is that? — That's Anna.",
-          "   Это брат? — Нет, это Иван.         Press 3",
-          "   Is that your brother? — No, it's Ivan.",
-          "",
-          "Ask with что for things and кто for",
-          "people. The answer starts with это."
-        ],
-        "pronunciation_mappings": {
-          "1": "Что это? Это имя.",
-          "2": "Кто это? Это Анна.",
-          "3": "Это брат? Нет, это Иван."
-        }
-      },
-      {
-        "page": 3,
-        "total_pages": 5,
+        "total_pages": 1,
         "content": [
           "Notice what is missing. In the present,",
           "Russian drops 'am', 'is' and 'are', and",
@@ -453,10 +471,19 @@
           "4": "Она мама.",
           "5": "Иван дома?"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "058",
+    "trigger_word": "налево",
+    "trigger_card_number": 47,
+    "title": "LESSON 9: AND, BUT, NOT",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 4,
-        "total_pages": 5,
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "Four small words join ideas.",
           "",
@@ -482,8 +509,8 @@
         }
       },
       {
-        "page": 5,
-        "total_pages": 5,
+        "page": 2,
+        "total_pages": 2,
         "content": [
           "не = not. It stands right before the",
           "word it denies:",
@@ -513,137 +540,15 @@
     ]
   },
   {
-    "lesson_id": "006",
-    "trigger_word": "где",
-    "trigger_card_number": 28,
-    "title": "LESSON 6: WHERE: В AND НА",
-    "header_color": "cyan",
-    "pages": [
-      {
-        "page": 1,
-        "total_pages": 4,
-        "content": [
-          "Russian asks about place two ways: где",
-          "(where) and куда (where to). Each puts",
-          "the place in its own case.",
-          "",
-          "   Где ты? — В Москве.                Press 1",
-          "   Where are you? — In Moscow.",
-          "   Куда ты? — В Москву.               Press 2",
-          "   Where are you off to? — To Moscow.",
-          "",
-          "One city, two endings. Russian even drops",
-          "the verb of going: Куда ты? is a whole",
-          "question on its own.",
-          "",
-          "Где takes the prepositional case, куда",
-          "the accusative: a page each."
-        ],
-        "pronunciation_mappings": {
-          "1": "Где ты? В Москве.",
-          "2": "Куда ты? В Москву."
-        }
-      },
-      {
-        "page": 2,
-        "total_pages": 4,
-        "content": [
-          "Где? Use в or на, and the place takes the",
-          "prepositional: most nouns end in -е.",
-          "",
-          "Masculine adds -е:                    Press 1",
-          "   Лондон -> в Лондоне",
-          "   Берлин -> в Берлине",
-          "Feminine -а and -я swap it for -е:    Press 2",
-          "   Москва -> в Москве, Ялта -> в Ялте",
-          "Feminine -ь and -ия take -и:          Press 3",
-          "   Казань -> в Казани",
-          "   Россия -> в России",
-          "",
-          "   Анна в Москве, а Иван в Казани.    Press 4",
-          "   Anna is in Moscow, and Ivan in Kazan.",
-          "",
-          "This case never appears without a",
-          "preposition in front of it. That is how",
-          "it got its name."
-        ],
-        "pronunciation_mappings": {
-          "1": "В Лондоне. В Берлине.",
-          "2": "В Москве. В Ялте.",
-          "3": "В Казани. В России.",
-          "4": "Анна в Москве, а Иван в Казани."
-        }
-      },
-      {
-        "page": 3,
-        "total_pages": 4,
-        "content": [
-          "Куда? The same в or на, and the place",
-          "goes into the accusative.",
-          "",
-          "Masculine does not move:              Press 1",
-          "   в Лондон, в Берлин",
-          "Feminine -а and -я take -у and -ю:    Press 2",
-          "   в Москву, в Ялту",
-          "Feminine -ь does not move either:     Press 3",
-          "   в Казань (and -ия: в Россию)",
-          "",
-          "   Мы в Москву, а Анна в Казань.      Press 4",
-          "   We're off to Moscow, Anna to Kazan.",
-          "   Я домой. Пока!                     Press 5",
-          "   I'm off home. Bye!",
-          "",
-          "домой is a direction already, so it",
-          "needs no в at all."
-        ],
-        "pronunciation_mappings": {
-          "1": "В Лондон. В Берлин.",
-          "2": "В Москву. В Ялту.",
-          "3": "В Казань. В Россию.",
-          "4": "Мы в Москву, а Анна в Казань.",
-          "5": "Я домой. Пока!"
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "в or на? в means inside: a room, a",
-          "building, a town, a country.",
-          "   в комнате (in the room), в Москве  Press 1",
-          "",
-          "на is a surface, an open space, or one of",
-          "a short list of places that simply take",
-          "it:",
-          "   на кухне (in the kitchen)          Press 2",
-          "   на балконе (on the balcony)",
-          "",
-          "Nothing inside кухня says на. It is a",
-          "list, and a short one. Learn each place",
-          "word with its preposition, the way the",
-          "cards give it.",
-          "",
-          "Choose в or на once and it holds for",
-          "both questions: на кухне (where),",
-          "на кухню (where to)."
-        ],
-        "pronunciation_mappings": {
-          "1": "В комнате. В Москве.",
-          "2": "На кухне. На балконе."
-        }
-      }
-    ]
-  },
-  {
     "lesson_id": "007",
     "trigger_word": "семья",
     "trigger_card_number": 51,
-    "title": "LESSON 7: MY FAMILY: MY, YOUR",
+    "title": "LESSON 10: MY FAMILY: MY, YOUR",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 5,
+        "total_pages": 2,
         "content": [
           "Every Russian noun is masculine,",
           "feminine or neuter, and the ending",
@@ -669,7 +574,7 @@
       },
       {
         "page": 2,
-        "total_pages": 5,
+        "total_pages": 2,
         "content": [
           "мой (my) takes the gender of the noun it",
           "stands before, never of the owner:",
@@ -691,10 +596,19 @@
           "4": "Мои дети.",
           "5": "Где твой брат?"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "061",
+    "trigger_word": "дочь",
+    "trigger_card_number": 57,
+    "title": "LESSON 11: НАШ AND ВАШ",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 5,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "наш (our) and ваш (your, to вы) follow",
           "the same four shapes:",
@@ -716,10 +630,19 @@
           "3": "Ваше имя и фамилия?",
           "4": "Как ваша фамилия?"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "062",
+    "trigger_word": "муж",
+    "trigger_card_number": 60,
+    "title": "LESSON 12: HIS, HER, THEIR",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 4,
-        "total_pages": 5,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "его (his), её (her) and их (their) never",
           "change. They follow the owner, not the",
@@ -743,15 +666,25 @@
           "4": "Анна и её муж.",
           "5": "Чей это сын?"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "063",
+    "trigger_word": "дети",
+    "trigger_card_number": 64,
+    "title": "LESSON 13: PLURALS",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 5,
-        "total_pages": 5,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "The plural of most nouns ends in -ы or",
           "-и; neuter nouns take -а.",
           "",
           "-а -> -ы:     женщина -> женщины      Press 1",
+          "   but -и after к г х ж ш щ ч: девочки",
           "-я, -ь -> -и: семья -> семьи          Press 2",
           "              ночь -> ночи",
           "m consonant -> +ы, or +и after        Press 3",
@@ -766,7 +699,7 @@
           "   человек -> люди                    Press 6"
         ],
         "pronunciation_mappings": {
-          "1": "Женщины.",
+          "1": "Женщины. Девочки.",
           "2": "Семьи. Ночи.",
           "3": "Мальчики.",
           "4": "Дело. Дела.",
@@ -780,12 +713,12 @@
     "lesson_id": "008",
     "trigger_word": "делать",
     "trigger_card_number": 77,
-    "title": "LESSON 8: PRESENT TENSE",
+    "title": "LESSON 14: PRESENT TENSE",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 5,
+        "total_pages": 2,
         "content": [
           "A Russian verb changes its ending for",
           "every person. The dictionary form, the",
@@ -811,7 +744,7 @@
       },
       {
         "page": 2,
-        "total_pages": 5,
+        "total_pages": 2,
         "content": [
           "Most verbs in -ать run like делать:",
           "-ю, -ешь, -ет, -ем, -ете, -ют.",
@@ -834,10 +767,19 @@
           "5": "Вы работаете?",
           "6": "Они думают."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "064",
+    "trigger_word": "говорить",
+    "trigger_card_number": 79,
+    "title": "LESSON 15: SECOND CONJUGATION",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 5,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "The second conjugation, the и-group,",
           "has и in its endings: говорить, to speak.",
@@ -862,57 +804,6 @@
           "5": "Вы говорите.",
           "6": "Они говорят."
         }
-      },
-      {
-        "page": 4,
-        "total_pages": 5,
-        "content": [
-          "Two everyday verbs break the pattern.",
-          "хотеть (to want) is е-group in the",
-          "singular and и-group in the plural:",
-          "   я хочу      мы хотим",
-          "   ты хочешь   вы хотите",
-          "   он хочет    они хотят",
-          "   Что ты хочешь?                     Press 1",
-          "   Я хочу домой.                      Press 2",
-          "",
-          "мочь (can) changes г to ж:",
-          "   я могу      мы можем",
-          "   ты можешь   вы можете",
-          "   он может    они могут",
-          "   Я не могу.                         Press 3",
-          "   I can't."
-        ],
-        "pronunciation_mappings": {
-          "1": "Что ты хочешь?",
-          "2": "Я хочу домой.",
-          "3": "Я не могу."
-        }
-      },
-      {
-        "page": 5,
-        "total_pages": 5,
-        "content": [
-          "быть (to be) has no present forms you",
-          "will use. Where English says am, is or",
-          "are, Russian says nothing (Lesson 5):",
-          "",
-          "   Я дома.                            Press 1",
-          "   I am at home.",
-          "   Папа здесь.                        Press 2",
-          "   Dad is here.",
-          "   Где дети?                          Press 3",
-          "   Where are the children?",
-          "",
-          "Learn быть all the same: its past and",
-          "future come later, and one present form",
-          "lives on in у меня есть."
-        ],
-        "pronunciation_mappings": {
-          "1": "Я дома.",
-          "2": "Папа здесь.",
-          "3": "Где дети?"
-        }
       }
     ]
   },
@@ -920,12 +811,12 @@
     "lesson_id": "009",
     "trigger_word": "читать",
     "trigger_card_number": 85,
-    "title": "LESSON 9: THE OBJECT: ACCUSATIVE",
+    "title": "LESSON 16: THE OBJECT: ACCUSATIVE",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 5,
+        "total_pages": 2,
         "content": [
           "The person or thing a verb acts on is its",
           "object. Russian marks it with an ending:",
@@ -936,7 +827,7 @@
           "   папа -> Ты слышишь папу?           Press 2",
           "   семья -> Я люблю семью.            Press 3",
           "",
-          "Nouns in -ь do not change:",
+          "Feminine nouns in -ь do not change:",
           "   дочь -> Ты знаешь мою дочь?        Press 4",
           "",
           "мой changes with its noun: моя -> мою,",
@@ -951,7 +842,7 @@
       },
       {
         "page": 2,
-        "total_pages": 5,
+        "total_pages": 2,
         "content": [
           "Masculine and neuter THINGS do not move",
           "at all:",
@@ -978,10 +869,79 @@
           "4": "Ты видишь Ивана?",
           "5": "Я понимаю сына."
         }
+      }
+    ]
+  },
+  {
+    "lesson_id": "065",
+    "trigger_word": "хотеть",
+    "trigger_card_number": 88,
+    "title": "LESSON 17: ХОТЕТЬ, МОЧЬ, БЫТЬ",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "Two everyday verbs break the pattern.",
+          "хотеть (to want) is е-group in the",
+          "singular and и-group in the plural:",
+          "   я хочу      мы хотим",
+          "   ты хочешь   вы хотите",
+          "   он хочет    они хотят",
+          "   Что ты хочешь?                     Press 1",
+          "   Я хочу домой.                      Press 2",
+          "",
+          "мочь (can) changes г to ж:",
+          "   я могу      мы можем",
+          "   ты можешь   вы можете",
+          "   он может    они могут",
+          "   Я не могу.                         Press 3",
+          "   I can't."
+        ],
+        "pronunciation_mappings": {
+          "1": "Что ты хочешь?",
+          "2": "Я хочу домой.",
+          "3": "Я не могу."
+        }
       },
       {
-        "page": 3,
-        "total_pages": 5,
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "быть (to be) has no present forms you",
+          "will use. Where English says am, is or",
+          "are, Russian says nothing (Lesson 8):",
+          "",
+          "   Я дома.                            Press 1",
+          "   I am at home.",
+          "   Папа здесь.                        Press 2",
+          "   Dad is here.",
+          "   Где дети?                          Press 3",
+          "   Where are the children?",
+          "",
+          "Learn быть all the same: its past and",
+          "future come later, and one present form",
+          "lives on in у меня есть."
+        ],
+        "pronunciation_mappings": {
+          "1": "Я дома.",
+          "2": "Папа здесь.",
+          "3": "Где дети?"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "066",
+    "trigger_word": "любить",
+    "trigger_card_number": 92,
+    "title": "LESSON 18: ME, YOU, HIM",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "The pronouns have object forms too:",
           "   меня  me         нас  us",
@@ -1007,10 +967,19 @@
           "5": "Вы нас слышите?",
           "6": "Меня зовут Анна. Как вас зовут?"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "067",
+    "trigger_word": "есть",
+    "trigger_card_number": 101,
+    "title": "LESSON 19: ЕСТЬ: HAVE AND EAT",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 4,
-        "total_pages": 5,
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "Russian has no everyday verb 'to have'.",
           "It says 'by me there is': у меня есть.",
@@ -1038,8 +1007,8 @@
         }
       },
       {
-        "page": 5,
-        "total_pages": 5,
+        "page": 2,
+        "total_pages": 2,
         "content": [
           "Two different words share one spelling:",
           "есть.",
@@ -1071,12 +1040,12 @@
     "lesson_id": "010",
     "trigger_word": "ноль",
     "trigger_card_number": 126,
-    "title": "LESSON 10: NUMBERS AND ENDINGS",
+    "title": "LESSON 20: NUMBERS AND ENDINGS",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 5,
+        "total_pages": 2,
         "content": [
           "The numbers, from nothing up to five:",
           "",
@@ -1101,7 +1070,7 @@
       },
       {
         "page": 2,
-        "total_pages": 5,
+        "total_pages": 2,
         "content": [
           "And from six up to ten:",
           "",
@@ -1122,10 +1091,19 @@
           "4": "Девять.",
           "5": "Десять."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "068",
+    "trigger_word": "два",
+    "trigger_card_number": 128,
+    "title": "LESSON 21: NUMBERS AND NOUNS",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 5,
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "один agrees with its noun, like мой:",
           "",
@@ -1149,8 +1127,8 @@
         }
       },
       {
-        "page": 4,
-        "total_pages": 5,
+        "page": 2,
+        "total_pages": 2,
         "content": [
           "After a number the noun changes shape.",
           "Learn these as shapes for now; a later",
@@ -1161,7 +1139,7 @@
           "   четыре человека                    Press 2",
           "From 5 up it takes a plural form:",
           "   пять братьев                       Press 3",
-          "   семь человек                       Press 4",
+          "   шесть мальчиков                    Press 4",
           "",
           "Clock times can drop the noun. в +",
           "the number = at that hour:",
@@ -1173,13 +1151,22 @@
           "1": "Три сестры.",
           "2": "Четыре человека.",
           "3": "Пять братьев.",
-          "4": "Семь человек.",
+          "4": "Шесть мальчиков.",
           "5": "Ужин в шесть."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "069",
+    "trigger_word": "большой",
+    "trigger_card_number": 137,
+    "title": "LESSON 22: ADJECTIVE ENDINGS",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 5,
-        "total_pages": 5,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "Adjectives agree with their noun, as",
           "добрый день and доброе утро already do:",
@@ -1204,6 +1191,81 @@
           "4": "Вкусные фрукты.",
           "5": "Брат большой.",
           "6": "Хороший человек."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "076",
+    "trigger_word": "понедельник",
+    "trigger_card_number": 164,
+    "title": "LESSON 23: DAYS OF THE WEEK",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "A day of the week is a point you hit, so",
+          "it takes в and the accusative (Lesson 16):",
+          "",
+          "   В среду я не работаю.              Press 1",
+          "   On Wednesday I am not working.",
+          "   Во вторник мы едим дома.           Press 2",
+          "   On Tuesday we eat at home.",
+          "",
+          "The -а days change to -у: в среду,",
+          "в пятницу, в субботу. The rest stand",
+          "still: в понедельник. And во before",
+          "вторник, as before any в + consonant.",
+          "",
+          "The parts of the day are words of their",
+          "own, with no preposition:",
+          "   утром, днём, вечером, ночью        Press 3",
+          "   Утром я пью кофе.                  Press 4"
+        ],
+        "pronunciation_mappings": {
+          "1": "В среду я не работаю.",
+          "2": "Во вторник мы едим дома.",
+          "3": "Утром. Днём. Вечером. Ночью.",
+          "4": "Утром я пью кофе."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "060",
+    "trigger_word": "кухня",
+    "trigger_card_number": 179,
+    "title": "LESSON 24: В OR НА?",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "в or на? в means inside: a room, a",
+          "building, a town, a country.",
+          "   в комнате (in the room), в Москве  Press 1",
+          "",
+          "на is a surface, an open space, or one of",
+          "a short list of places that simply take",
+          "it:",
+          "   на кухне (in the kitchen)          Press 2",
+          "   на балконе (on the balcony)",
+          "",
+          "Nothing inside кухня says на. It is a",
+          "list, and a short one. Learn each place",
+          "word with its preposition, the way the",
+          "cards give it.",
+          "",
+          "Choose в or на once and it holds for",
+          "both questions: на кухне (where),",
+          "на кухню (where to)."
+        ],
+        "pronunciation_mappings": {
+          "1": "В комнате. В Москве.",
+          "2": "На кухне. На балконе."
         }
       }
     ]

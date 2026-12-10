@@ -1,14 +1,121 @@
 [
   {
-    "lesson_id": "026",
-    "trigger_word": "больше",
-    "trigger_card_number": 876,
-    "title": "LEKTION 26: DINGE VERGLEICHEN",
+    "lesson_id": "101",
+    "trigger_word": "вещь",
+    "trigger_card_number": 803,
+    "title": "LEKTION 69: СВОЙ: DAS EIGENE",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 1,
+        "content": [
+          "свой heißt 'der eigene'. Es zeigt zurück auf",
+          "das Subjekt seines Satzes und ändert sich",
+          "wie мой (Lektion 10): свой, своя, своё, свои.",
+          "",
+          "   Он любит свою жену.               Drücke 1",
+          "   Er liebt seine (eigene) Frau.",
+          "   Он любит его жену.                Drücke 2",
+          "   Er liebt seine Frau: die eines anderen!",
+          "",
+          "Bei он, она und они zählt die Wahl:",
+          "его, её und их gehören immer jemand",
+          "anderem. Bei я, ты, мы und вы geht beides:",
+          "   Я люблю свою работу.              Drücke 3",
+          "   Я люблю мою работу.               Drücke 4",
+          "   Ich liebe meine Arbeit. (Beides geht.)",
+          "",
+          "свой ist nie Teil des Subjekts selbst:",
+          "Его брат врач, nie Свой брат."
+        ],
+        "pronunciation_mappings": {
+          "1": "Он любит свою жену.",
+          "2": "Он любит его жену.",
+          "3": "Я люблю свою работу.",
+          "4": "Я люблю мою работу."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "102",
+    "trigger_word": "таблетка",
+    "trigger_card_number": 836,
+    "title": "LEKTION 70: КОТОРЫЙ, ЧТО, ЕСЛИ",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "который verbindet zwei Sätze. Geschlecht",
+          "und Zahl kommen vom Nomen davor, der Fall",
+          "von seiner Aufgabe in seiner Satzhälfte.",
+          "Davor steht immer ein Komma.",
+          "",
+          "   У меня есть друг, который         Drücke 1",
+          "   живёт в Москве.",
+          "   Ich habe einen Freund, der in Moskau lebt.",
+          "   Это девушка, которая              Drücke 2",
+          "   работает в банке.",
+          "   Das ist die, die in der Bank arbeitet.",
+          "   Это книга, которую я читаю.       Drücke 3",
+          "   Das ist das Buch, das ich gerade lese.",
+          "   Это автобус, который мы ждём.     Drücke 4",
+          "   Das ist der Bus, auf den wir warten.",
+          "",
+          "Deutsch lässt das Relativpronomen nie weg –",
+          "Russisch auch nicht: который bleibt immer."
+        ],
+        "pronunciation_mappings": {
+          "1": "У меня есть друг, который живёт в Москве.",
+          "2": "Это девушка, которая работает в банке.",
+          "3": "Это книга, которую я читаю.",
+          "4": "Это автобус, который мы ждём."
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "Zwei weitere Bindewörter stehen daneben.",
+          "",
+          "что ('was', Lektion 3) heißt auch 'dass':",
+          "   Я знаю, что он дома.              Drücke 1",
+          "   Ich weiß, dass er zu Hause ist.",
+          "   Я думаю, что это правда.          Drücke 2",
+          "   Ich glaube, das stimmt.",
+          "",
+          "Wenn = если, für eine echte Bedingung:",
+          "   Если хочешь, приходи.             Drücke 3",
+          "   Komm vorbei, wenn du willst.",
+          "   Если будет дождь, мы будем дома.  Drücke 4",
+          "   Wenn es regnet, bleiben wir zu Hause.",
+          "",
+          "Beide behalten ihr Komma. Wo Deutsch das",
+          "Präsens nimmt, nimmt Russisch будет.",
+          "'Ob' ist ein ganz anderes Wort."
+        ],
+        "pronunciation_mappings": {
+          "1": "Я знаю, что он дома.",
+          "2": "Я думаю, что это правда.",
+          "3": "Если хочешь, приходи.",
+          "4": "Если будет дождь, мы будем дома."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "026",
+    "trigger_word": "больше",
+    "trigger_card_number": 876,
+    "title": "LEKTION 71: DINGE VERGLEICHEN",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "Zum Vergleichen hängst du -ее an den",
           "Stamm des Adjektivs. Das neue Wort ändert",
@@ -36,7 +143,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "Die vier häufigsten sind unregelmäßig.",
           "Lern sie als eigene Wörter:",
@@ -61,10 +168,19 @@
           "3": "Мне нужно больше времени.",
           "4": "Говори меньше, слушай больше!"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "103",
+    "trigger_word": "самый",
+    "trigger_card_number": 880,
+    "title": "LEKTION 72: ÄLTER; AM MEISTEN",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 4,
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "Einige ändern den Stamm und enden auf -е:",
           "   дорогой -> дороже, дешёвый -> дешевле",
@@ -72,7 +188,7 @@
           "   короткий -> короче, старый -> старше (alt)",
           "",
           "чем kann auch wegfallen. Dann steht das",
-          "Zweite im Genitiv aus Lektion 12, und",
+          "Zweite im Genitiv aus Lektion 26, und",
           "zwar ohne Komma:",
           "   Брат старше сестры.               Drücke 1",
           "   Der Bruder ist älter als die Schwester.",
@@ -90,8 +206,8 @@
         }
       },
       {
-        "page": 4,
-        "total_pages": 4,
+        "page": 2,
+        "total_pages": 2,
         "content": [
           "Für 'am meisten' setz самый vor das",
           "Adjektiv. Es richtet sich wie jedes",
@@ -125,12 +241,12 @@
     "lesson_id": "027",
     "trigger_word": "вообще",
     "trigger_card_number": 896,
-    "title": "LEKTION 27: DIE KLEINEN WÖRTER",
+    "title": "LEKTION 73: DIE KLEINEN WÖRTER",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 5,
+        "total_pages": 2,
         "content": [
           "Gesprochenes Russisch wird von kleinen",
           "Wörtern zusammengehalten, die allein nichts",
@@ -160,7 +276,7 @@
       },
       {
         "page": 2,
-        "total_pages": 5,
+        "total_pages": 2,
         "content": [
           "Die Rede wirft weg, was der Moment schon",
           "hergibt, oft sogar das Verb",
@@ -171,7 +287,7 @@
           "Das ist ты-Russisch am Küchentisch.",
           "Bei вы bleibt der ganze Satz stehen.",
           "",
-          "Lektion 25 ließ eine Lücke offen: 'ob'.",
+          "Lektion 70 ließ eine Lücke offen: 'ob'.",
           "Das ist ли, direkt nach dem Wort, um",
           "das sich die Frage dreht:",
           "   Я не знаю, дома ли он.            Drücke 4",
@@ -186,10 +302,19 @@
           "4": "Я не знаю, дома ли он.",
           "5": "Не знаешь, есть ли тут аптека?"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "104",
+    "trigger_word": "везде",
+    "trigger_card_number": 898,
+    "title": "LEKTION 74: SCHON, NUR, SOGAR",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 5,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "уже = schon, ещё = noch. Mit не werden",
           "daraus 'nicht mehr' und",
@@ -217,10 +342,19 @@
           "4": "Я пью только чай.",
           "5": "Он работает даже в субботу."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "105",
+    "trigger_word": "внучка",
+    "trigger_card_number": 906,
+    "title": "LEKTION 75: ВЕСЬ UND САМ",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 4,
-        "total_pages": 5,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "весь heißt 'ganz, all', und es ändert sich",
           "wie ein Adjektiv: весь день,",
@@ -234,7 +368,7 @@
           "",
           "сам = selbst: сам, сама, само, сами.",
           "Es betont den Handelnden; das Objekt",
-          "'sich' ist себя aus Lektion 19.",
+          "'sich' ist себя aus Lektion 45.",
           "   Я сам знаю.                       Drücke 3",
           "   Das weiß ich selbst.",
           "   Она всё сделала сама.             Drücke 4",
@@ -246,34 +380,44 @@
           "3": "Я сам знаю.",
           "4": "Она всё сделала сама."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "082",
+    "trigger_word": "уважаемый",
+    "trigger_card_number": 962,
+    "title": "LEKTION 76: DREI NAMENSFORMEN",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 5,
-        "total_pages": 5,
+        "page": 1,
+        "total_pages": 1,
         "content": [
-          "Russisch verneint doppelt, und beides bleibt.",
-          "Jedes ни-Wort braucht не vor dem Verb:",
-          "никто, ничего, нигде, никуда, никогда.",
-          "   Никто не знает.                   Drücke 1",
-          "   Niemand weiß es.",
-          "   Я ничего не понимаю.              Drücke 2",
-          "   Ich verstehe gar nichts.",
-          "   Он нигде не работает.             Drücke 3",
-          "   Er arbeitet nirgends.",
-          "   Мы никуда не идём.                Drücke 4",
-          "   Wir gehen nirgendwohin.",
+          "Ein Mann, drei Höhen:",
           "",
-          "вообще heißt 'überhaupt, im Allgemeinen'.",
-          "Nach не wird es zu 'gar nicht':",
-          "   Я вообще не пью кофе.             Drücke 5",
-          "   Ich trinke überhaupt keinen Kaffee."
+          "   Саша                              Drücke 1",
+          "   Александр                         Drücke 2",
+          "   Александр Иванович                Drücke 3",
+          "",
+          "Das erste sind seine Freunde, das zweite ein",
+          "Formular oder ein schlechter Moment, das",
+          "dritte: Praxis, Büro, alle per вы.",
+          "",
+          "Auf Papier dreht sich die Reihenfolge um,",
+          "Nachname vorn; die Arzthelferin liest alles:",
+          "",
+          "   Иванова Анна Петровна!            Drücke 4",
+          "",
+          "Frag früh nach dem отчество. Es ist keine",
+          "Formalie: So darfst du mit einem Menschen",
+          "sprechen."
         ],
         "pronunciation_mappings": {
-          "1": "Никто не знает.",
-          "2": "Я ничего не понимаю.",
-          "3": "Он нигде не работает.",
-          "4": "Мы никуда не идём.",
-          "5": "Я вообще не пью кофе."
+          "1": "Саша.",
+          "2": "Александр.",
+          "3": "Александр Иванович.",
+          "4": "Иванова Анна Петровна!"
         }
       }
     ]
@@ -282,12 +426,12 @@
     "lesson_id": "028",
     "trigger_word": "просить",
     "trigger_card_number": 966,
-    "title": "LEKTION 28: HÖFLICHES БЫ, ЧТОБЫ",
+    "title": "LEKTION 77: HÖFLICHES БЫ, ЧТОБЫ",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "Russisch hat keinen Konjunktiv. Ein Wort",
           "erledigt das: бы, neben der Vergangenheit.",
@@ -315,7 +459,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "Am sanftesten ist eine Bitte als Frage,",
           "mit не und бы darin:",
@@ -340,10 +484,19 @@
           "3": "Я прошу вас подписать документ.",
           "4": "Можно вас попросить?"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "107",
+    "trigger_word": "предлагать",
+    "trigger_card_number": 967,
+    "title": "LEKTION 78: БЫ ALLEIN, UND ЧТОБЫ",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 4,
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "Die Rede kann das Verb weglassen und бы",
           "behalten, die Person steht im Dativ:",
@@ -370,8 +523,8 @@
         }
       },
       {
-        "page": 4,
-        "total_pages": 4,
+        "page": 2,
+        "total_pages": 2,
         "content": [
           "чтобы ist что und бы, zusammengewachsen.",
           "Seine erste Aufgabe: 'um zu'. Tut eine",
@@ -402,15 +555,53 @@
     ]
   },
   {
-    "lesson_id": "029",
-    "trigger_word": "всё равно",
-    "trigger_card_number": 1000,
-    "title": "LEKTION 29: ALLE SECHS FÄLLE",
+    "lesson_id": "106",
+    "trigger_word": "извиняться",
+    "trigger_card_number": 971,
+    "title": "LEKTION 79: DOPPELT VERNEINT",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 6,
+        "total_pages": 1,
+        "content": [
+          "Russisch verneint doppelt, und beides bleibt.",
+          "Jedes ни-Wort braucht не vor dem Verb:",
+          "никто, ничего, нигде, никуда, никогда.",
+          "   Никто не знает.                   Drücke 1",
+          "   Niemand weiß es.",
+          "   Я ничего не понимаю.              Drücke 2",
+          "   Ich verstehe gar nichts.",
+          "   Он нигде не работает.             Drücke 3",
+          "   Er arbeitet nirgends.",
+          "   Мы никуда не идём.                Drücke 4",
+          "   Wir gehen nirgendwohin.",
+          "",
+          "вообще heißt 'überhaupt, im Allgemeinen'.",
+          "Nach не wird es zu 'gar nicht':",
+          "   Я вообще не пью кофе.             Drücke 5",
+          "   Ich trinke überhaupt keinen Kaffee."
+        ],
+        "pronunciation_mappings": {
+          "1": "Никто не знает.",
+          "2": "Я ничего не понимаю.",
+          "3": "Он нигде не работает.",
+          "4": "Мы никуда не идём.",
+          "5": "Я вообще не пью кофе."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "029",
+    "trigger_word": "рассказывать",
+    "trigger_card_number": 974,
+    "title": "LEKTION 80: SECHS FÄLLE IM SATZ",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "Tausend Wörter, und alle sechs Fälle",
           "passen in einen Satz:",
@@ -435,7 +626,7 @@
       },
       {
         "page": 2,
-        "total_pages": 6,
+        "total_pages": 2,
         "content": [
           "Jeder Fall beantwortet seine eigene Frage.",
           "Stell die Frage, und die Endung folgt.",
@@ -448,7 +639,7 @@
           "   Was ist das? Das ist ein Schlüssel.",
           "",
           "кого? что? fragt nach dem Akkusativ aus",
-          "Lektion 9, dem Objekt: -а/-я wird zu",
+          "Lektion 16, dem Objekt: -а/-я wird zu",
           "-у/-ю, ein belebtes Maskulinum nimmt -а/-я.",
           "   Кого ты ждёшь? Брата.             Drücke 3",
           "   Auf wen wartest du? Auf meinen Bruder.",
@@ -461,13 +652,22 @@
           "3": "Кого ты ждёшь? Брата.",
           "4": "Что ты читаешь? Книгу."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "153",
+    "trigger_word": "случайно",
+    "trigger_card_number": 990,
+    "title": "LEKTION 81: DIE KASUSFRAGEN",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 6,
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "кого? чего? fragt nach dem Genitiv aus",
-          "Lektion 12: 'von', 'aus', 'ohne' und",
+          "Lektion 26: 'von', 'aus', 'ohne' und",
           "jedes 'es gibt kein'.",
           "   Чего у нас нет? Хлеба.            Drücke 1",
           "   Was fehlt uns? Brot.",
@@ -475,7 +675,7 @@
           "   Wer hat den Schlüssel? Papa.",
           "",
           "кому? чему? fragt nach dem Dativ aus",
-          "Lektion 18: wem, für wen, und das",
+          "Lektion 42: wem, für wen, und das",
           "мне aus мне нравится.",
           "   Кому ты звонишь? Маме.            Drücke 3",
           "   Wen rufst du an? Mama.",
@@ -490,11 +690,11 @@
         }
       },
       {
-        "page": 4,
-        "total_pages": 6,
+        "page": 2,
+        "total_pages": 2,
         "content": [
           "кем? чем? fragt nach dem Instrumental aus",
-          "Lektion 22: das Werkzeug, die Begleitung",
+          "Lektion 57: das Werkzeug, die Begleitung",
           "nach с und die Rolle.",
           "   Чем ты пишешь? Ручкой.            Drücke 1",
           "   Womit schreibst du? Mit einem Stift.",
@@ -504,7 +704,7 @@
           "   Was ist dein Vater von Beruf? Arzt.",
           "",
           "о ком? о чём? fragt nach dem Präpositiv",
-          "aus Lektion 6 und 24: wo und worüber.",
+          "aus Lektion 4 und 65: wo und worüber.",
           "Er steht nie ohne eine",
           "Präposition.",
           "   О чём ты думаешь? О работе.       Drücke 4",
@@ -519,10 +719,19 @@
           "4": "О чём ты думаешь? О работе.",
           "5": "Где ключи? В сумке."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "154",
+    "trigger_word": "всё равно",
+    "trigger_card_number": 1000,
+    "title": "LEKTION 82: ALLE SECHS FÄLLE",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 5,
-        "total_pages": 6,
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "Das ganze System auf einer Seite, im",
           "Singular:",
@@ -547,13 +756,13 @@
         }
       },
       {
-        "page": 6,
-        "total_pages": 6,
+        "page": 2,
+        "total_pages": 2,
         "content": [
           "Sechs Fragen, sechs Sätze Endungen,",
           "tausend Wörter. Core ist geschafft.",
           "",
-          "Die letzte Karte ist всё равно: 'egal',",
+          "Die letzte Core-Karte ist всё равно: 'egal',",
           "'das macht nichts':",
           "   Мне всё равно.                    Drücke 1",
           "   Mir ist es egal.",

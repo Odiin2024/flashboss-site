@@ -3,7 +3,7 @@
     "lesson_id": "008",
     "trigger_word": "Frühstück",
     "trigger_card_number": 214,
-    "title": "الدرس 8: ترتيب الكلمات (V2)",
+    "title": "الدرس 9: ترتيب الكلمات (V2)",
     "header_color": "cyan",
     "pages": [
       {
@@ -37,7 +37,7 @@
     "lesson_id": "009",
     "trigger_word": "bezahlen",
     "trigger_card_number": 249,
-    "title": "الدرس 9: الضمائر الشخصية",
+    "title": "الدرس 10: الضمائر الشخصية",
     "header_color": "cyan",
     "pages": [
       {
@@ -71,7 +71,7 @@
     "lesson_id": "010",
     "trigger_word": "auf|räumen",
     "trigger_card_number": 274,
-    "title": "الدرس 10: حالتا الرفع والنصب",
+    "title": "الدرس 11: حالتا الرفع والنصب",
     "header_color": "cyan",
     "pages": [
       {
@@ -105,7 +105,7 @@
     "lesson_id": "011",
     "trigger_word": "auf|stehen",
     "trigger_card_number": 275,
-    "title": "الدرس 11: الأفعال المنفصلة",
+    "title": "الدرس 12: الأفعال المنفصلة",
     "header_color": "cyan",
     "pages": [
       {
@@ -138,7 +138,7 @@
     "lesson_id": "012",
     "trigger_word": "Arm",
     "trigger_card_number": 305,
-    "title": "الدرس 12: ضمائر الملكية",
+    "title": "الدرس 13: ضمائر الملكية",
     "header_color": "cyan",
     "pages": [
       {
@@ -194,7 +194,7 @@
     "lesson_id": "013",
     "trigger_word": "Hand",
     "trigger_card_number": 310,
-    "title": "الدرس 13: صيغة الأمر",
+    "title": "الدرس 14: صيغة الأمر",
     "header_color": "cyan",
     "pages": [
       {
@@ -252,7 +252,7 @@
     "lesson_id": "014",
     "trigger_word": "Schuhe",
     "trigger_card_number": 319,
-    "title": "الدرس 14: تكوين الجمع",
+    "title": "الدرس 15: تكوين الجمع",
     "header_color": "cyan",
     "pages": [
       {
@@ -279,6 +279,45 @@
           "والجمع يحفظ مع الاسم، كجمع التكسير تماما."
         ],
         "pronunciation": "Lektion vierzehn"
+      }
+    ]
+  },
+  {
+    "lesson_id": "069",
+    "trigger_word": "Mai",
+    "trigger_card_number": 361,
+    "title": "الدرس 16: الأعداد الترتيبية",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "الأعداد الترتيبية (الأول، الثاني...):",
+          "",
+          "\u200e1-19: -te (* = غير قياسي)          للاستماع 1",
+          "erste* (1.)    vierte (4.)    siebte* (7.)",
+          "zweite (2.)    fünfte (5.)    achte (8.)",
+          "dritte* (3.)   sechste (6.)   neunte (9.)",
+          "",
+          "\u200e20+: -ste (تضاف إلى العدد)         للاستماع 2",
+          "zwanzigste (20.), einundzwanzigste (21.)",
+          "dreißigste (30.), hundertste (100.)",
+          "",
+          "\u200eAdjektiv (يطابق موصوفه كالعربية)   للاستماع 3",
+          "\u200eder erste Mann (الرجل الأول)",
+          "\u200edie zweite Frau (المرأة الثانية)",
+          "\u200edas dritte Kind (الطفل الثالث)",
+          "",
+          "\u200eDatum (التاريخ بعدد ترتيبي)        للاستماع 4",
+          "\u200eAm dritten Mai. (في الثالث من مايو/أيار)"
+        ],
+        "pronunciation_mappings": {
+          "1": "erste, zweite, dritte, vierte, fünfte, sechste, siebte, achte, neunte",
+          "2": "zwanzigste, einundzwanzigste, dreißigste, hundertste",
+          "3": "der erste Mann, die zweite Frau, das dritte Kind",
+          "4": "Am dritten Mai"
+        }
       }
     ]
   }

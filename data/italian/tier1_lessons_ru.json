@@ -8,7 +8,7 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 6,
+        "total_pages": 2,
         "content": [
           "Добро пожаловать! Итальянский в основном",
           "фонетичен — буква почти всегда звучит",
@@ -40,36 +40,7 @@
       },
       {
         "page": 2,
-        "total_pages": 6,
-        "content": [
-          "У E и O — по два оттенка:",
-          "открытый (рот шире) и закрытый.",
-          "",
-          "   è  открытый, как «э» в «это»        Нажми 1",
-          "      è («есть»), bene, sette, caffè",
-          "   é  закрытый, как «е» в «петь»       Нажми 2",
-          "      e («и»), sera, tre, perché",
-          "",
-          "   ò  открытый, шире русского «о»      Нажми 3",
-          "      ho («я имею»), otto, cosa, però",
-          "   ó  закрытый, «о» с уклоном в «у»    Нажми 4",
-          "      o («или»), sole, nome, ora",
-          "",
-          "На письме оттенок виден только на конечной",
-          "гласной: caffè, perché. В остальных случаях",
-          "запоминай на слух. Регионы тоже говорят",
-          "по-разному — тебя поймут в любом случае."
-        ],
-        "pronunciation_mappings": {
-          "1": "È. Bene. Sette. Caffè.",
-          "2": "E. Sera. Tre. Perché.",
-          "3": "Ho. Otto. Cosa. Però.",
-          "4": "O. Sole. Nome. Ora."
-        }
-      },
-      {
-        "page": 3,
-        "total_pages": 6,
+        "total_pages": 2,
         "content": [
           "СОГЛАСНЫЕ, которые читаются по-особому:",
           "",
@@ -97,106 +68,84 @@
           "4": "Gatto. Gusto. Lago.",
           "5": "Gente. Gelato. Magia."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "062",
+    "trigger_word": "martedì",
+    "trigger_card_number": 37,
+    "title": "УРОК 5: ДНИ, ДАТЫ И ВРЕМЯ",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 4,
-        "total_pages": 6,
+        "page": 1,
+        "total_pages": 2,
         "content": [
-          "ДИГРАФЫ — две буквы дают один звук:",
+          "ДНИ НЕДЕЛИ — со строчной:              Нажми 1",
+          "   lunedì, martedì, mercoledì, giovedì,",
+          "   venerdì, sabato, domenica",
+          "   (-dì значит «день»: пиши знак ударения)",
           "",
-          "   ch = «к» перед e/i                  Нажми 1",
-          "      chiave, perché, anche",
+          "   lunedì    = в этот понедельник      Нажми 2",
+          "   il lunedì = по понедельникам",
           "",
-          "   gh = «г» перед e/i                  Нажми 2",
-          "      spaghetti, ghiaccio, lunghi",
+          "МЕСЯЦЫ — тоже со строчной:             Нажми 3",
+          "   gennaio, febbraio, marzo, aprile,",
+          "   maggio, giugno, luglio, agosto,",
+          "   settembre, ottobre, novembre, dicembre",
           "",
-          "   gli = мягкое «ль», как в «Илья»     Нажми 3",
-          "      famiglia, figlio, gli",
-          "",
-          "   gn = как «нь» в «каньон»            Нажми 4",
-          "      gnocchi, lasagna, ogni",
-          "",
-          "   sc + e/i = «ш», но мягче            Нажми 5",
-          "      sciare, pesce, scena",
-          "",
-          "Иначе sc = «ск» (scuola, scopo)."
+          "ДАТЫ — il + число + месяц:             Нажми 4",
+          "   il 15 agosto = 15 августа",
+          "   il primo maggio = 1 мая («первое»)"
         ],
         "pronunciation_mappings": {
-          "1": "Chiave. Perché. Anche.",
-          "2": "Spaghetti. Ghiaccio. Lunghi.",
-          "3": "Famiglia. Figlio. Gli.",
-          "4": "Gnocchi. Lasagna. Ogni.",
-          "5": "Sciare. Pesce. Scena."
+          "1": "Lunedì. Martedì. Mercoledì. Giovedì. Venerdì. Sabato. Domenica.",
+          "2": "Lunedì. Il lunedì.",
+          "3": "Gennaio. Febbraio. Marzo. Aprile. Maggio. Giugno. Luglio. Agosto. Settembre. Ottobre. Novembre. Dicembre.",
+          "4": "Il quindici agosto. Il primo maggio."
         }
       },
       {
-        "page": 5,
-        "total_pages": 6,
+        "page": 2,
+        "total_pages": 2,
         "content": [
-          "ГЕМИНАТЫ — удвоенные согласные:",
+          "КОТОРЫЙ ЧАС? — che ora è?              Нажми 1",
+          "   è l'una      = сейчас час",
+          "   sono le due  = два часа",
+          "   sono le otto = восемь часов",
+          "   (una — с è; остальные — с sono)",
           "",
-          "Тяни звук дольше. В итальянском длина",
-          "меняет смысл слова:                    Нажми 1",
+          "МИНУТЫ — e («и»), meno («без»):        Нажми 2",
+          "   sono le due e dieci = 2:10",
+          "   sono le due e un quarto = 2:15",
+          "   sono le due e mezzo = 2:30",
+          "   sono le tre meno un quarto = 2:45",
           "",
-          "   nono / nonno        (девятый / дедушка)",
-          "   capello / cappello      (волос / шляпа)",
-          "   casa / cassa              (дом / касса)",
-          "",
-          "УДАРЕНИЕ:",
-          "Обычно ударение падает на предпоследний",
-          "слог: CA-sa, MAM-ma, LI-bro.           Нажми 2",
-          "",
-          "Конечное ударение отмечают знаком:",
-          "città, perché, papà, lunedì.           Нажми 3",
-          "",
-          "И ещё кое-что перед началом..."
+          "ВО СКОЛЬКО? — a che ora?               Нажми 3",
+          "   all'una = в час",
+          "   alle otto = в восемь",
+          "   alle otto di sera = в 8 вечера",
+          "   (a + le = alle: об этом скоро)"
         ],
         "pronunciation_mappings": {
-          "1": "Nono. Nonno. Capello. Cappello. Casa. Cassa.",
-          "2": "Casa. Mamma. Libro.",
-          "3": "Città. Perché. Papà. Lunedì."
-        }
-      },
-      {
-        "page": 6,
-        "total_pages": 6,
-        "content": [
-          "КАК ВЫГЛЯДЯТ ИТАЛЬЯНСКИЕ ФРАЗЫ:",
-          "",
-          "Три вещи ты заметишь сразу:",
-          "",
-          "1. НЕТ «Я» — местоимение опускают.",
-          "   Кто действует — видно по окончанию:",
-          "   ho = я имею, hai = ты имеешь.       Нажми 1",
-          "   Так: «Ho una cosa» = у меня есть вещь.",
-          "",
-          "2. ПРИЛАГАТЕЛЬНЫЕ — ПОСЛЕ существительного:",
-          "   libro rosso = красная книга         Нажми 2",
-          "   parola nuova = новое слово",
-          "   (некоторые частые — перед; о них позже)",
-          "",
-          "3. «NON» СТОИТ ПЕРЕД глаголом:",
-          "   non capisco = я не понимаю          Нажми 3",
-          "   non ho = у меня нет"
-        ],
-        "pronunciation_mappings": {
-          "1": "Ho. Hai. Ho una cosa.",
-          "2": "Libro rosso. Parola nuova.",
-          "3": "Non capisco. Non ho."
+          "1": "Che ora è? È l'una. Sono le due. Sono le otto.",
+          "2": "Sono le due e dieci. Sono le due e un quarto. Sono le due e mezzo. Sono le tre meno un quarto.",
+          "3": "A che ora? All'una. Alle otto. Alle otto di sera."
         }
       }
     ]
   },
   {
     "lesson_id": "004",
-    "trigger_word": "grazie",
-    "trigger_card_number": 5,
-    "title": "УРОК 2: ПРИВЕТСТВИЯ И ВОПРОСЫ",
+    "trigger_word": "e",
+    "trigger_card_number": 43,
+    "title": "УРОК 6: ПРИВЕТСТВИЯ И ВОПРОСЫ",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "ПРИВЕТСТВИЯ:",
           "",
@@ -224,7 +173,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "ЗНАКОМСТВО:                            Нажми 1",
           "   come ti chiami? = как тебя зовут?",
@@ -249,43 +198,14 @@
           "2": "Per favore. Grazie. Prego. Scusa.",
           "3": "Non capisco. Puoi ripetere? Più lentamente. Come si dice?"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "ВОПРОСИТЕЛЬНЫЕ СЛОВА — одно ты уже знаешь:",
-          "come? = как? (come stai?)",
-          "",
-          "   chi?    = кто?                      Нажми 1",
-          "      chi è? = кто это?",
-          "   cosa?   = что?                      Нажми 2",
-          "      cos'è? = что это?",
-          "   dove?   = где?                      Нажми 3",
-          "      dov'è? = где это?",
-          "   quando? = когда?                    Нажми 4",
-          "      quando arrivi? = когда ты приедешь?",
-          "   perché? = почему? — и «потому что»  Нажми 5",
-          "      perché no? = почему бы и нет?",
-          "   quanto? = сколько?                  Нажми 6",
-          "      quanto costa? = сколько стоит?"
-        ],
-        "pronunciation_mappings": {
-          "1": "Chi? Chi è?",
-          "2": "Cosa? Cos'è?",
-          "3": "Dove? Dov'è?",
-          "4": "Quando? Quando arrivi?",
-          "5": "Perché? Perché no?",
-          "6": "Quanto? Quanto costa?"
-        }
       }
     ]
   },
   {
     "lesson_id": "002",
-    "trigger_word": "favore",
-    "trigger_card_number": 10,
-    "title": "УРОК 3: АРТИКЛИ И ЭЛИЗИЯ",
+    "trigger_word": "euro",
+    "trigger_card_number": 35,
+    "title": "УРОК 4: АРТИКЛИ И ЭЛИЗИЯ",
     "header_color": "green",
     "pages": [
       {
@@ -350,15 +270,52 @@
     ]
   },
   {
-    "lesson_id": "003",
-    "trigger_word": "come",
-    "trigger_card_number": 13,
-    "title": "УРОК 4: БЫТЬ, ИМЕТЬ И C'È",
+    "lesson_id": "064",
+    "trigger_word": "quello",
+    "trigger_card_number": 62,
+    "title": "УРОК 10: QUESTO И QUELLO",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 1,
+        "content": [
+          "QUESTO = этот — четыре формы:          Нажми 1",
+          "   questo libro, questa casa,",
+          "   questi libri, queste case",
+          "   quest'anno = этот год (перед гласной)",
+          "",
+          "QUELLO = тот — меняется, как артикль",
+          "у следующего слова:                    Нажми 2",
+          "   quel libro     (il libro)",
+          "   quello zio     (lo zio)",
+          "   quella casa    (la casa)",
+          "   quell'amico    (l'amico)",
+          "   quei libri     (i libri)",
+          "   quegli amici   (gli amici)",
+          "   quelle case    (le case)",
+          "",
+          "Отдельно — quello: quello è mio!       Нажми 3",
+          "   = вон то — моё!"
+        ],
+        "pronunciation_mappings": {
+          "1": "Questo libro. Questa casa. Questi libri. Queste case. Quest'anno.",
+          "2": "Quel libro. Quello zio. Quella casa. Quell'amico. Quei libri. Quegli amici. Quelle case.",
+          "3": "Quello è mio!"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "003",
+    "trigger_word": "essere",
+    "trigger_card_number": 65,
+    "title": "УРОК 11: БЫТЬ, ИМЕТЬ И C'È",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "ESSERE = быть                          Нажми 1",
           "",
@@ -386,7 +343,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "ESSERE — кто, что, где, какой:         Нажми 1",
           "   è a casa    = он дома",
@@ -409,77 +366,19 @@
           "3": "Sto bene. Come stai?",
           "4": "Sto a casa."
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 4,
-        "content": [
-          "AVERE = иметь                          Нажми 1",
-          "",
-          "   io        ho        я имею",
-          "   tu        hai       ты имеешь",
-          "   lui, lei  ha        он, она имеет",
-          "   noi       abbiamo   мы имеем",
-          "   voi       avete     вы (все) имеете",
-          "   loro      hanno     они имеют",
-          "",
-          "h НЕ ЧИТАЕТСЯ — никогда:               Нажми 2",
-          "   ho, hai, ha, hanno",
-          "   (hanno звучит точно как anno, «год»)",
-          "",
-          "AVERE там, где по-русски иначе:        Нажми 3",
-          "   ho fame    = я голоден («имею голод»)",
-          "   ho freddo  = мне холодно («имею холод»)",
-          "   ho 30 anni = мне 30 лет",
-          "      (букв.: «имею 30 лет»)"
-        ],
-        "pronunciation_mappings": {
-          "1": "Io ho. Tu hai. Lui ha. Lei ha. Noi abbiamo. Voi avete. Loro hanno.",
-          "2": "Ho. Hai. Ha. Hanno. Anno.",
-          "3": "Ho fame. Ho freddo. Ho trent'anni."
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "C'È = есть (ед.)    CI SONO = есть (мн.)",
-          "",
-          "Это снова ESSERE: ci («там») + è",
-          "(«есть») → c'è. Мн. ч.: ci + sono.",
-          "",
-          "   c'è un bar qui?                     Нажми 1",
-          "      = здесь есть бар?",
-          "   ci sono due bar                     Нажми 2",
-          "      = здесь два бара",
-          "",
-          "ОТРИЦАНИЕ — non идёт первым:           Нажми 3",
-          "   non c'è tempo = нет времени",
-          "   non ci sono problemi",
-          "      = нет проблем",
-          "",
-          "Спросить, на месте ли кто-то:          Нажми 4",
-          "   c'è Marco? = Марко на месте?"
-        ],
-        "pronunciation_mappings": {
-          "1": "C'è un bar qui?",
-          "2": "Ci sono due bar.",
-          "3": "Non c'è tempo. Non ci sono problemi.",
-          "4": "C'è Marco?"
-        }
       }
     ]
   },
   {
     "lesson_id": "009",
-    "trigger_word": "uno",
-    "trigger_card_number": 23,
-    "title": "УРОК 5: ЧИСЛА, ДАТЫ И ВРЕМЯ",
+    "trigger_word": "tre",
+    "trigger_card_number": 25,
+    "title": "УРОК 2: ЧИСЛА, ДАТЫ И ВРЕМЯ",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "ЧИСЛА 0–10:                            Нажми 1",
           "   0 zero      4 quattro    8 otto",
@@ -509,7 +408,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "ДЕСЯТКИ:                               Нажми 1",
           "   20 venti       60 sessanta",
@@ -534,61 +433,43 @@
           "2": "Ventuno. Ventotto. Ventitré. Duecento. Duemila.",
           "3": "Primo. Secondo. Terzo. Quarto. Quinto. Sesto. Settimo. Ottavo. Nono. Decimo."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "058",
+    "trigger_word": "sette",
+    "trigger_card_number": 29,
+    "title": "УРОК 3: ОТКРЫТЫЕ И ЗАКРЫТЫЕ E И O",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 4,
+        "page": 1,
+        "total_pages": 1,
         "content": [
-          "ДНИ НЕДЕЛИ — со строчной:              Нажми 1",
-          "   lunedì, martedì, mercoledì, giovedì,",
-          "   venerdì, sabato, domenica",
-          "   (-dì значит «день»: пиши знак ударения)",
+          "У E и O — по два оттенка:",
+          "открытый (рот шире) и закрытый.",
           "",
-          "   lunedì    = в этот понедельник      Нажми 2",
-          "   il lunedì = по понедельникам",
+          "   è  открытый, как «э» в «это»        Нажми 1",
+          "      è («есть»), bene, sette, caffè",
+          "   é  закрытый, как «е» в «петь»       Нажми 2",
+          "      e («и»), sera, tre, perché",
           "",
-          "МЕСЯЦЫ — тоже со строчной:             Нажми 3",
-          "   gennaio, febbraio, marzo, aprile,",
-          "   maggio, giugno, luglio, agosto,",
-          "   settembre, ottobre, novembre, dicembre",
+          "   ò  открытый, шире русского «о»      Нажми 3",
+          "      ho («я имею»), otto, cosa, però",
+          "   ó  закрытый, «о» с уклоном в «у»    Нажми 4",
+          "      o («или»), sole, nome, ora",
           "",
-          "ДАТЫ — il + число + месяц:             Нажми 4",
-          "   il 15 agosto = 15 августа",
-          "   il primo maggio = 1 мая («первое»)"
+          "На письме оттенок виден только на конечной",
+          "гласной: caffè, perché. В остальных случаях",
+          "запоминай на слух. Регионы тоже говорят",
+          "по-разному — тебя поймут в любом случае."
         ],
         "pronunciation_mappings": {
-          "1": "Lunedì. Martedì. Mercoledì. Giovedì. Venerdì. Sabato. Domenica.",
-          "2": "Lunedì. Il lunedì.",
-          "3": "Gennaio. Febbraio. Marzo. Aprile. Maggio. Giugno. Luglio. Agosto. Settembre. Ottobre. Novembre. Dicembre.",
-          "4": "Il quindici agosto. Il primo maggio."
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "КОТОРЫЙ ЧАС? — che ora è?              Нажми 1",
-          "   è l'una      = сейчас час",
-          "   sono le due  = два часа",
-          "   sono le otto = восемь часов",
-          "   (una — с è; остальные — с sono)",
-          "",
-          "МИНУТЫ — e («и»), meno («без»):        Нажми 2",
-          "   sono le due e dieci = 2:10",
-          "   sono le due e un quarto = 2:15",
-          "   sono le due e mezzo = 2:30",
-          "   sono le tre meno un quarto = 2:45",
-          "",
-          "ВО СКОЛЬКО? — a che ora?               Нажми 3",
-          "   all'una = в час",
-          "   alle otto = в восемь",
-          "   alle otto di sera = в 8 вечера",
-          "   (a + le = alle: об этом скоро)"
-        ],
-        "pronunciation_mappings": {
-          "1": "Che ora è? È l'una. Sono le due. Sono le otto.",
-          "2": "Sono le due e dieci. Sono le due e un quarto. Sono le due e mezzo. Sono le tre meno un quarto.",
-          "3": "A che ora? All'una. Alle otto. Alle otto di sera."
+          "1": "È. Bene. Sette. Caffè.",
+          "2": "E. Sera. Tre. Perché.",
+          "3": "Ho. Otto. Cosa. Però.",
+          "4": "O. Sole. Nome. Ora."
         }
       }
     ]
@@ -597,7 +478,7 @@
     "lesson_id": "006",
     "trigger_word": "di",
     "trigger_card_number": 46,
-    "title": "УРОК 6: СЛИЯНИЕ ПРЕДЛОГОВ",
+    "title": "УРОК 7: СЛИЯНИЕ ПРЕДЛОГОВ",
     "header_color": "green",
     "pages": [
       {
@@ -662,15 +543,118 @@
     ]
   },
   {
-    "lesson_id": "050",
-    "trigger_word": "mio",
-    "trigger_card_number": 63,
-    "title": "УРОК 7: ПРИТЯЖАТЕЛЬНЫЕ И СЕМЬЯ",
+    "lesson_id": "059",
+    "trigger_word": "anche",
+    "trigger_card_number": 54,
+    "title": "УРОК 8: СОЧЕТАНИЯ И ДВОЙНЫЕ БУКВЫ",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
+        "content": [
+          "ДИГРАФЫ — две буквы дают один звук:",
+          "",
+          "   ch = «к» перед e/i                  Нажми 1",
+          "      chiave, perché, anche",
+          "",
+          "   gh = «г» перед e/i                  Нажми 2",
+          "      spaghetti, ghiaccio, lunghi",
+          "",
+          "   gli = мягкое «ль», как в «Илья»     Нажми 3",
+          "      famiglia, figlio, gli",
+          "",
+          "   gn = как «нь» в «каньон»            Нажми 4",
+          "      gnocchi, lasagna, ogni",
+          "",
+          "   sc + e/i = «ш», но мягче            Нажми 5",
+          "      sciare, pesce, scena",
+          "",
+          "Иначе sc = «ск» (scuola, scopo)."
+        ],
+        "pronunciation_mappings": {
+          "1": "Chiave. Perché. Anche.",
+          "2": "Spaghetti. Ghiaccio. Lunghi.",
+          "3": "Famiglia. Figlio. Gli.",
+          "4": "Gnocchi. Lasagna. Ogni.",
+          "5": "Sciare. Pesce. Scena."
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "ГЕМИНАТЫ — удвоенные согласные:",
+          "",
+          "Тяни звук дольше. В итальянском длина",
+          "меняет смысл слова:                    Нажми 1",
+          "",
+          "   nono / nonno        (девятый / дедушка)",
+          "   capello / cappello      (волос / шляпа)",
+          "   casa / cassa              (дом / касса)",
+          "",
+          "УДАРЕНИЕ:",
+          "Обычно ударение падает на предпоследний",
+          "слог: CA-sa, MAM-ma, LI-bro.           Нажми 2",
+          "",
+          "Конечное ударение отмечают знаком:",
+          "città, perché, papà, lunedì.           Нажми 3"
+        ],
+        "pronunciation_mappings": {
+          "1": "Nono. Nonno. Capello. Cappello. Casa. Cassa.",
+          "2": "Casa. Mamma. Libro.",
+          "3": "Città. Perché. Papà. Lunedì."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "060",
+    "trigger_word": "mai",
+    "trigger_card_number": 56,
+    "title": "УРОК 9: КАК ВЫГЛЯДИТ ФРАЗА",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "КАК ВЫГЛЯДЯТ ИТАЛЬЯНСКИЕ ФРАЗЫ:",
+          "",
+          "Три вещи ты заметишь сразу:",
+          "",
+          "1. НЕТ «Я» — местоимение опускают.",
+          "   Кто действует — видно по окончанию:",
+          "   ho = я имею, hai = ты имеешь.       Нажми 1",
+          "   Так: «Ho una cosa» = у меня есть вещь.",
+          "",
+          "2. ПРИЛАГАТЕЛЬНЫЕ — ПОСЛЕ существительного:",
+          "   libro rosso = красная книга         Нажми 2",
+          "   parola nuova = новое слово",
+          "   (некоторые частые — перед; о них позже)",
+          "",
+          "3. «NON» СТОИТ ПЕРЕД глаголом:",
+          "   non capisco = я не понимаю          Нажми 3",
+          "   non ho = у меня нет"
+        ],
+        "pronunciation_mappings": {
+          "1": "Ho. Hai. Ho una cosa.",
+          "2": "Libro rosso. Parola nuova.",
+          "3": "Non capisco. Non ho."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "050",
+    "trigger_word": "famiglia",
+    "trigger_card_number": 112,
+    "title": "УРОК 16: ПРИТЯЖАТЕЛЬНЫЕ И СЕМЬЯ",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "МОЙ, ТВОЙ, ЕГО... согласуются с ПРЕДМЕТОМ,",
           "а не с владельцем:                     Нажми 1",
@@ -700,7 +684,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "СЕМЕЙНОЕ ПРАВИЛО:",
           "",
@@ -725,47 +709,86 @@
           "2": "I miei fratelli. Il mio caro padre. Il loro figlio. La mia mamma. Il mio papà.",
           "3": "La mia famiglia. Il mio amico. La mia casa."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "061",
+    "trigger_word": "avere",
+    "trigger_card_number": 67,
+    "title": "УРОК 12: ИМЕТЬ И C'È",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 2,
         "content": [
-          "QUESTO = этот — четыре формы:          Нажми 1",
-          "   questo libro, questa casa,",
-          "   questi libri, queste case",
-          "   quest'anno = этот год (перед гласной)",
+          "AVERE = иметь                          Нажми 1",
           "",
-          "QUELLO = тот — меняется, как артикль",
-          "у следующего слова:                    Нажми 2",
-          "   quel libro     (il libro)",
-          "   quello zio     (lo zio)",
-          "   quella casa    (la casa)",
-          "   quell'amico    (l'amico)",
-          "   quei libri     (i libri)",
-          "   quegli amici   (gli amici)",
-          "   quelle case    (le case)",
+          "   io        ho        я имею",
+          "   tu        hai       ты имеешь",
+          "   lui, lei  ha        он, она имеет",
+          "   noi       abbiamo   мы имеем",
+          "   voi       avete     вы (все) имеете",
+          "   loro      hanno     они имеют",
           "",
-          "Отдельно — quello: quello è mio!       Нажми 3",
-          "   = вон то — моё!"
+          "h НЕ ЧИТАЕТСЯ — никогда:               Нажми 2",
+          "   ho, hai, ha, hanno",
+          "   (hanno звучит точно как anno, «год»)",
+          "",
+          "AVERE там, где по-русски иначе:        Нажми 3",
+          "   ho fame    = я голоден («имею голод»)",
+          "   ho freddo  = мне холодно («имею холод»)",
+          "   ho 30 anni = мне 30 лет",
+          "      (букв.: «имею 30 лет»)"
         ],
         "pronunciation_mappings": {
-          "1": "Questo libro. Questa casa. Questi libri. Queste case. Quest'anno.",
-          "2": "Quel libro. Quello zio. Quella casa. Quell'amico. Quei libri. Quegli amici. Quelle case.",
-          "3": "Quello è mio!"
+          "1": "Io ho. Tu hai. Lui ha. Lei ha. Noi abbiamo. Voi avete. Loro hanno.",
+          "2": "Ho. Hai. Ha. Hanno. Anno.",
+          "3": "Ho fame. Ho freddo. Ho trent'anni."
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "C'È = есть (ед.)    CI SONO = есть (мн.)",
+          "",
+          "Это снова ESSERE: ci («там») + è",
+          "(«есть») → c'è. Мн. ч.: ci + sono.",
+          "",
+          "   c'è un bar qui?                     Нажми 1",
+          "      = здесь есть бар?",
+          "   ci sono due bar                     Нажми 2",
+          "      = здесь два бара",
+          "",
+          "ОТРИЦАНИЕ — non идёт первым:           Нажми 3",
+          "   non c'è tempo = нет времени",
+          "   non ci sono problemi",
+          "      = нет проблем",
+          "",
+          "Спросить, на месте ли кто-то:          Нажми 4",
+          "   c'è Marco? = Марко на месте?"
+        ],
+        "pronunciation_mappings": {
+          "1": "C'è un bar qui?",
+          "2": "Ci sono due bar.",
+          "3": "Non c'è tempo. Non ci sono problemi.",
+          "4": "C'è Marco?"
         }
       }
     ]
   },
   {
     "lesson_id": "005",
-    "trigger_word": "fare",
-    "trigger_card_number": 69,
-    "title": "УРОК 8: ГЛАГОЛЫ И СОГЛАСОВАНИЕ",
+    "trigger_word": "parlare",
+    "trigger_card_number": 90,
+    "title": "УРОК 14: ГЛАГОЛЫ И СОГЛАСОВАНИЕ",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "НАСТОЯЩЕЕ ВРЕМЯ: отбрось -are, -ere или -ire",
           "и добавь окончание нужного лица:",
@@ -794,7 +817,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "Многие глаголы на -IRE берут -ISC-:    Нажми 1",
           "   capire (понимать), finire (заканчивать)",
@@ -818,35 +841,6 @@
           "2": "Io faccio. Tu fai. Lui fa. Noi facciamo. Voi fate. Loro fanno. Fa caldo.",
           "3": "Parlo. Parlano. Capisco. Capiscono."
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "Прилагательное СОГЛАСУЕТСЯ с существительным:",
-          "",
-          "ПРИЛАГАТЕЛЬНЫЕ НА -O — четыре формы:   Нажми 1",
-          "   il libro nuovo    la casa nuova",
-          "   i libri nuovi     le case nuove",
-          "",
-          "ПРИЛАГАТЕЛЬНЫЕ НА -E — две формы:      Нажми 2",
-          "   il libro grande   la casa grande",
-          "   i libri grandi    le case grandi",
-          "",
-          "ПОЗИЦИЯ: обычно ПОСЛЕ существительного.",
-          "Несколько коротких частых — ПЕРЕД: bello,",
-          "buono, grande, piccolo, vecchio.",
-          "",
-          "Перед сущ. некоторые СОКРАЩАЮТСЯ:      Нажми 3",
-          "   un buon caffè   (buono → buon, как un)",
-          "   un bel ricordo  (bello → bel, как quel)",
-          "   buon + giorno = buongiorno!"
-        ],
-        "pronunciation_mappings": {
-          "1": "Il libro nuovo. La casa nuova. I libri nuovi. Le case nuove.",
-          "2": "Il libro grande. La casa grande. I libri grandi. Le case grandi.",
-          "3": "Un buon caffè. Un bel ricordo. Buongiorno!"
-        }
       }
     ]
   },
@@ -854,7 +848,7 @@
     "lesson_id": "051",
     "trigger_word": "potere",
     "trigger_card_number": 70,
-    "title": "УРОК 9: VOLERE, POTERE, DOVERE",
+    "title": "УРОК 13: VOLERE, POTERE, DOVERE",
     "header_color": "green",
     "pages": [
       {
@@ -914,15 +908,53 @@
     ]
   },
   {
-    "lesson_id": "007",
-    "trigger_word": "signore",
-    "trigger_card_number": 126,
-    "title": "УРОК 10: РОД И МНОЖ. ЧИСЛО",
+    "lesson_id": "063",
+    "trigger_word": "domanda",
+    "trigger_card_number": 93,
+    "title": "УРОК 15: ВОПРОСИТЕЛЬНЫЕ СЛОВА",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 1,
+        "content": [
+          "ВОПРОСИТЕЛЬНЫЕ СЛОВА — одно ты уже знаешь:",
+          "come? = как? (come stai?)",
+          "",
+          "   chi?    = кто?                      Нажми 1",
+          "      chi è? = кто это?",
+          "   cosa?   = что?                      Нажми 2",
+          "      cos'è? = что это?",
+          "   dove?   = где?                      Нажми 3",
+          "      dov'è? = где это?",
+          "   quando? = когда?                    Нажми 4",
+          "      quando arrivi? = когда ты приедешь?",
+          "   perché? = почему? — и «потому что»  Нажми 5",
+          "      perché no? = почему бы и нет?",
+          "   quanto? = сколько?                  Нажми 6",
+          "      quanto costa? = сколько стоит?"
+        ],
+        "pronunciation_mappings": {
+          "1": "Chi? Chi è?",
+          "2": "Cosa? Cos'è?",
+          "3": "Dove? Dov'è?",
+          "4": "Quando? Quando arrivi?",
+          "5": "Perché? Perché no?",
+          "6": "Quanto? Quanto costa?"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "007",
+    "trigger_word": "signore",
+    "trigger_card_number": 126,
+    "title": "УРОК 17: РОД И МНОЖ. ЧИСЛО",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "Существительные — мужского или женского",
           "рода. Обычно род подскажет окончание:",
@@ -949,7 +981,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "НАПИСАНИЕ во множественном числе:",
           "",
@@ -974,10 +1006,57 @@
           "2": "Parco. Parchi. Tedesco. Tedeschi. Medico. Medici. Unico. Unici. Amico. Amici.",
           "3": "Figlio. Figli. Negozio. Negozi. Bacio. Baci. Occhio. Occhi. Zio. Zii."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "065",
+    "trigger_word": "bravo",
+    "trigger_card_number": 130,
+    "title": "УРОК 18: СОГЛАСУЕМ ПРИЛАГАТЕЛЬНЫЕ",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "Прилагательное СОГЛАСУЕТСЯ с существительным:",
+          "",
+          "ПРИЛАГАТЕЛЬНЫЕ НА -O — четыре формы:   Нажми 1",
+          "   il libro nuovo    la casa nuova",
+          "   i libri nuovi     le case nuove",
+          "",
+          "ПРИЛАГАТЕЛЬНЫЕ НА -E — две формы:      Нажми 2",
+          "   il libro grande   la casa grande",
+          "   i libri grandi    le case grandi",
+          "",
+          "ПОЗИЦИЯ: обычно ПОСЛЕ существительного.",
+          "Несколько коротких частых — ПЕРЕД: bello,",
+          "buono, grande, piccolo, vecchio.",
+          "",
+          "Перед сущ. некоторые СОКРАЩАЮТСЯ:      Нажми 3",
+          "   un buon caffè   (buono → buon, как un)",
+          "   un bel ricordo  (bello → bel, как quel)",
+          "   buon + giorno = buongiorno!"
+        ],
+        "pronunciation_mappings": {
+          "1": "Il libro nuovo. La casa nuova. I libri nuovi. Le case nuove.",
+          "2": "Il libro grande. La casa grande. I libri grandi. Le case grandi.",
+          "3": "Un buon caffè. Un bel ricordo. Buongiorno!"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "066",
+    "trigger_word": "film",
+    "trigger_card_number": 140,
+    "title": "УРОК 19: РОД: ИСКЛЮЧЕНИЯ",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "МУЖСКИЕ, хотя на -a (из греческого):   Нажми 1",
           "   il problema, il sistema, il tema,",

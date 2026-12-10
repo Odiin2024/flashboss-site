@@ -2,7 +2,7 @@
   {
     "lesson_id": "053",
     "trigger_word": "novulo",
-    "title": "第58課:エスペラント学習リソース",
+    "title": "第61課:エスペラント学習リソース",
     "header_color": "blue",
     "toggle_mode": true,
     "pages": [
@@ -79,12 +79,12 @@
   {
     "lesson_id": "060",
     "trigger_word": "pasporto",
-    "title": "第59課:エスペラントの世界",
+    "title": "第62課:エスペラントの世界",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "語根 = 国民の場合: -io(または -lando)",
           "で国名になります。1キーで2行:",
@@ -117,7 +117,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "国とその首都をエスペラントで。",
           "1つのキーで2行を読み上げます:",
@@ -145,44 +145,13 @@
           "6": "Svedio. Stokholmo. Rusio. Moskvo.",
           "8": "Ukrainio. Kievo. Turkio. Ankaro."
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "さらに14の国と首都を、",
-          "世界じゅうから:",
-          "アメリカ     Usono       Vaŝingtono    1を押す",
-          "カナダ       Kanado      Otavo",
-          "メキシコ     Meksiko     Meksikurbo    2を押す",
-          "ブラジル     Brazilo     Braziljo",
-          "中国         Ĉinio       Pekino        3を押す",
-          "日本         Japanio     Tokio",
-          "韓国         Sud-Koreio  Seulo         4を押す",
-          "インド       Hindio      Nov-Delhio",
-          "インドネシア Indonezio   Ĝakarto       5を押す",
-          "豪州         Aŭstralio   Kanbero",
-          "エジプト     Egiptio     Kairo         6を押す",
-          "ケニア       Kenjo       Najrobo",
-          "ナイジェリア Niĝerio     Abuĝo         8を押す",
-          "南アフリカ   Sud-Afriko  Pretorio"
-        ],
-        "pronunciation_mappings": {
-          "1": "Usono. Vaŝingtono. Kanado. Otavo.",
-          "2": "Meksiko. Meksikurbo. Brazilo. Braziljo.",
-          "3": "Ĉinio. Pekino. Japanio. Tokio.",
-          "4": "Sud-Koreio. Seulo. Hindio. Nov-Delhio.",
-          "5": "Indonezio. Ĝakarto. Aŭstralio. Kanbero.",
-          "6": "Egiptio. Kairo. Kenjo. Najrobo.",
-          "8": "Niĝerio. Abuĝo. Sud-Afriko. Pretorio."
-        }
       }
     ]
   },
   {
     "lesson_id": "054",
     "trigger_word": "muzeo",
-    "title": "第60課:エスペラントの音楽",
+    "title": "第64課:エスペラントの音楽",
     "header_color": "blue",
     "toggle_mode": true,
     "pages": [
@@ -233,7 +202,7 @@
   {
     "lesson_id": "055",
     "trigger_word": "antaŭjuĝo",
-    "title": "第61課：接頭辞「FI-」",
+    "title": "第65課：接頭辞「FI-」",
     "header_color": "green",
     "pages": [
       {
@@ -266,7 +235,7 @@
   {
     "lesson_id": "056",
     "trigger_word": "konversacio",
-    "title": "第62課:AIと練習しよう",
+    "title": "第66課:AIと練習しよう",
     "header_color": "blue",
     "toggle_mode": true,
     "pages": [
@@ -339,6 +308,45 @@
           "",
           "何でも聞いて! 'なぜここに -n が?'"
         ]
+      }
+    ]
+  },
+  {
+    "lesson_id": "080",
+    "trigger_word": "rondvojaĝo",
+    "title": "第63課:もっと国と首都",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "さらに14の国と首都を、",
+          "世界じゅうから:",
+          "アメリカ     Usono       Vaŝingtono    1を押す",
+          "カナダ       Kanado      Otavo",
+          "メキシコ     Meksiko     Meksikurbo    2を押す",
+          "ブラジル     Brazilo     Braziljo",
+          "中国         Ĉinio       Pekino        3を押す",
+          "日本         Japanio     Tokio",
+          "韓国         Sud-Koreio  Seulo         4を押す",
+          "インド       Hindio      Nov-Delhio",
+          "インドネシア Indonezio   Ĝakarto       5を押す",
+          "豪州         Aŭstralio   Kanbero",
+          "エジプト     Egiptio     Kairo         6を押す",
+          "ケニア       Kenjo       Najrobo",
+          "ナイジェリア Niĝerio     Abuĝo         8を押す",
+          "南アフリカ   Sud-Afriko  Pretorio"
+        ],
+        "pronunciation_mappings": {
+          "1": "Usono. Vaŝingtono. Kanado. Otavo.",
+          "2": "Meksiko. Meksikurbo. Brazilo. Braziljo.",
+          "3": "Ĉinio. Pekino. Japanio. Tokio.",
+          "4": "Sud-Koreio. Seulo. Hindio. Nov-Delhio.",
+          "5": "Indonezio. Ĝakarto. Aŭstralio. Kanbero.",
+          "6": "Egiptio. Kairo. Kenjo. Najrobo.",
+          "8": "Niĝerio. Abuĝo. Sud-Afriko. Pretorio."
+        }
       }
     ]
   }

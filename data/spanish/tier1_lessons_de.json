@@ -8,7 +8,7 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "Willkommen! Die spanische Aussprache ist",
           "denkbar einfach: Fast jeder Buchstabe",
@@ -40,7 +40,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "KONSONANTEN, anders als im Deutschen:",
           "",
@@ -68,62 +68,6 @@
           "4": "mañana, año, niño",
           "5": "perro, carro, arroz"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 4,
-        "content": [
-          "WEITERE UNTERSCHIEDE BEI KONSONANTEN:",
-          "",
-          "v = wie b (weich, Lippen zusammen)  Drücke 1",
-          "   vivir, verde, vamos",
-          "",
-          "z = wie 's' (Lateinamerika)         Drücke 2",
-          "   zapato, vez, corazón",
-          "",
-          "c vor e/i = wie 's'                 Drücke 3",
-          "   cine, hacer, ciudad",
-          "",
-          "c vor a/o/u = wie 'k'               Drücke 4",
-          "   casa, como, cuando",
-          "",
-          "g vor e/i = wie 'ch' in Bach        Drücke 5",
-          "   gente, página, general",
-          "",
-          "g vor a/o/u klingt wie 'g' in gut."
-        ],
-        "pronunciation_mappings": {
-          "1": "vivir, verde, vamos",
-          "2": "zapato, vez, corazón",
-          "3": "cine, hacer, ciudad",
-          "4": "casa, como, cuando",
-          "5": "gente, página, general"
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "BETONUNG & AKZENTE — einfache Regeln:",
-          "",
-          "Wörter auf Vokal, n oder s:",
-          "   Betone die VORLETZTE Silbe",
-          "   CA-sa, HA-blan, CO-men",
-          "",
-          "Wörter auf jeden anderen Buchstaben:",
-          "   Betone die LETZTE Silbe",
-          "   ha-BLAR, ciu-DAD, co-MER",
-          "",
-          "AKZENT (´) = hebt die Regel auf!",
-          "   Er zeigt dir die betonte Silbe",
-          "   ca-FÉ, ra-ZÓN, te-LÉ-fo-no",
-          "",
-          "¿ und ¡ gibt es nur im Spanischen!",
-          "   ¿Cómo estás?  ¡Hola!",
-          "",
-          "Faustregel: Du sprichst, was du siehst."
-        ],
-        "pronunciation_mappings": {}
       }
     ]
   },
@@ -192,10 +136,75 @@
     ]
   },
   {
+    "lesson_id": "057",
+    "trigger_word": "apellido",
+    "trigger_card_number": 27,
+    "title": "LEKTION 3: LAUTE & BETONUNG",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "WEITERE UNTERSCHIEDE BEI KONSONANTEN:",
+          "",
+          "v = wie b (weich, Lippen zusammen)  Drücke 1",
+          "   vivir, verde, vamos",
+          "",
+          "z = wie 's' (Lateinamerika)         Drücke 2",
+          "   zapato, vez, corazón",
+          "",
+          "c vor e/i = wie 's'                 Drücke 3",
+          "   cine, hacer, ciudad",
+          "",
+          "c vor a/o/u = wie 'k'               Drücke 4",
+          "   casa, como, cuando",
+          "",
+          "g vor e/i = wie 'ch' in Bach        Drücke 5",
+          "   gente, página, general",
+          "",
+          "g vor a/o/u klingt wie 'g' in gut."
+        ],
+        "pronunciation_mappings": {
+          "1": "vivir, verde, vamos",
+          "2": "zapato, vez, corazón",
+          "3": "cine, hacer, ciudad",
+          "4": "casa, como, cuando",
+          "5": "gente, página, general"
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "BETONUNG & AKZENTE — einfache Regeln:",
+          "",
+          "Wörter auf Vokal, n oder s:",
+          "   Betone die VORLETZTE Silbe",
+          "   CA-sa, HA-blan, CO-men",
+          "",
+          "Wörter auf jeden anderen Buchstaben:",
+          "   Betone die LETZTE Silbe",
+          "   ha-BLAR, ciu-DAD, co-MER",
+          "",
+          "AKZENT (´) = hebt die Regel auf!",
+          "   Er zeigt dir die betonte Silbe",
+          "   ca-FÉ, ra-ZÓN, te-LÉ-fo-no",
+          "",
+          "¿ und ¡ gibt es nur im Spanischen!",
+          "   ¿Cómo estás?  ¡Hola!",
+          "",
+          "Faustregel: Du sprichst, was du siehst."
+        ],
+        "pronunciation_mappings": {}
+      }
+    ]
+  },
+  {
     "lesson_id": "003",
     "trigger_word": "español",
     "trigger_card_number": 29,
-    "title": "LEKTION 3: FRAGEWÖRTER",
+    "title": "LEKTION 4: FRAGEWÖRTER",
     "header_color": "green",
     "pages": [
       {
@@ -233,7 +242,7 @@
     "lesson_id": "004",
     "trigger_word": "salir",
     "trigger_card_number": 50,
-    "title": "LEKTION 4: PRÄSENS",
+    "title": "LEKTION 5: PRÄSENS",
     "header_color": "green",
     "pages": [
       {
@@ -296,7 +305,7 @@
     "lesson_id": "005",
     "trigger_word": "mediodía",
     "trigger_card_number": 58,
-    "title": "LEKTION 5: STAMMÄNDERNDE VERBEN",
+    "title": "LEKTION 6: STAMMÄNDERNDE VERBEN",
     "header_color": "green",
     "pages": [
       {
@@ -333,7 +342,7 @@
     "lesson_id": "006",
     "trigger_word": "vez",
     "trigger_card_number": 76,
-    "title": "LEKTION 6: HAY & GRUNDSTRUKTUREN",
+    "title": "LEKTION 7: HAY & GRUNDSTRUKTUREN",
     "header_color": "green",
     "pages": [
       {
@@ -370,12 +379,12 @@
     "lesson_id": "007",
     "trigger_word": "joven",
     "trigger_card_number": 105,
-    "title": "LEKTION 7: SER UND ESTAR",
+    "title": "LEKTION 8: SER UND ESTAR",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "Die regelmäßigen Endungen kennst du.",
           "Jetzt die GROSSEN 4 — unregelmäßig und",
@@ -406,7 +415,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "Spanisch hat ZWEI Verben für 'sein':",
           "SER = WAS etwas IST",
@@ -431,36 +440,6 @@
           "1": "soy estudiante, ella es inteligente, somos de México, son las cuatro",
           "2": "estoy cansado, ella está feliz, estamos en casa"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "DIE BEDEUTUNG ÄNDERT SICH mit ser/estar!",
-          "",
-          "ser aburrido = langweilig sein       Drücke 1",
-          "estar aburrido = gelangweilt sein",
-          "",
-          "ser listo = clever sein              Drücke 2",
-          "estar listo = bereit sein",
-          "ser malo = schlecht sein (Charakter)",
-          "estar malo = krank sein",
-          "",
-          "SER — Konjugation:                   Drücke 3",
-          "soy, eres, es, somos, son",
-          "",
-          "ESTAR — Konjugation:                 Drücke 4",
-          "estoy, estás, está, estamos, están",
-          "",
-          "Das sind die zwei wichtigsten Verben",
-          "des Spanischen. Sie begegnen dir überall."
-        ],
-        "pronunciation_mappings": {
-          "1": "ser aburrido, estar aburrido",
-          "2": "ser listo, estar listo, ser malo, estar malo",
-          "3": "soy, eres, es, somos, son",
-          "4": "estoy, estás, está, estamos, están"
-        }
       }
     ]
   },
@@ -468,7 +447,7 @@
     "lesson_id": "008",
     "trigger_word": "café",
     "trigger_card_number": 125,
-    "title": "LEKTION 8: GUSTAR & CO.",
+    "title": "LEKTION 9: GUSTAR & CO.",
     "header_color": "green",
     "pages": [
       {
@@ -503,15 +482,54 @@
     ]
   },
   {
-    "lesson_id": "009",
-    "trigger_word": "levantarse",
-    "trigger_card_number": 163,
-    "title": "LEKTION 9: BEFEHLE & NAHE ZUKUNFT",
+    "lesson_id": "058",
+    "trigger_word": "malo",
+    "trigger_card_number": 150,
+    "title": "LEKTION 10: SER/ESTAR: DER SINN",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 1,
+        "content": [
+          "DIE BEDEUTUNG ÄNDERT SICH mit ser/estar!",
+          "",
+          "ser aburrido = langweilig sein       Drücke 1",
+          "estar aburrido = gelangweilt sein",
+          "",
+          "ser listo = clever sein              Drücke 2",
+          "estar listo = bereit sein",
+          "ser malo = schlecht sein (Charakter)",
+          "estar malo = krank sein",
+          "",
+          "SER — Konjugation:                   Drücke 3",
+          "soy, eres, es, somos, son",
+          "",
+          "ESTAR — Konjugation:                 Drücke 4",
+          "estoy, estás, está, estamos, están",
+          "",
+          "Das sind die zwei wichtigsten Verben",
+          "des Spanischen. Sie begegnen dir überall."
+        ],
+        "pronunciation_mappings": {
+          "1": "ser aburrido, estar aburrido",
+          "2": "ser listo, estar listo, ser malo, estar malo",
+          "3": "soy, eres, es, somos, son",
+          "4": "estoy, estás, está, estamos, están"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "009",
+    "trigger_word": "levantarse",
+    "trigger_card_number": 163,
+    "title": "LEKTION 11: BEFEHL & NAHE ZUKUNFT",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "IMPERATIV — vertraute Form (tú)",
           "",
@@ -541,7 +559,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "NAHE ZUKUNFT — ir + a + Infinitiv",
           "",
@@ -566,10 +584,19 @@
           "2": "voy, vas, va, vamos, van",
           "3": "estoy hablando, está comiendo"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "059",
+    "trigger_word": "acostarse",
+    "trigger_card_number": 178,
+    "title": "LEKTION 12: REFLEXIVE VERBEN",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "REFLEXIVE VERBEN: Die Handlung wirkt auf",
           "dich zurück. Das -se wandert als",

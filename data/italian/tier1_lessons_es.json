@@ -8,7 +8,7 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 6,
+        "total_pages": 2,
         "content": [
           "¡Bienvenido! El italiano es muy fonético:",
           "cada letra suena casi siempre igual,",
@@ -40,36 +40,7 @@
       },
       {
         "page": 2,
-        "total_pages": 6,
-        "content": [
-          "La E y la O tienen dos matices cada una:",
-          "abierta (se abre más la boca) y cerrada.",
-          "",
-          "   è  abierta, como en 'perro'        Presiona 1",
-          "      è (= es), bene, sette, caffè",
-          "   é  cerrada, como en 'mesa'         Presiona 2",
-          "      e (= y), sera, tre, perché",
-          "",
-          "   ò  abierta, como en 'gorra'        Presiona 3",
-          "      ho (= tengo), otto, cosa, però",
-          "   ó  cerrada, como en 'todo'         Presiona 4",
-          "      o (= o), sole, nome, ora",
-          "",
-          "La ortografía marca el matiz solo en la",
-          "vocal final: caffè, perché. En lo demás,",
-          "apréndelo de oído. Varía también por región,",
-          "y te entenderán de todos modos."
-        ],
-        "pronunciation_mappings": {
-          "1": "È. Bene. Sette. Caffè.",
-          "2": "E. Sera. Tre. Perché.",
-          "3": "Ho. Otto. Cosa. Però.",
-          "4": "O. Sole. Nome. Ora."
-        }
-      },
-      {
-        "page": 3,
-        "total_pages": 6,
+        "total_pages": 2,
         "content": [
           "CONSONANTES frente al español:",
           "",
@@ -97,106 +68,84 @@
           "4": "Gatto. Gusto. Lago.",
           "5": "Gente. Gelato. Magia."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "062",
+    "trigger_word": "martedì",
+    "trigger_card_number": 37,
+    "title": "LECCIÓN 5: DÍAS, FECHAS Y HORA",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 4,
-        "total_pages": 6,
+        "page": 1,
+        "total_pages": 2,
         "content": [
-          "DÍGRAFOS — dos letras, un solo sonido:",
+          "DÍAS — en minúscula:                  Presiona 1",
+          "   lunedì, martedì, mercoledì, giovedì,",
+          "   venerdì, sabato, domenica",
+          "   (-dì significa día: lleva tilde)",
           "",
-          "   ch = 'k' ante e/i (¡no 'ch'!)      Presiona 1",
-          "      chiave, perché, anche",
+          "   lunedì    = el lunes (este)        Presiona 2",
+          "   il lunedì = los lunes (cada semana)",
           "",
-          "   gh = 'g' ante e/i ('guerra')       Presiona 2",
-          "      spaghetti, ghiaccio, lunghi",
+          "MESES — también en minúscula:         Presiona 3",
+          "   gennaio, febbraio, marzo, aprile,",
+          "   maggio, giugno, luglio, agosto,",
+          "   settembre, ottobre, novembre, dicembre",
           "",
-          "   gli ≈ la 'li' de 'familia'         Presiona 3",
-          "      famiglia, figlio, gli",
-          "",
-          "   gn = ñ, como en 'año'              Presiona 4",
-          "      gnocchi, lasagna, ogni",
-          "",
-          "   sc + e/i = 'sh', como en 'show'    Presiona 5",
-          "      sciare, pesce, scena",
-          "",
-          "Si no, sc = 'sk' (scuola, scopo)."
+          "FECHAS — il + número + mes:           Presiona 4",
+          "   il 15 agosto = 15 de agosto",
+          "   il primo maggio = 1 de mayo ('el primero')"
         ],
         "pronunciation_mappings": {
-          "1": "Chiave. Perché. Anche.",
-          "2": "Spaghetti. Ghiaccio. Lunghi.",
-          "3": "Famiglia. Figlio. Gli.",
-          "4": "Gnocchi. Lasagna. Ogni.",
-          "5": "Sciare. Pesce. Scena."
+          "1": "Lunedì. Martedì. Mercoledì. Giovedì. Venerdì. Sabato. Domenica.",
+          "2": "Lunedì. Il lunedì.",
+          "3": "Gennaio. Febbraio. Marzo. Aprile. Maggio. Giugno. Luglio. Agosto. Settembre. Ottobre. Novembre. Dicembre.",
+          "4": "Il quindici agosto. Il primo maggio."
         }
       },
       {
-        "page": 5,
-        "total_pages": 6,
+        "page": 2,
+        "total_pages": 2,
         "content": [
-          "GEMINADAS — consonantes dobles:",
+          "¿QUÉ HORA ES? — che ora è?            Presiona 1",
+          "   è l'una      = es la una",
+          "   sono le due  = son las dos",
+          "   sono le otto = son las ocho",
+          "   (l'una lleva è; las demás, sono)",
           "",
-          "Alarga el sonido. En italiano, la",
-          "duración cambia el significado:       Presiona 1",
+          "MINUTOS — e (y), meno (menos):        Presiona 2",
+          "   sono le due e dieci = 2:10",
+          "   sono le due e un quarto = 2:15",
+          "   sono le due e mezzo = 2:30",
+          "   sono le tre meno un quarto = 2:45",
           "",
-          "   nono / nonno         (noveno / abuelo)",
-          "   capello / cappello  (cabello / sombrero)",
-          "   casa / cassa             (casa / caja)",
-          "",
-          "ACENTO TÓNICO:",
-          "La mayoría de las palabras lleva el acento en",
-          "la penúltima: CA-sa, MAM-ma, LI-bro.  Presiona 2",
-          "",
-          "El acento final se escribe con tilde:",
-          "città, perché, papà, lunedì.          Presiona 3",
-          "",
-          "Una cosa más antes de empezar..."
+          "¿A QUÉ HORA? — a che ora?             Presiona 3",
+          "   all'una = a la una",
+          "   alle otto = a las ocho",
+          "   alle otto di sera = a las 8 de la noche",
+          "   (a + le = alle: lo verás pronto)"
         ],
         "pronunciation_mappings": {
-          "1": "Nono. Nonno. Capello. Cappello. Casa. Cassa.",
-          "2": "Casa. Mamma. Libro.",
-          "3": "Città. Perché. Papà. Lunedì."
-        }
-      },
-      {
-        "page": 6,
-        "total_pages": 6,
-        "content": [
-          "CÓMO SON LAS FRASES EN ITALIANO:",
-          "",
-          "Tres cosas que te resultarán familiares:",
-          "",
-          "1. SIN 'YO' — como en español, se omite",
-          "   el pronombre; el verbo dice quién:",
-          "   ho = tengo, hai = tienes.          Presiona 1",
-          "   Así: 'Ho una cosa' = Tengo una cosa.",
-          "",
-          "2. EL ADJETIVO VA DESPUÉS del sustantivo:",
-          "   libro rosso = libro rojo           Presiona 2",
-          "   parola nuova = palabra nueva",
-          "   (algunos comunes van antes: ya lo verás)",
-          "",
-          "3. 'NON' VA ANTES del verbo, como 'no':",
-          "   non capisco = no entiendo          Presiona 3",
-          "   non ho = no tengo"
-        ],
-        "pronunciation_mappings": {
-          "1": "Ho. Hai. Ho una cosa.",
-          "2": "Libro rosso. Parola nuova.",
-          "3": "Non capisco. Non ho."
+          "1": "Che ora è? È l'una. Sono le due. Sono le otto.",
+          "2": "Sono le due e dieci. Sono le due e un quarto. Sono le due e mezzo. Sono le tre meno un quarto.",
+          "3": "A che ora? All'una. Alle otto. Alle otto di sera."
         }
       }
     ]
   },
   {
     "lesson_id": "004",
-    "trigger_word": "grazie",
-    "trigger_card_number": 5,
-    "title": "LECCIÓN 2: SALUDOS Y PREGUNTAS",
+    "trigger_word": "e",
+    "trigger_card_number": 43,
+    "title": "LECCIÓN 6: SALUDOS Y PREGUNTAS",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "SALUDOS:",
           "",
@@ -224,7 +173,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "TU NOMBRE:                            Presiona 1",
           "   come ti chiami? = ¿cómo te llamas?",
@@ -249,43 +198,14 @@
           "2": "Per favore. Grazie. Prego. Scusa.",
           "3": "Non capisco. Puoi ripetere? Più lentamente. Come si dice?"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "PALABRAS INTERROGATIVAS — ya sabes una:",
-          "come? = ¿cómo? (come stai?)",
-          "",
-          "   chi?    = ¿quién?                  Presiona 1",
-          "      chi è? = ¿quién es?",
-          "   cosa?   = ¿qué?                    Presiona 2",
-          "      cos'è? = ¿qué es?",
-          "   dove?   = ¿dónde?                  Presiona 3",
-          "      dov'è? = ¿dónde está?",
-          "   quando? = ¿cuándo?                 Presiona 4",
-          "      quando arrivi? = ¿cuándo llegas?",
-          "   perché? = ¿por qué? y 'porque'     Presiona 5",
-          "      perché no? = ¿por qué no?",
-          "   quanto? = ¿cuánto?                 Presiona 6",
-          "      quanto costa? = ¿cuánto cuesta?"
-        ],
-        "pronunciation_mappings": {
-          "1": "Chi? Chi è?",
-          "2": "Cosa? Cos'è?",
-          "3": "Dove? Dov'è?",
-          "4": "Quando? Quando arrivi?",
-          "5": "Perché? Perché no?",
-          "6": "Quanto? Quanto costa?"
-        }
       }
     ]
   },
   {
     "lesson_id": "002",
-    "trigger_word": "favore",
-    "trigger_card_number": 10,
-    "title": "LECCIÓN 3: ARTÍCULOS Y ELISIÓN",
+    "trigger_word": "euro",
+    "trigger_card_number": 35,
+    "title": "LECCIÓN 4: ARTÍCULOS Y ELISIÓN",
     "header_color": "green",
     "pages": [
       {
@@ -350,15 +270,52 @@
     ]
   },
   {
-    "lesson_id": "003",
-    "trigger_word": "come",
-    "trigger_card_number": 13,
-    "title": "LECCIÓN 4: SER/ESTAR, TENER Y C'È",
+    "lesson_id": "064",
+    "trigger_word": "quello",
+    "trigger_card_number": 62,
+    "title": "LECCIÓN 10: QUESTO Y QUELLO",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 1,
+        "content": [
+          "QUESTO = este — cuatro formas:        Presiona 1",
+          "   questo libro, questa casa,",
+          "   questi libri, queste case",
+          "   quest'anno = este año (ante vocal)",
+          "",
+          "QUELLO = ese, aquel — cambia como el",
+          "artículo que le sigue:                Presiona 2",
+          "   quel libro     (il libro)",
+          "   quello zio     (lo zio)",
+          "   quella casa    (la casa)",
+          "   quell'amico    (l'amico)",
+          "   quei libri     (i libri)",
+          "   quegli amici   (gli amici)",
+          "   quelle case    (le case)",
+          "",
+          "Solo, sin sustantivo: quello è mio!   Presiona 3",
+          "   = ¡ese es mío!"
+        ],
+        "pronunciation_mappings": {
+          "1": "Questo libro. Questa casa. Questi libri. Queste case. Quest'anno.",
+          "2": "Quel libro. Quello zio. Quella casa. Quell'amico. Quei libri. Quegli amici. Quelle case.",
+          "3": "Quello è mio!"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "003",
+    "trigger_word": "essere",
+    "trigger_card_number": 65,
+    "title": "LECCIÓN 11: SER/ESTAR, TENER, C'È",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "ESSERE = ser (y a veces estar)        Presiona 1",
           "",
@@ -386,7 +343,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "ESSERE: qué ES algo, y dónde está:    Presiona 1",
           "   è a casa    = está en casa",
@@ -409,77 +366,19 @@
           "3": "Sto bene. Come stai?",
           "4": "Sto a casa."
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 4,
-        "content": [
-          "AVERE = tener (y haber)               Presiona 1",
-          "",
-          "   io        ho        yo tengo",
-          "   tu        hai       tú tienes",
-          "   lui, lei  ha        él, ella tiene",
-          "   noi       abbiamo   nosotros tenemos",
-          "   voi       avete     ustedes tienen",
-          "   loro      hanno     ellos tienen",
-          "",
-          "La h es MUDA, como en español:        Presiona 2",
-          "   ho, hai, ha, hanno",
-          "   (hanno suena igual que anno, año)",
-          "",
-          "AVERE, igual que 'tener':             Presiona 3",
-          "   ho fame    = tengo hambre",
-          "   ho freddo  = tengo frío",
-          "   ho 30 anni = tengo 30 años",
-          "      (¡exactamente como en español!)"
-        ],
-        "pronunciation_mappings": {
-          "1": "Io ho. Tu hai. Lui ha. Lei ha. Noi abbiamo. Voi avete. Loro hanno.",
-          "2": "Ho. Hai. Ha. Hanno. Anno.",
-          "3": "Ho fame. Ho freddo. Ho trent'anni."
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "C'È = hay (sing.)    CI SONO = hay (pl.)",
-          "",
-          "Es ESSERE otra vez: ci (ahí) + è",
-          "(está) → c'è. En plural: ci + sono.",
-          "",
-          "   c'è un bar qui?                    Presiona 1",
-          "      = ¿hay un bar aquí?",
-          "   ci sono due bar                    Presiona 2",
-          "      = hay dos bares",
-          "",
-          "NEGACIÓN — non va primero:            Presiona 3",
-          "   non c'è tempo = no hay tiempo",
-          "   non ci sono problemi",
-          "      = no hay problemas",
-          "",
-          "Y para preguntar si alguien está:     Presiona 4",
-          "   c'è Marco? = ¿está Marco?"
-        ],
-        "pronunciation_mappings": {
-          "1": "C'è un bar qui?",
-          "2": "Ci sono due bar.",
-          "3": "Non c'è tempo. Non ci sono problemi.",
-          "4": "C'è Marco?"
-        }
       }
     ]
   },
   {
     "lesson_id": "009",
-    "trigger_word": "uno",
-    "trigger_card_number": 23,
-    "title": "LECCIÓN 5: NÚMEROS, FECHAS Y HORA",
+    "trigger_word": "tre",
+    "trigger_card_number": 25,
+    "title": "LECCIÓN 2: NÚMEROS, FECHAS Y HORA",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "NÚMEROS 0-10:                         Presiona 1",
           "   0 zero      4 quattro    8 otto",
@@ -509,7 +408,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "DECENAS:                              Presiona 1",
           "   20 venti       60 sessanta",
@@ -534,61 +433,43 @@
           "2": "Ventuno. Ventotto. Ventitré. Duecento. Duemila.",
           "3": "Primo. Secondo. Terzo. Quarto. Quinto. Sesto. Settimo. Ottavo. Nono. Decimo."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "058",
+    "trigger_word": "sette",
+    "trigger_card_number": 29,
+    "title": "LECCIÓN 3: E/O ABIERTAS, CERRADAS",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 4,
+        "page": 1,
+        "total_pages": 1,
         "content": [
-          "DÍAS — en minúscula:                  Presiona 1",
-          "   lunedì, martedì, mercoledì, giovedì,",
-          "   venerdì, sabato, domenica",
-          "   (-dì significa día: lleva tilde)",
+          "La E y la O tienen dos matices cada una:",
+          "abierta (se abre más la boca) y cerrada.",
           "",
-          "   lunedì    = el lunes (este)        Presiona 2",
-          "   il lunedì = los lunes (cada semana)",
+          "   è  abierta, como en 'perro'        Presiona 1",
+          "      è (= es), bene, sette, caffè",
+          "   é  cerrada, como en 'mesa'         Presiona 2",
+          "      e (= y), sera, tre, perché",
           "",
-          "MESES — también en minúscula:         Presiona 3",
-          "   gennaio, febbraio, marzo, aprile,",
-          "   maggio, giugno, luglio, agosto,",
-          "   settembre, ottobre, novembre, dicembre",
+          "   ò  abierta, como en 'gorra'        Presiona 3",
+          "      ho (= tengo), otto, cosa, però",
+          "   ó  cerrada, como en 'todo'         Presiona 4",
+          "      o (= o), sole, nome, ora",
           "",
-          "FECHAS — il + número + mes:           Presiona 4",
-          "   il 15 agosto = 15 de agosto",
-          "   il primo maggio = 1 de mayo ('el primero')"
+          "La ortografía marca el matiz solo en la",
+          "vocal final: caffè, perché. En lo demás,",
+          "apréndelo de oído. Varía también por región,",
+          "y te entenderán de todos modos."
         ],
         "pronunciation_mappings": {
-          "1": "Lunedì. Martedì. Mercoledì. Giovedì. Venerdì. Sabato. Domenica.",
-          "2": "Lunedì. Il lunedì.",
-          "3": "Gennaio. Febbraio. Marzo. Aprile. Maggio. Giugno. Luglio. Agosto. Settembre. Ottobre. Novembre. Dicembre.",
-          "4": "Il quindici agosto. Il primo maggio."
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "¿QUÉ HORA ES? — che ora è?            Presiona 1",
-          "   è l'una      = es la una",
-          "   sono le due  = son las dos",
-          "   sono le otto = son las ocho",
-          "   (l'una lleva è; las demás, sono)",
-          "",
-          "MINUTOS — e (y), meno (menos):        Presiona 2",
-          "   sono le due e dieci = 2:10",
-          "   sono le due e un quarto = 2:15",
-          "   sono le due e mezzo = 2:30",
-          "   sono le tre meno un quarto = 2:45",
-          "",
-          "¿A QUÉ HORA? — a che ora?             Presiona 3",
-          "   all'una = a la una",
-          "   alle otto = a las ocho",
-          "   alle otto di sera = a las 8 de la noche",
-          "   (a + le = alle: lo verás pronto)"
-        ],
-        "pronunciation_mappings": {
-          "1": "Che ora è? È l'una. Sono le due. Sono le otto.",
-          "2": "Sono le due e dieci. Sono le due e un quarto. Sono le due e mezzo. Sono le tre meno un quarto.",
-          "3": "A che ora? All'una. Alle otto. Alle otto di sera."
+          "1": "È. Bene. Sette. Caffè.",
+          "2": "E. Sera. Tre. Perché.",
+          "3": "Ho. Otto. Cosa. Però.",
+          "4": "O. Sole. Nome. Ora."
         }
       }
     ]
@@ -597,7 +478,7 @@
     "lesson_id": "006",
     "trigger_word": "di",
     "trigger_card_number": 46,
-    "title": "LECCIÓN 6: PREPOSICIÓN + ARTÍCULO",
+    "title": "LECCIÓN 7: PREPOSICIÓN + ARTÍCULO",
     "header_color": "green",
     "pages": [
       {
@@ -662,15 +543,118 @@
     ]
   },
   {
-    "lesson_id": "050",
-    "trigger_word": "mio",
-    "trigger_card_number": 63,
-    "title": "LECCIÓN 7: POSESIVOS Y FAMILIA",
+    "lesson_id": "059",
+    "trigger_word": "anche",
+    "trigger_card_number": 54,
+    "title": "LECCIÓN 8: DÍGRAFOS Y DOBLES",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
+        "content": [
+          "DÍGRAFOS — dos letras, un solo sonido:",
+          "",
+          "   ch = 'k' ante e/i (¡no 'ch'!)      Presiona 1",
+          "      chiave, perché, anche",
+          "",
+          "   gh = 'g' ante e/i ('guerra')       Presiona 2",
+          "      spaghetti, ghiaccio, lunghi",
+          "",
+          "   gli ≈ la 'li' de 'familia'         Presiona 3",
+          "      famiglia, figlio, gli",
+          "",
+          "   gn = ñ, como en 'año'              Presiona 4",
+          "      gnocchi, lasagna, ogni",
+          "",
+          "   sc + e/i = 'sh', como en 'show'    Presiona 5",
+          "      sciare, pesce, scena",
+          "",
+          "Si no, sc = 'sk' (scuola, scopo)."
+        ],
+        "pronunciation_mappings": {
+          "1": "Chiave. Perché. Anche.",
+          "2": "Spaghetti. Ghiaccio. Lunghi.",
+          "3": "Famiglia. Figlio. Gli.",
+          "4": "Gnocchi. Lasagna. Ogni.",
+          "5": "Sciare. Pesce. Scena."
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "GEMINADAS — consonantes dobles:",
+          "",
+          "Alarga el sonido. En italiano, la",
+          "duración cambia el significado:       Presiona 1",
+          "",
+          "   nono / nonno         (noveno / abuelo)",
+          "   capello / cappello  (cabello / sombrero)",
+          "   casa / cassa             (casa / caja)",
+          "",
+          "ACENTO TÓNICO:",
+          "La mayoría de las palabras lleva el acento en",
+          "la penúltima: CA-sa, MAM-ma, LI-bro.  Presiona 2",
+          "",
+          "El acento final se escribe con tilde:",
+          "città, perché, papà, lunedì.          Presiona 3"
+        ],
+        "pronunciation_mappings": {
+          "1": "Nono. Nonno. Capello. Cappello. Casa. Cassa.",
+          "2": "Casa. Mamma. Libro.",
+          "3": "Città. Perché. Papà. Lunedì."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "060",
+    "trigger_word": "mai",
+    "trigger_card_number": 56,
+    "title": "LECCIÓN 9: CÓMO SON LAS FRASES",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "CÓMO SON LAS FRASES EN ITALIANO:",
+          "",
+          "Tres cosas que te resultarán familiares:",
+          "",
+          "1. SIN 'YO' — como en español, se omite",
+          "   el pronombre; el verbo dice quién:",
+          "   ho = tengo, hai = tienes.          Presiona 1",
+          "   Así: 'Ho una cosa' = Tengo una cosa.",
+          "",
+          "2. EL ADJETIVO VA DESPUÉS del sustantivo:",
+          "   libro rosso = libro rojo           Presiona 2",
+          "   parola nuova = palabra nueva",
+          "   (algunos comunes van antes: ya lo verás)",
+          "",
+          "3. 'NON' VA ANTES del verbo, como 'no':",
+          "   non capisco = no entiendo          Presiona 3",
+          "   non ho = no tengo"
+        ],
+        "pronunciation_mappings": {
+          "1": "Ho. Hai. Ho una cosa.",
+          "2": "Libro rosso. Parola nuova.",
+          "3": "Non capisco. Non ho."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "050",
+    "trigger_word": "famiglia",
+    "trigger_card_number": 112,
+    "title": "LECCIÓN 16: POSESIVOS Y FAMILIA",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "MI, TU, SU... concuerdan con la COSA",
           "poseída, no con el poseedor:          Presiona 1",
@@ -700,7 +684,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "LA REGLA DE LA FAMILIA:",
           "",
@@ -725,47 +709,86 @@
           "2": "I miei fratelli. Il mio caro padre. Il loro figlio. La mia mamma. Il mio papà.",
           "3": "La mia famiglia. Il mio amico. La mia casa."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "061",
+    "trigger_word": "avere",
+    "trigger_card_number": 67,
+    "title": "LECCIÓN 12: TENER Y C'È",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 2,
         "content": [
-          "QUESTO = este — cuatro formas:        Presiona 1",
-          "   questo libro, questa casa,",
-          "   questi libri, queste case",
-          "   quest'anno = este año (ante vocal)",
+          "AVERE = tener (y haber)               Presiona 1",
           "",
-          "QUELLO = ese, aquel — cambia como el",
-          "artículo que le sigue:                Presiona 2",
-          "   quel libro     (il libro)",
-          "   quello zio     (lo zio)",
-          "   quella casa    (la casa)",
-          "   quell'amico    (l'amico)",
-          "   quei libri     (i libri)",
-          "   quegli amici   (gli amici)",
-          "   quelle case    (le case)",
+          "   io        ho        yo tengo",
+          "   tu        hai       tú tienes",
+          "   lui, lei  ha        él, ella tiene",
+          "   noi       abbiamo   nosotros tenemos",
+          "   voi       avete     ustedes tienen",
+          "   loro      hanno     ellos tienen",
           "",
-          "Solo, sin sustantivo: quello è mio!   Presiona 3",
-          "   = ¡ese es mío!"
+          "La h es MUDA, como en español:        Presiona 2",
+          "   ho, hai, ha, hanno",
+          "   (hanno suena igual que anno, año)",
+          "",
+          "AVERE, igual que 'tener':             Presiona 3",
+          "   ho fame    = tengo hambre",
+          "   ho freddo  = tengo frío",
+          "   ho 30 anni = tengo 30 años",
+          "      (¡exactamente como en español!)"
         ],
         "pronunciation_mappings": {
-          "1": "Questo libro. Questa casa. Questi libri. Queste case. Quest'anno.",
-          "2": "Quel libro. Quello zio. Quella casa. Quell'amico. Quei libri. Quegli amici. Quelle case.",
-          "3": "Quello è mio!"
+          "1": "Io ho. Tu hai. Lui ha. Lei ha. Noi abbiamo. Voi avete. Loro hanno.",
+          "2": "Ho. Hai. Ha. Hanno. Anno.",
+          "3": "Ho fame. Ho freddo. Ho trent'anni."
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "C'È = hay (sing.)    CI SONO = hay (pl.)",
+          "",
+          "Es ESSERE otra vez: ci (ahí) + è",
+          "(está) → c'è. En plural: ci + sono.",
+          "",
+          "   c'è un bar qui?                    Presiona 1",
+          "      = ¿hay un bar aquí?",
+          "   ci sono due bar                    Presiona 2",
+          "      = hay dos bares",
+          "",
+          "NEGACIÓN — non va primero:            Presiona 3",
+          "   non c'è tempo = no hay tiempo",
+          "   non ci sono problemi",
+          "      = no hay problemas",
+          "",
+          "Y para preguntar si alguien está:     Presiona 4",
+          "   c'è Marco? = ¿está Marco?"
+        ],
+        "pronunciation_mappings": {
+          "1": "C'è un bar qui?",
+          "2": "Ci sono due bar.",
+          "3": "Non c'è tempo. Non ci sono problemi.",
+          "4": "C'è Marco?"
         }
       }
     ]
   },
   {
     "lesson_id": "005",
-    "trigger_word": "fare",
-    "trigger_card_number": 69,
-    "title": "LECCIÓN 8: VERBOS Y CONCORDANCIA",
+    "trigger_word": "parlare",
+    "trigger_card_number": 90,
+    "title": "LECCIÓN 14: VERBOS Y CONCORDANCIA",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "PRESENTE: quita -are, -ere o -ire y",
           "añade la terminación de cada persona:",
@@ -794,7 +817,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "Muchos verbos en -IRE añaden -ISC-:   Presiona 1",
           "   capire (entender), finire (terminar)",
@@ -818,35 +841,6 @@
           "2": "Io faccio. Tu fai. Lui fa. Noi facciamo. Voi fate. Loro fanno. Fa caldo.",
           "3": "Parlo. Parlano. Capisco. Capiscono."
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "Los adjetivos CONCUERDAN con el sustantivo:",
-          "",
-          "ADJETIVOS EN -O — cuatro formas:      Presiona 1",
-          "   il libro nuovo    la casa nuova",
-          "   i libri nuovi     le case nuove",
-          "",
-          "ADJETIVOS EN -E — dos formas:         Presiona 2",
-          "   il libro grande   la casa grande",
-          "   i libri grandi    le case grandi",
-          "",
-          "POSICIÓN: casi siempre DESPUÉS. Unos",
-          "cuantos, cortos y comunes, van ANTES:",
-          "bello, buono, grande, piccolo, vecchio.",
-          "",
-          "Delante, algunos SE ACORTAN:          Presiona 3",
-          "   un buon caffè   (buono → buon, como buen)",
-          "   un bel ricordo  (bello → bel, como quel)",
-          "   buon + giorno = buongiorno!"
-        ],
-        "pronunciation_mappings": {
-          "1": "Il libro nuovo. La casa nuova. I libri nuovi. Le case nuove.",
-          "2": "Il libro grande. La casa grande. I libri grandi. Le case grandi.",
-          "3": "Un buon caffè. Un bel ricordo. Buongiorno!"
-        }
       }
     ]
   },
@@ -854,7 +848,7 @@
     "lesson_id": "051",
     "trigger_word": "potere",
     "trigger_card_number": 70,
-    "title": "LECCIÓN 9: VOLERE, POTERE, DOVERE",
+    "title": "LECCIÓN 13: VOLERE/POTERE/DOVERE",
     "header_color": "green",
     "pages": [
       {
@@ -914,15 +908,53 @@
     ]
   },
   {
-    "lesson_id": "007",
-    "trigger_word": "signore",
-    "trigger_card_number": 126,
-    "title": "LECCIÓN 10: GÉNERO Y PLURAL",
+    "lesson_id": "063",
+    "trigger_word": "domanda",
+    "trigger_card_number": 93,
+    "title": "LECCIÓN 15: LOS INTERROGATIVOS",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 1,
+        "content": [
+          "PALABRAS INTERROGATIVAS — ya sabes una:",
+          "come? = ¿cómo? (come stai?)",
+          "",
+          "   chi?    = ¿quién?                  Presiona 1",
+          "      chi è? = ¿quién es?",
+          "   cosa?   = ¿qué?                    Presiona 2",
+          "      cos'è? = ¿qué es?",
+          "   dove?   = ¿dónde?                  Presiona 3",
+          "      dov'è? = ¿dónde está?",
+          "   quando? = ¿cuándo?                 Presiona 4",
+          "      quando arrivi? = ¿cuándo llegas?",
+          "   perché? = ¿por qué? y 'porque'     Presiona 5",
+          "      perché no? = ¿por qué no?",
+          "   quanto? = ¿cuánto?                 Presiona 6",
+          "      quanto costa? = ¿cuánto cuesta?"
+        ],
+        "pronunciation_mappings": {
+          "1": "Chi? Chi è?",
+          "2": "Cosa? Cos'è?",
+          "3": "Dove? Dov'è?",
+          "4": "Quando? Quando arrivi?",
+          "5": "Perché? Perché no?",
+          "6": "Quanto? Quanto costa?"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "007",
+    "trigger_word": "signore",
+    "trigger_card_number": 126,
+    "title": "LECCIÓN 17: GÉNERO Y PLURAL",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "Los sustantivos son masculinos o femeninos.",
           "La terminación suele decirte cuál:",
@@ -949,7 +981,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "ORTOGRAFÍA del plural:",
           "",
@@ -974,10 +1006,57 @@
           "2": "Parco. Parchi. Tedesco. Tedeschi. Medico. Medici. Unico. Unici. Amico. Amici.",
           "3": "Figlio. Figli. Negozio. Negozi. Bacio. Baci. Occhio. Occhi. Zio. Zii."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "065",
+    "trigger_word": "bravo",
+    "trigger_card_number": 130,
+    "title": "LECCIÓN 18: EL ADJETIVO CONCUERDA",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "Los adjetivos CONCUERDAN con el sustantivo:",
+          "",
+          "ADJETIVOS EN -O — cuatro formas:      Presiona 1",
+          "   il libro nuovo    la casa nuova",
+          "   i libri nuovi     le case nuove",
+          "",
+          "ADJETIVOS EN -E — dos formas:         Presiona 2",
+          "   il libro grande   la casa grande",
+          "   i libri grandi    le case grandi",
+          "",
+          "POSICIÓN: casi siempre DESPUÉS. Unos",
+          "cuantos, cortos y comunes, van ANTES:",
+          "bello, buono, grande, piccolo, vecchio.",
+          "",
+          "Delante, algunos SE ACORTAN:          Presiona 3",
+          "   un buon caffè   (buono → buon, como buen)",
+          "   un bel ricordo  (bello → bel, como quel)",
+          "   buon + giorno = buongiorno!"
+        ],
+        "pronunciation_mappings": {
+          "1": "Il libro nuovo. La casa nuova. I libri nuovi. Le case nuove.",
+          "2": "Il libro grande. La casa grande. I libri grandi. Le case grandi.",
+          "3": "Un buon caffè. Un bel ricordo. Buongiorno!"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "066",
+    "trigger_word": "film",
+    "trigger_card_number": 140,
+    "title": "LECCIÓN 19: GÉNERO: EXCEPCIONES",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "MASCULINOS en -a (raíz griega):       Presiona 1",
           "   il problema, il sistema, il tema,",

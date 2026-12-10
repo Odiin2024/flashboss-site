@@ -8,7 +8,7 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "Bienvenue! French spelling looks tricky",
           "but the sounds are very consistent.",
@@ -39,7 +39,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "NASAL VOWELS — air through the nose,",
           "say the vowel but don't finish the n/m:",
@@ -66,74 +66,13 @@
           "3": "Bon. Maison. Non.",
           "4": "Un. Lundi. Parfum."
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 4,
-        "content": [
-          "CONSONANTS that differ from English:",
-          "",
-          "h = always SILENT                    Press 1",
-          "   habiter, homme, heure",
-          "",
-          "c before e/i/y = soft 's'            Press 2",
-          "   ici, cinéma, merci",
-          "c before a/o/u = hard 'k'            Press 3",
-          "   café, comme, cousin",
-          "ç = always soft 's' (any vowel)      Press 4",
-          "   ça, français, garçon",
-          "",
-          "g before e/i/y = soft (like 'zh')    Press 5",
-          "   âge, manger, gilet",
-          "g before a/o/u = hard 'g' in 'go'    Press 6",
-          "   gauche, gomme, légume",
-          "gn = like 'ny' in canyon             Press 8",
-          "   montagne, gagner, ligne"
-        ],
-        "pronunciation_mappings": {
-          "1": "Habiter. Homme. Heure.",
-          "2": "Ici. Cinéma. Merci.",
-          "3": "Café. Comme. Cousin.",
-          "4": "Ça. Français. Garçon.",
-          "5": "Âge. Manger. Gilet.",
-          "6": "Gauche. Gomme. Légume.",
-          "8": "Montagne. Gagner. Ligne."
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "SILENT FINAL CONSONANTS — most word-",
-          "final consonants are NOT pronounced:",
-          "",
-          "trop, beaucoup, nez, gros             Press 1",
-          "(final p, p, z, s = silent)",
-          "",
-          "EXCEPTION — 'CaReFuL' letters ARE     Press 2",
-          "pronounced at the end of a word:",
-          "c, r, f, l → avec, professeur, chef,",
-          "animal",
-          "",
-          "STRESS: always falls on the LAST",
-          "syllable of the word or phrase —",
-          "much simpler than Spanish or English.",
-          "",
-          "Two more sounds get their own lessons",
-          "later: ÉLISION (l'ami) and LIAISON",
-          "(les amis), on the cards that need them."
-        ],
-        "pronunciation_mappings": {
-          "1": "Trop. Beaucoup. Nez. Gros.",
-          "2": "Avec. Professeur. Chef. Animal."
-        }
       }
     ]
   },
   {
     "lesson_id": "002",
-    "trigger_word": "âge",
-    "trigger_card_number": 8,
+    "trigger_word": "père",
+    "trigger_card_number": 26,
     "title": "LESSON 2: READING A CARD",
     "header_color": "green",
     "pages": [
@@ -191,9 +130,9 @@
   },
   {
     "lesson_id": "003",
-    "trigger_word": "madame",
-    "trigger_card_number": 18,
-    "title": "LESSON 3: TU VS VOUS",
+    "trigger_word": "copain",
+    "trigger_card_number": 42,
+    "title": "LESSON 4: TU VS VOUS",
     "header_color": "green",
     "pages": [
       {
@@ -251,67 +190,85 @@
     ]
   },
   {
-    "lesson_id": "004",
-    "trigger_word": "être",
-    "trigger_card_number": 76,
-    "title": "LESSON 4: PRESENT TENSE",
+    "lesson_id": "039",
+    "trigger_word": "enfant",
+    "trigger_card_number": 31,
+    "title": "LESSON 3: THE CONSONANTS",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
-          "French verbs come in 3 families:",
-          "-ER (parler)  -IR (finir)  -RE (vendre)",
+          "CONSONANTS that differ from English:",
           "",
-          "-ER is the biggest family — most new",
-          "verbs are -ER. Drop -er, add:",
+          "h = always SILENT                    Press 1",
+          "   habiter, homme, heure",
           "",
-          "je parle            = I speak        Press 1",
-          "tu parles           = you speak",
-          "il/elle parle       = he/she speaks",
-          "nous parlons        = we speak",
-          "vous parlez         = you speak (fml/pl.)",
-          "ils/elles parlent   = they speak",
+          "c before e/i/y = soft 's'            Press 2",
+          "   ici, cinéma, merci",
+          "c before a/o/u = hard 'k'            Press 3",
+          "   café, comme, cousin",
+          "ç = always soft 's' (any vowel)      Press 4",
+          "   ça, français, garçon",
           "",
-          "parle/parles/parle/parlent all SOUND",
-          "the same — only nous and vous change",
-          "the sound. Listen for the ending."
+          "g before e/i/y = soft (like 'zh')    Press 5",
+          "   âge, manger, gilet",
+          "g before a/o/u = hard 'g' in 'go'    Press 6",
+          "   gauche, gomme, légume",
+          "gn = like 'ny' in canyon             Press 8",
+          "   montagne, gagner, ligne"
         ],
-        "pronunciation": "Leçon quatre",
         "pronunciation_mappings": {
-          "1": "je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent"
+          "1": "Habiter. Homme. Heure.",
+          "2": "Ici. Cinéma. Merci.",
+          "3": "Café. Comme. Cousin.",
+          "4": "Ça. Français. Garçon.",
+          "5": "Âge. Manger. Gilet.",
+          "6": "Gauche. Gomme. Légume.",
+          "8": "Montagne. Gagner. Ligne."
         }
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
-          "-IR verbs (finir = to finish):       Press 1",
+          "SILENT FINAL CONSONANTS — most word-",
+          "final consonants are NOT pronounced:",
           "",
-          "je finis            = I finish",
-          "tu finis            = you finish",
-          "il/elle finit       = he/she finishes",
-          "nous finissons      = we finish",
-          "vous finissez       = you finish",
-          "ils/elles finissent = they finish",
+          "trop, beaucoup, nez, gros             Press 1",
+          "(final p, p, z, s = silent)",
           "",
-          "-RE verbs (vendre = to sell):        Press 2",
+          "EXCEPTION — 'CaReFuL' letters ARE     Press 2",
+          "pronounced at the end of a word:",
+          "c, r, f, l → avec, professeur, chef,",
+          "animal",
           "",
-          "je vends            = I sell",
-          "tu vends            = you sell",
-          "il/elle vend        = he/she sells",
-          "nous vendons        = we sell",
-          "ils/elles vendent   = they sell"
+          "STRESS: always falls on the LAST",
+          "syllable of the word or phrase —",
+          "much simpler than Spanish or English.",
+          "",
+          "Two more sounds get their own lessons",
+          "later: ÉLISION (l'ami) and LIAISON",
+          "(les amis), on the cards that need them."
         ],
         "pronunciation_mappings": {
-          "1": "je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent",
-          "2": "je vends, tu vends, il vend, nous vendons, ils vendent"
+          "1": "Trop. Beaucoup. Nez. Gros.",
+          "2": "Avec. Professeur. Chef. Animal."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "040",
+    "trigger_word": "être",
+    "trigger_card_number": 76,
+    "title": "LESSON 5: THE BIG 4 VERBS",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "THE BIG 4 — irregular, and used",
           "constantly. Memorize these cold:",
@@ -342,10 +299,71 @@
     ]
   },
   {
+    "lesson_id": "004",
+    "trigger_word": "regarder",
+    "trigger_card_number": 89,
+    "title": "LESSON 6: PRESENT TENSE",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "French verbs come in 3 families:",
+          "-ER (parler)  -IR (finir)  -RE (vendre)",
+          "",
+          "-ER is the biggest family — most new",
+          "verbs are -ER. Drop -er, add:",
+          "",
+          "je parle            = I speak        Press 1",
+          "tu parles           = you speak",
+          "il/elle parle       = he/she speaks",
+          "nous parlons        = we speak",
+          "vous parlez         = you speak (fml/pl.)",
+          "ils/elles parlent   = they speak",
+          "",
+          "parle/parles/parle/parlent all SOUND",
+          "the same — only nous and vous change",
+          "the sound. Listen for the ending."
+        ],
+        "pronunciation": "Leçon quatre",
+        "pronunciation_mappings": {
+          "1": "je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent"
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "-IR verbs (finir = to finish):       Press 1",
+          "",
+          "je finis            = I finish",
+          "tu finis            = you finish",
+          "il/elle finit       = he/she finishes",
+          "nous finissons      = we finish",
+          "vous finissez       = you finish",
+          "ils/elles finissent = they finish",
+          "",
+          "-RE verbs (vendre = to sell):        Press 2",
+          "",
+          "je vends            = I sell",
+          "tu vends            = you sell",
+          "il/elle vend        = he/she sells",
+          "nous vendons        = we sell",
+          "ils/elles vendent   = they sell"
+        ],
+        "pronunciation_mappings": {
+          "1": "je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent",
+          "2": "je vends, tu vends, il vend, nous vendons, ils vendent"
+        }
+      }
+    ]
+  },
+  {
     "lesson_id": "005",
     "trigger_word": "essayer",
     "trigger_card_number": 99,
-    "title": "LESSON 5: NEGATION",
+    "title": "LESSON 7: NEGATION",
     "header_color": "green",
     "pages": [
       {
@@ -412,12 +430,12 @@
     "lesson_id": "006",
     "trigger_word": "heure",
     "trigger_card_number": 151,
-    "title": "LESSON 6: IL Y A & TELLING TIME",
+    "title": "LESSON 8: IL Y A & TELLING TIME",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "IL Y A = there is / there are —",
           "one phrase, doesn't change for",
@@ -448,7 +466,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "TELLING TIME uses il est + heure(s):",
           "",
@@ -475,10 +493,19 @@
           "4": "il est deux heures dix",
           "5": "il est trois heures moins dix"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "041",
+    "trigger_word": "été",
+    "trigger_card_number": 178,
+    "title": "LESSON 9: LIAISON",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "LIAISON — a silent final consonant",
           "wakes up before the next vowel:",
@@ -494,7 +521,7 @@
           "les amis → les_amis [z]              Press 6",
           "très utile → très_utile [z]          Press 8",
           "",
-          "Lesson 8 returns to liaison in full."
+          "Lesson 12 returns to liaison in full."
         ],
         "pronunciation_mappings": {
           "1": "deux heures",

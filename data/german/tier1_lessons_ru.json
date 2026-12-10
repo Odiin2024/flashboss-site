@@ -8,220 +8,133 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 7,
+        "total_pages": 2,
         "content": [
-          "Добро пожаловать! Немецкое произношение",
-          "последовательно и логично. Начнём с гласных.",
+          "Привет! Немецкие слова пишутся почти",
+          "так же, как звучат. Выучи несколько букв —",
+          "и сможешь читать любую карточку.",
           "",
-          "a → как русское «а»                   Нажми 1",
-          "   Mann, Tag, alt",
+          "Большинство букв читаются, как ты ждёшь.",
+          "Но эти четыре — нет:",
           "",
-          "e → как «э» в «этот»                  Нажми 2",
-          "   essen, Bett, echt",
+          "w → как русское «в»                   Нажми 1",
+          "   wir, Wasser, Welt",
           "",
-          "i → как «и»                           Нажми 3",
-          "   vier, Kino, wir",
+          "v → как русское «ф»                   Нажми 2",
+          "   vier, Vater, von",
           "",
-          "o → как «о»                           Нажми 4",
-          "   Sohn, rot, Boot",
+          "z → как русское «ц»                   Нажми 3",
+          "   Zeit, zehn, zu",
           "",
-          "u → как «у»                           Нажми 5",
-          "   Uhr, Mut, Buch"
+          "j → как русское «й»                   Нажми 4",
+          "   ja, Jahr, jetzt"
         ],
         "pronunciation": "Lektion eins",
         "pronunciation_mappings": {
-          "1": "Mann, Tag, alt",
-          "2": "essen, Bett, echt",
-          "3": "vier, Kino, wir",
-          "4": "Sohn, rot, Boot",
-          "5": "Uhr, Mut, Buch"
+          "1": "wir, Wasser, Welt",
+          "2": "vier, Vater, von",
+          "3": "Zeit, zehn, zu",
+          "4": "ja, Jahr, jetzt"
         }
       },
       {
         "page": 2,
-        "total_pages": 7,
+        "total_pages": 2,
         "content": [
-          "УМЛАУТЫ (две точки) меняют гласный:",
+          "Две пары букв похожи, но звучат",
+          "совсем по-разному. Запомни их как",
+          "звуки, а не как буквы:",
+          "",
+          "ei → «ай», как в «май»                Нажми 1",
+          "   mein, nein, Zeit",
+          "",
+          "ie → долгое «и»                       Нажми 2",
+          "   Liebe, vier, wie",
+          "",
+          "Каждая карточка произносит своё слово.",
+          "Слушай и повторяй: голос — твой учитель.",
+          "",
+          "Умлауты (ä ö ü) и другие пары гласных",
+          "ждут тебя в отдельном уроке чуть позже."
+        ],
+        "pronunciation_mappings": {
+          "1": "mein, nein, Zeit",
+          "2": "Liebe, vier, wie"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "068",
+    "trigger_word": "wollen",
+    "trigger_card_number": 24,
+    "title": "УРОК 2: УМЛАУТЫ И ПАРЫ ГЛАСНЫХ",
+    "header_color": "cyan",
+    "unless_tier0": true,
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "Над тремя гласными стоят две точки. Они",
+          "меняют и звук, и смысл: schon — «уже»,",
+          "schön — «красивый».",
           "",
           "ä → как «э» в «этот»                  Нажми 1",
           "   Käse, Mädchen, Männer",
           "",
-          "ö → губы для «о», язык для «э»        Нажми 2",
+          "ö → скажи «э», губы как для «о»       Нажми 2",
           "   schön, hören, können",
           "",
-          "ü → губы для «у», язык для «и»        Нажми 3",
-          "   über, Tür, Übung",
+          "ü → скажи «и», губы как для «у»       Нажми 3",
+          "   über, Tür, fünf",
           "",
-          "СОВЕТ: Нет умлаутов? Пиши ae, oe, ue",
-          "(Käse = Kaese, schön = schoen, Tür = Tuer)",
+          "ß → резкое «сс», никогда не b         Нажми 4",
+          "   Straße, groß, Fuß",
           "",
-          "ß (эсцет) → как «сс»                  Нажми 4",
-          "   Straße, groß, Fuß"
+          "Нет умлаутов на клавиатуре? Пиши ae,",
+          "oe, ue: Kaese, schoen, Tuer."
         ],
         "pronunciation_mappings": {
           "1": "Käse, Mädchen, Männer",
           "2": "schön, hören, können",
-          "3": "über, Tür, Übung",
+          "3": "über, Tür, fünf",
           "4": "Straße, groß, Fuß"
         }
       },
       {
-        "page": 3,
-        "total_pages": 7,
+        "page": 2,
+        "total_pages": 2,
         "content": [
-          "Знакомые согласные, читающиеся иначе:",
+          "Некоторые пары гласных сливаются в один звук:",
           "",
+          "au → как «ау» в «пауза»               Нажми 1",
+          "   Haus, braun, Auto",
           "",
-          "w → как русское «в»                   Нажми 1",
-          "   Wasser, Welt, wir",
+          "eu и äu → как «ой»                    Нажми 2",
+          "   neu, heute, Häuser",
           "",
-          "v → как «ф»                           Нажми 2",
-          "   Vater, vier, von",
+          "Два написания, один звук: Haus — один",
+          "дом, Häuser — много, и гласная",
+          "меняется вместе с ними.",
           "",
-          "j → как «й»                           Нажми 3",
-          "   ja, Jahr, jetzt",
-          "",
-          "z → как «ц» — у тебя этот звук есть!  Нажми 4",
-          "   Zeit, zehn, zu",
-          "",
-          "ch → к «х», но мягче или твёрже       Нажми 5",
-          "   ich, acht, auch"
+          "Три гласные подряд? Прочитай пару,",
+          "а потом последнюю отдельно:           Нажми 3",
+          "   Frauen, bauen, teuer"
         ],
         "pronunciation_mappings": {
-          "1": "Wasser, Welt, wir",
-          "2": "Vater, vier, von",
-          "3": "ja, Jahr, jetzt",
-          "4": "Zeit, zehn, zu",
-          "5": "ich, acht, auch"
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 7,
-        "content": [
-          "Сочетания гласных:",
-          "",
-          "au = как «ау»                         Нажми 1",
-          "   braun, Haus, Auto",
-          "",
-          "ei / ai = как «ай»                    Нажми 2",
-          "   ein, mein, Mai",
-          "",
-          "eu / äu = как «ой»                    Нажми 3",
-          "   neu, heute, Deutsch",
-          "",
-          "ie = долгое «и»                       Нажми 4",
-          "   Liebe, Tier, Spiel",
-          "",
-          "ТРУДНЫЕ СОЧЕТАНИЯ:                    Нажми 5",
-          "aue: Frauen, bauen, klauen",
-          "eue: teuer, Steuer, Abenteuer"
-        ],
-        "pronunciation_mappings": {
-          "1": "braun, Haus, Auto",
-          "2": "ein, mein, Mai",
-          "3": "neu, heute, Deutsch",
-          "4": "Liebe, Tier, Spiel",
-          "5": "Frauen, bauen, klauen, teuer, Steuer, Abenteuer"
-        }
-      },
-      {
-        "page": 5,
-        "total_pages": 7,
-        "content": [
-          "ОКОНЧАНИЯ В ЖИВОЙ РЕЧИ:",
-          "",
-          "-en → проглатывается:                 Нажми 1",
-          "   sprechen → «sprech'n»",
-          "   haben → «hab'n»",
-          "",
-          "-e → безударное, как в «мама»:        Нажми 2",
-          "   Katze → «КА-цэ»",
-          "   bitte → «БИ-тэ»",
-          "",
-          "-er → смягчается почти до «а»:        Нажми 3",
-          "   Vater → «фата»",
-          "   Mutter → «мута»",
-          "",
-          "ОГЛУШЕНИЕ В КОНЦЕ — как «дуб» → «дуп»:",
-          "   b → p:  gab, Urlaub, halb",
-          "   d → t:  Rad, Kind, Hund",
-          "   g → k:  Tag, Zug, weg              Нажми 4"
-        ],
-        "pronunciation_mappings": {
-          "1": "sprechen, haben",
-          "2": "Katze, bitte",
-          "3": "Vater, Mutter",
-          "4": "gab, Urlaub, halb, Rad, Kind, Hund, Tag, Zug, weg"
-        }
-      },
-      {
-        "page": 6,
-        "total_pages": 7,
-        "content": [
-          "Слоги делятся не так, как кажется.",
-          "Самые резкие случаи — «sh» и «th»:",
-          "",
-          "s + h = ..s + h.. (НЕ «ш»!)           Нажми 1",
-          "   bisher → bis-her (не «би-шер»)",
-          "   Gasheizung → gas-heizung",
-          "",
-          "t + h = ..t + h.. (НЕ th!)            Нажми 2",
-          "   Rathaus → Rat-haus (не «Ра-тхаус»)",
-          "   Guthaben → Gut-haben",
-          "",
-          "СТЕЧЕНИЯ (звучат ОБА звука!):",
-          "",
-          "pf: Pferd, Apfel, Kopf                Нажми 3",
-          "kn: Knie, Knabe, Knopf                Нажми 4",
-          "",
-          "ng = ОДИН звук, как в англ. singer    Нажми 5",
-          "   singen, lang, Finger (в Finger нет «г»!)"
-        ],
-        "pronunciation_mappings": {
-          "1": "Bisher, Gasheizung",
-          "2": "Rathaus, Guthaben",
-          "3": "Pferd, Apfel, Kopf",
-          "4": "Knie, Knabe, Knopf",
-          "5": "singen, lang, Finger"
-        }
-      },
-      {
-        "page": 7,
-        "total_pages": 7,
-        "content": [
-          "ОСОБЫЕ СОЧЕТАНИЯ:",
-          "",
-          "sp/st в начале слова = «шп»/«шт»:      Нажми 1",
-          "   spielen → «шпилен»",
-          "   Straße → «штрасе», Student → «штудент»",
-          "",
-          "ДВА ЗВУКА «CH»:",
-          "После a/o/u/au → как русское «х»:      Нажми 2",
-          "   Buch, auch, Dach, noch",
-          "После e/i/ä/ö/ü/eu → мягче, как «хь»:  Нажми 3",
-          "   ich, nicht, Bücher, Mädchen",
-          "",
-          "НЕМЕЦКОЕ «R»:                          Нажми 4",
-          "В начале и середине — горловое, не русское",
-          "раскатистое: rot, Brot, Frage",
-          "В конце (-er) смягчается до «а»:",
-          "   Vater → «фата», Mutter → «мута»"
-        ],
-        "pronunciation_mappings": {
-          "1": "spielen, Straße, Student",
-          "2": "Buch, auch, Dach, noch",
-          "3": "ich, nicht, Bücher, Mädchen",
-          "4": "rot, Brot, Frage, Vater, Mutter"
+          "1": "Haus, braun, Auto",
+          "2": "neu, heute, Häuser",
+          "3": "Frauen, bauen, teuer"
         }
       }
     ]
   },
   {
     "lesson_id": "002",
-    "trigger_word": "dürfen",
-    "trigger_card_number": 4,
-    "title": "УРОК 2: МОДАЛЬНЫЕ ГЛАГОЛЫ",
+    "trigger_word": "Sprache",
+    "trigger_card_number": 27,
+    "title": "УРОК 4: МОДАЛЬНЫЕ ГЛАГОЛЫ",
     "header_color": "cyan",
     "pages": [
       {
@@ -253,9 +166,9 @@
   },
   {
     "lesson_id": "003",
-    "trigger_word": "wann",
-    "trigger_card_number": 18,
-    "title": "УРОК 3: ВОПРОСИТЕЛЬНЫЕ СЛОВА",
+    "trigger_word": "Wort",
+    "trigger_card_number": 29,
+    "title": "УРОК 5: ВОПРОСИТЕЛЬНЫЕ СЛОВА",
     "header_color": "cyan",
     "pages": [
       {
@@ -287,7 +200,7 @@
     "lesson_id": "004",
     "trigger_word": "Frage",
     "trigger_card_number": 25,
-    "title": "УРОК 4: РОД И АРТИКЛИ",
+    "title": "УРОК 3: РОД И АРТИКЛИ",
     "header_color": "cyan",
     "pages": [
       {
@@ -344,12 +257,12 @@
     "lesson_id": "005",
     "trigger_word": "eins",
     "trigger_card_number": 33,
-    "title": "УРОК 5: НЕМЕЦКИЕ ЧИСЛА",
+    "title": "УРОК 6: НЕМЕЦКИЕ ЧИСЛА",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "ОСНОВНЫЕ ЧИСЛА (1-12):",
           "",
@@ -379,7 +292,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "СОВЕТЫ ПО ПРОИЗНОШЕНИЮ:",
           "",
@@ -405,36 +318,6 @@
           "2": "Es ist drei Uhr. Es ist halb vier.",
           "3": "zwanzig, vierzig, hundert, sechstausend, zweitausendsechshundertachtundzwanzig"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "ПОРЯДКОВЫЕ ЧИСЛА:",
-          "",
-          "1-19: -te (но erste, dritte, siebte)  Нажми 1",
-          "erste (1-й)    vierte (4-й)  siebte (7-й)",
-          "zweite (2-й)   fünfte (5-й)  achte (8-й)",
-          "dritte (3-й)   sechste (6-й) neunte (9-й)",
-          "",
-          "20+: добавь -ste                      Нажми 2",
-          "zwanzigste (20-й), einundzwanzigste (21-й)",
-          "dreißigste (30-й), hundertste (100-й)",
-          "",
-          "КАК ПРИЛАГАТЕЛЬНЫЕ (окончания!):      Нажми 3",
-          "der erste Mann (первый мужчина)",
-          "die zweite Frau (вторая женщина)",
-          "das dritte Kind (третий ребёнок)",
-          "",
-          "ДАТЫ — порядковыми:                   Нажми 4",
-          "Am dritten Mai. (Третьего мая)"
-        ],
-        "pronunciation_mappings": {
-          "1": "erste, zweite, dritte, vierte, fünfte, sechste, siebte, achte, neunte",
-          "2": "zwanzigste, einundzwanzigste, dreißigste, hundertste",
-          "3": "der erste Mann, die zweite Frau, das dritte Kind",
-          "4": "Am dritten Mai"
-        }
       }
     ]
   },
@@ -442,7 +325,7 @@
     "lesson_id": "006",
     "trigger_word": "antworten",
     "trigger_card_number": 68,
-    "title": "УРОК 6: НАСТОЯЩЕЕ ВРЕМЯ",
+    "title": "УРОК 7: НАСТОЯЩЕЕ ВРЕМЯ",
     "header_color": "cyan",
     "pages": [
       {
@@ -476,7 +359,7 @@
     "lesson_id": "007",
     "trigger_word": "Geld",
     "trigger_card_number": 190,
-    "title": "УРОК 7: ОТРИЦАНИЕ",
+    "title": "УРОК 8: ОТРИЦАНИЕ",
     "header_color": "cyan",
     "pages": [
       {

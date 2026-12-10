@@ -4,7 +4,7 @@
     "trigger_word": "mji",
     "trigger_card_number": 1,
     "header_color": "cyan",
-    "title": "УРОК 12: МЕСТО — ЭТО СУФФИКС",
+    "title": "УРОК 18: МЕСТО — ЭТО СУФФИКС",
     "pages": [
       {
         "page": 1,
@@ -63,7 +63,7 @@
     "trigger_word": "lugha",
     "trigger_card_number": 1,
     "header_color": "yellow",
-    "title": "УРОК 13: КИ- ОБРАЗУЕТ ЯЗЫК",
+    "title": "УРОК 19: КИ- ОБРАЗУЕТ ЯЗЫК",
     "pages": [
       {
         "page": 1,
@@ -125,11 +125,11 @@
     "trigger_word": "juu",
     "trigger_card_number": 1,
     "header_color": "green",
-    "title": "УРОК 14: НАД, ПОД, ВНУТРИ",
+    "title": "УРОК 20: НАД, ПОД, ВНУТРИ",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "pronunciation_mappings": {
           "1": "Juu ya. Chini ya. Ndani ya. Ninaweka kitabu juu ya meza."
         },
@@ -154,7 +154,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "pronunciation_mappings": {
           "1": "Kaskazini. Kusini. Mashariki. Magharibi.",
           "2": "Kushoto. Kuume."
@@ -179,33 +179,6 @@
           "",
           "Прослушай:                         Нажми 2"
         ]
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "Здесь живут две пометки, каких почти",
-          "больше нет: pa и ku — классы места.",
-          "",
-          "   pa   mahali    место, точка",
-          "   ku   kushoto   левая сторона",
-          "        kuume     правая сторона",
-          "",
-          "Прослушай:                         Нажми 1",
-          "",
-          "pa указывает на точное место, ku — на",
-          "общее направление. Ни у того, ни у",
-          "другого нет множественного числа.",
-          "",
-          "Класс правит и согласованием:",
-          "mahali pazuri — хорошее место.",
-          "",
-          "Видишь ku или pa в серой пометке —",
-          "слово отвечает на «где», а не «что»."
-        ],
-        "pronunciation_mappings": {
-          "1": "Mahali. Kushoto. Kuume."
-        }
       }
     ]
   },
@@ -214,7 +187,7 @@
     "trigger_word": "kujenga",
     "trigger_card_number": 1,
     "header_color": "red",
-    "title": "УРОК 15: УЖЕ СДЕЛАНО: -ME-",
+    "title": "УРОК 22: УЖЕ СДЕЛАНО: -ME-",
     "pages": [
       {
         "page": 1,
@@ -224,7 +197,7 @@
           "2": "Amefika. Tumemaliza."
         },
         "content": [
-          "Ты пробовал это в Уроке 6. Теперь освой.",
+          "Ты пробовал это в Уроке 9. Теперь освой.",
           "Бусина -me- значит СДЕЛАНО, и результат",
           "уже стоит перед тобой:",
           "",
@@ -266,6 +239,42 @@
           "система «ещё не» появится с уроками",
           "отрицания в Pareto 1."
         ]
+      }
+    ]
+  },
+  {
+    "lesson_id": "056",
+    "trigger_word": "mahali",
+    "trigger_card_number": 21,
+    "title": "УРОК 21: КЛАССЫ МЕСТА",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "Здесь живут две пометки, каких почти",
+          "больше нет: pa и ku — классы места.",
+          "",
+          "   pa   mahali    место, точка",
+          "   ku   kushoto   левая сторона",
+          "        kuume     правая сторона",
+          "",
+          "Прослушай:                         Нажми 1",
+          "",
+          "pa указывает на точное место, ku — на",
+          "общее направление. Ни у того, ни у",
+          "другого нет множественного числа.",
+          "",
+          "Класс правит и согласованием:",
+          "mahali pazuri — хорошее место.",
+          "",
+          "Видишь ku или pa в серой пометке —",
+          "слово отвечает на «где», а не «что»."
+        ],
+        "pronunciation_mappings": {
+          "1": "Mahali. Kushoto. Kuume."
+        }
       }
     ]
   }

@@ -8,7 +8,7 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "Добро пожаловать! Испанское произношение —",
           "одна из самых лёгких тем. Каждая буква почти",
@@ -40,7 +40,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "СОГЛАСНЫЕ, отличающиеся от английских:",
           "",
@@ -68,62 +68,6 @@
           "4": "mañana, año, niño",
           "5": "perro, carro, arroz"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 4,
-        "content": [
-          "ЕЩЁ СОГЛАСНЫЕ:",
-          "",
-          "v = то же, что b (мягко, губы вм.)   Нажми 1",
-          "   vivir, verde, vamos",
-          "",
-          "z = как «с» (в Лат. Америке)         Нажми 2",
-          "   zapato, vez, corazón",
-          "",
-          "c перед e/i = как «с»                Нажми 3",
-          "   cine, hacer, ciudad",
-          "",
-          "c перед a/o/u = как «к»              Нажми 4",
-          "   casa, como, cuando",
-          "",
-          "g перед e/i = как «х»                Нажми 5",
-          "   gente, página, general",
-          "",
-          "g перед a/o/u — как «г» в «гора»"
-        ],
-        "pronunciation_mappings": {
-          "1": "vivir, verde, vamos",
-          "2": "zapato, vez, corazón",
-          "3": "cine, hacer, ciudad",
-          "4": "casa, como, cuando",
-          "5": "gente, página, general"
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "УДАРЕНИЕ И АКЦЕНТЫ — простые правила:",
-          "",
-          "Слова на гласную, n или s:",
-          "   Ударение на ПРЕДПОСЛЕДНИЙ слог",
-          "   CA-sa, HA-blan, CO-men",
-          "",
-          "Слова на другие буквы:",
-          "   Ударение на ПОСЛЕДНИЙ слог",
-          "   ha-BLAR, ciu-DAD, co-MER",
-          "",
-          "ЗНАК АКЦЕНТА (´) = исключение!",
-          "   Он указывает, где ставить ударение",
-          "   ca-FÉ, ra-ZÓN, te-LÉ-fo-no",
-          "",
-          "¿ и ¡ — особенность испанского!",
-          "   ¿Cómo estás?  ¡Hola!",
-          "",
-          "Правило простое: пишешь как слышишь."
-        ],
-        "pronunciation_mappings": {}
       }
     ]
   },
@@ -192,10 +136,75 @@
     ]
   },
   {
+    "lesson_id": "057",
+    "trigger_word": "apellido",
+    "trigger_card_number": 27,
+    "title": "УРОК 3: ЗВУКИ И УДАРЕНИЕ",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "ЕЩЁ СОГЛАСНЫЕ:",
+          "",
+          "v = то же, что b (мягко, губы вм.)   Нажми 1",
+          "   vivir, verde, vamos",
+          "",
+          "z = как «с» (в Лат. Америке)         Нажми 2",
+          "   zapato, vez, corazón",
+          "",
+          "c перед e/i = как «с»                Нажми 3",
+          "   cine, hacer, ciudad",
+          "",
+          "c перед a/o/u = как «к»              Нажми 4",
+          "   casa, como, cuando",
+          "",
+          "g перед e/i = как «х»                Нажми 5",
+          "   gente, página, general",
+          "",
+          "g перед a/o/u — как «г» в «гора»"
+        ],
+        "pronunciation_mappings": {
+          "1": "vivir, verde, vamos",
+          "2": "zapato, vez, corazón",
+          "3": "cine, hacer, ciudad",
+          "4": "casa, como, cuando",
+          "5": "gente, página, general"
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "УДАРЕНИЕ И АКЦЕНТЫ — простые правила:",
+          "",
+          "Слова на гласную, n или s:",
+          "   Ударение на ПРЕДПОСЛЕДНИЙ слог",
+          "   CA-sa, HA-blan, CO-men",
+          "",
+          "Слова на другие буквы:",
+          "   Ударение на ПОСЛЕДНИЙ слог",
+          "   ha-BLAR, ciu-DAD, co-MER",
+          "",
+          "ЗНАК АКЦЕНТА (´) = исключение!",
+          "   Он указывает, где ставить ударение",
+          "   ca-FÉ, ra-ZÓN, te-LÉ-fo-no",
+          "",
+          "¿ и ¡ — особенность испанского!",
+          "   ¿Cómo estás?  ¡Hola!",
+          "",
+          "Правило простое: пишешь как слышишь."
+        ],
+        "pronunciation_mappings": {}
+      }
+    ]
+  },
+  {
     "lesson_id": "003",
     "trigger_word": "español",
     "trigger_card_number": 29,
-    "title": "УРОК 3: ВОПРОСИТЕЛЬНЫЕ СЛОВА",
+    "title": "УРОК 4: ВОПРОСИТЕЛЬНЫЕ СЛОВА",
     "header_color": "green",
     "pages": [
       {
@@ -233,7 +242,7 @@
     "lesson_id": "004",
     "trigger_word": "salir",
     "trigger_card_number": 50,
-    "title": "УРОК 4: НАСТОЯЩЕЕ ВРЕМЯ",
+    "title": "УРОК 5: НАСТОЯЩЕЕ ВРЕМЯ",
     "header_color": "green",
     "pages": [
       {
@@ -296,7 +305,7 @@
     "lesson_id": "005",
     "trigger_word": "mediodía",
     "trigger_card_number": 58,
-    "title": "УРОК 5: ГЛАГОЛЫ С ЧЕРЕДОВАНИЕМ",
+    "title": "УРОК 6: ГЛАГОЛЫ С ЧЕРЕДОВАНИЕМ",
     "header_color": "green",
     "pages": [
       {
@@ -333,7 +342,7 @@
     "lesson_id": "006",
     "trigger_word": "vez",
     "trigger_card_number": 76,
-    "title": "УРОК 6: HAY И БАЗОВЫЕ СТРУКТУРЫ",
+    "title": "УРОК 7: HAY И БАЗОВЫЕ СТРУКТУРЫ",
     "header_color": "green",
     "pages": [
       {
@@ -370,12 +379,12 @@
     "lesson_id": "007",
     "trigger_word": "joven",
     "trigger_card_number": 105,
-    "title": "УРОК 7: SER VS ESTAR",
+    "title": "УРОК 8: SER VS ESTAR",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "Ты выучил окончания правильных глаголов.",
           "Теперь изучи Большую четвёрку неправильных",
@@ -406,7 +415,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "В испанском ДВА глагола «быть»:",
           "SER = ЧТО есть что-то",
@@ -431,36 +440,6 @@
           "1": "soy estudiante, ella es inteligente, somos de México, son las cuatro",
           "2": "estoy cansado, ella está feliz, estamos en casa"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "СМЫСЛ МЕНЯЕТСЯ от выбора ser или estar!",
-          "",
-          "ser aburrido = быть скучным           Нажми 1",
-          "estar aburrido = быть скучающим (сейчас)",
-          "",
-          "ser listo = быть умным                Нажми 2",
-          "estar listo = быть готовым",
-          "ser malo = быть плохим (характер)",
-          "estar malo = быть больным",
-          "",
-          "СПРЯЖ. SER:                           Нажми 3",
-          "soy, eres, es, somos, son",
-          "",
-          "СПРЯЖ. ESTAR:                         Нажми 4",
-          "estoy, estás, está, estamos, están",
-          "",
-          "Это два самых важных глагола в испанском.",
-          "Ты будешь встречать их повсюду."
-        ],
-        "pronunciation_mappings": {
-          "1": "ser aburrido, estar aburrido",
-          "2": "ser listo, estar listo, ser malo, estar malo",
-          "3": "soy, eres, es, somos, son",
-          "4": "estoy, estás, está, estamos, están"
-        }
       }
     ]
   },
@@ -468,7 +447,7 @@
     "lesson_id": "008",
     "trigger_word": "café",
     "trigger_card_number": 125,
-    "title": "УРОК 8: GUSTAR И ПОХОЖИЕ ГЛАГОЛЫ",
+    "title": "УРОК 9: GUSTAR И ПОХОЖИЕ ГЛАГОЛЫ",
     "header_color": "green",
     "pages": [
       {
@@ -503,15 +482,54 @@
     ]
   },
   {
-    "lesson_id": "009",
-    "trigger_word": "levantarse",
-    "trigger_card_number": 163,
-    "title": "УРОК 9: ИМПЕРАТИВ И БУДУЩЕЕ С IR",
+    "lesson_id": "058",
+    "trigger_word": "malo",
+    "trigger_card_number": 150,
+    "title": "УРОК 10: SER/ESTAR И СМЫСЛ",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 1,
+        "content": [
+          "СМЫСЛ МЕНЯЕТСЯ от выбора ser или estar!",
+          "",
+          "ser aburrido = быть скучным           Нажми 1",
+          "estar aburrido = быть скучающим (сейчас)",
+          "",
+          "ser listo = быть умным                Нажми 2",
+          "estar listo = быть готовым",
+          "ser malo = быть плохим (характер)",
+          "estar malo = быть больным",
+          "",
+          "СПРЯЖ. SER:                           Нажми 3",
+          "soy, eres, es, somos, son",
+          "",
+          "СПРЯЖ. ESTAR:                         Нажми 4",
+          "estoy, estás, está, estamos, están",
+          "",
+          "Это два самых важных глагола в испанском.",
+          "Ты будешь встречать их повсюду."
+        ],
+        "pronunciation_mappings": {
+          "1": "ser aburrido, estar aburrido",
+          "2": "ser listo, estar listo, ser malo, estar malo",
+          "3": "soy, eres, es, somos, son",
+          "4": "estoy, estás, está, estamos, están"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "009",
+    "trigger_word": "levantarse",
+    "trigger_card_number": 163,
+    "title": "УРОК 11: ИМПЕРАТИВ И БУДУЩЕЕ С IR",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "ПОВЕЛИТЕЛЬНОЕ НАКЛОНЕНИЕ (tú)",
           "",
@@ -541,7 +559,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "БЛИЖАЙШЕЕ БУДУЩЕЕ — ir + a + инфинитив",
           "",
@@ -566,10 +584,19 @@
           "2": "voy, vas, va, vamos, van",
           "3": "estoy hablando, está comiendo"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "059",
+    "trigger_word": "acostarse",
+    "trigger_card_number": 178,
+    "title": "УРОК 12: ВОЗВРАТНЫЕ ГЛАГОЛЫ",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "ВОЗВРАТНЫЕ ГЛАГОЛЫ: действие обращено",
           "на себя. -se уходит вперёд как",

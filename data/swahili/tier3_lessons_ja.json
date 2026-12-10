@@ -4,7 +4,7 @@
     "trigger_word": "mji",
     "trigger_card_number": 1,
     "header_color": "cyan",
-    "title": "第12課：場所は接尾辞で表す",
+    "title": "第18課：場所は接尾辞で表す",
     "pages": [
       {
         "page": 1,
@@ -63,7 +63,7 @@
     "trigger_word": "lugha",
     "trigger_card_number": 1,
     "header_color": "yellow",
-    "title": "第13課：KI-が言語を作る",
+    "title": "第19課：KI-が言語を作る",
     "pages": [
       {
         "page": 1,
@@ -125,11 +125,11 @@
     "trigger_word": "juu",
     "trigger_card_number": 1,
     "header_color": "green",
-    "title": "第14課：上・下・中",
+    "title": "第20課：上・下・中",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "pronunciation_mappings": {
           "1": "Juu ya. Chini ya. Ndani ya. Ninaweka kitabu juu ya meza."
         },
@@ -154,7 +154,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "pronunciation_mappings": {
           "1": "Kaskazini. Kusini. Mashariki. Magharibi.",
           "2": "Kushoto. Kuume."
@@ -179,33 +179,6 @@
           "",
           "音声を確認しましょう:              2を押す"
         ]
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "ここだけに現れる印が二つあります:",
-          "pa と ku、場所のクラスです。",
-          "",
-          "   pa   mahali    場所、ある地点",
-          "   ku   kushoto   左側",
-          "        kuume     右側",
-          "",
-          "聞いてみましょう:                  1を押す",
-          "",
-          "pa は特定の地点を、ku は漠然とした",
-          "方向を指します。どちらも複数形は",
-          "ありません — 場所は場所のままです。",
-          "",
-          "クラスは一致にも効きます:",
-          "mahali pazuri、よい場所。",
-          "",
-          "灰色の欄に ku や pa があれば、その語は",
-          "「もの」ではなく「どこ」です。"
-        ],
-        "pronunciation_mappings": {
-          "1": "Mahali. Kushoto. Kuume."
-        }
       }
     ]
   },
@@ -214,7 +187,7 @@
     "trigger_word": "kujenga",
     "trigger_card_number": 1,
     "header_color": "red",
-    "title": "第15課：完了形 -ME-",
+    "title": "第22課：完了形 -ME-",
     "pages": [
       {
         "page": 1,
@@ -224,7 +197,7 @@
           "2": "Amefika. Tumemaliza."
         },
         "content": [
-          "第6課で少し味わいましたね。今度は自分のもの",
+          "第9課で少し味わいましたね。今度は自分のもの",
           "に。 -me- という玉は「完了」を表し、その結果",
           "が 目の前にあるのです:",
           "",
@@ -266,6 +239,42 @@
           "の仕組みは、Pareto 1 の否定レッスンで",
           "登場します。"
         ]
+      }
+    ]
+  },
+  {
+    "lesson_id": "056",
+    "trigger_word": "mahali",
+    "trigger_card_number": 21,
+    "title": "第21課：場所のクラス",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "ここだけに現れる印が二つあります:",
+          "pa と ku、場所のクラスです。",
+          "",
+          "   pa   mahali    場所、ある地点",
+          "   ku   kushoto   左側",
+          "        kuume     右側",
+          "",
+          "聞いてみましょう:                  1を押す",
+          "",
+          "pa は特定の地点を、ku は漠然とした",
+          "方向を指します。どちらも複数形は",
+          "ありません — 場所は場所のままです。",
+          "",
+          "クラスは一致にも効きます:",
+          "mahali pazuri、よい場所。",
+          "",
+          "灰色の欄に ku や pa があれば、その語は",
+          "「もの」ではなく「どこ」です。"
+        ],
+        "pronunciation_mappings": {
+          "1": "Mahali. Kushoto. Kuume."
+        }
       }
     ]
   }

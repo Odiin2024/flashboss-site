@@ -8,7 +8,7 @@
       "cluster_id": "T1-C1", "tier": 1, "slug": "cluster1_1_forms_identity", "name": "Forms: identity", "name_de": "Formulare: Identität", "name_es": "Formularios: identidad", "name_ja": "書式: 身元", "name_zh": "身份表单", "name_ru": "Формы: Идентичность", "name_ar": "الاستمارات: الهوية",
       "cards": [
         {"n": 1, "TargetWord": "surname", "definition": "the family name shared by members of a family, written after the first name", "pos": "noun", "TriggerLesson": "001"},
-        {"n": 2, "TargetWord": "given name", "definition": "your first name, the personal name chosen for you at birth", "pos": "noun", "TriggerLesson": "002"},
+        {"n": 2, "TargetWord": "given name", "definition": "your first name, the personal name chosen for you at birth", "pos": "noun"},
         {"n": 3, "TargetWord": "title", "definition": "a word placed before your name to show your status, such as Mr., Mrs., Ms., or Dr.", "pos": "noun", "definition_gb": "a word placed before your name to show your status, such as Mr, Mrs, Ms, or Dr"},
         {"n": 4, "TargetWord": "date of birth", "definition": "the day, month, and year you were born, often written as MM/DD/YYYY", "pos": "noun", "definition_gb": "the day, month, and year you were born, often written as DD/MM/YYYY"},
         {"n": 5, "TargetWord": "gender", "definition": "whether you are male or female, as asked on official forms", "pos": "noun"},
@@ -32,14 +32,14 @@
     {
       "cluster_id": "T1-C2", "tier": 1, "slug": "cluster1_2_forms_address", "name": "Forms: address", "name_de": "Formulare: Anschrift", "name_es": "Formularios: dirección", "name_ja": "書式: 住所", "name_zh": "地址表单", "name_ru": "Формы: Адрес", "name_ar": "الاستمارات: العنوان",
       "cards": [
-        {"n": 21, "TargetWord": "permanent address", "definition": "the fixed address where you normally live, not a temporary one", "pos": "noun", "TriggerLesson": "003"},
+        {"n": 21, "TargetWord": "permanent address", "definition": "the fixed address where you normally live, not a temporary one", "pos": "noun"},
         {"n": 22, "TargetWord": "temporary address", "definition": "an address where you are staying for a short time only", "pos": "noun"},
         {"n": 23, "TargetWord": "ZIP code", "definition": "the group of numbers added to an address to help sort mail", "pos": "noun", "TargetWord_gb": "postcode", "definition_gb": "the group of letters and numbers added to an address to help sort mail"},
         {"n": 24, "TargetWord": "landline", "definition": "a telephone connected by wire to a fixed location, not a mobile phone", "pos": "noun"},
-        {"n": 25, "TargetWord": "cell phone", "definition": "a phone you carry with you, not connected to a fixed line", "pos": "noun", "TargetWord_gb": "mobile"},
+        {"n": 25, "TargetWord": "cell phone", "definition": "a phone you carry with you, not connected to a fixed line", "pos": "noun", "TriggerLesson": "002", "TargetWord_gb": "mobile"},
         {"n": 26, "TargetWord": "email address", "definition": "the address used to send and receive electronic messages", "pos": "noun"},
         {"n": 27, "TargetWord": "emergency contact", "definition": "a person to call if something serious happens to you", "pos": "noun"},
-        {"n": 28, "TargetWord": "forwarding address", "definition": "a new address where your mail should be sent after you move", "pos": "noun", "definition_gb": "a new address where your post should be sent after you move"},
+        {"n": 28, "TargetWord": "forwarding address", "definition": "a new address where your mail should be sent after you move", "pos": "noun", "TriggerLesson": "003", "definition_gb": "a new address where your post should be sent after you move"},
         {"n": 29, "TargetWord": "residence", "definition": "the place where someone lives, especially as used on official forms", "pos": "noun"},
         {"n": 30, "TargetWord": "care of", "definition": "used in an address to show the letter should go through another person", "pos": "prep"},
         {"n": 31, "TargetWord": "county", "definition": "a region or area within a country, sometimes needed on address forms", "pos": "noun"},

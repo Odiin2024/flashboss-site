@@ -8,220 +8,133 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 7,
+        "total_pages": 2,
         "content": [
-          "¡Empecemos! La pronunciación alemana es",
-          "regular y lógica. Primero, las vocales:",
+          "¡Hola! El alemán se escribe casi siempre",
+          "tal como suena. Aprende unas pocas letras",
+          "y podrás leer todas las tarjetas.",
           "",
-          "a → como en casa                   Presiona 1",
-          "   Mann, Tag, alt",
+          "Casi todas las letras suenan como esperas.",
+          "Estas cuatro no:",
           "",
-          "e → como en mesa                   Presiona 2",
-          "   essen, Bett, echt",
+          "w → v, dientes sobre el labio      Presiona 1",
+          "   wir, Wasser, Welt",
           "",
-          "i → como en sí                     Presiona 3",
-          "   vier, Kino, wir",
+          "v → como una f                     Presiona 2",
+          "   vier, Vater, von",
           "",
-          "o → como en todo                   Presiona 4",
-          "   Sohn, rot, Boot",
+          "z → como la ts de «tsunami»        Presiona 3",
+          "   Zeit, zehn, zu",
           "",
-          "u → como en luna                   Presiona 5",
-          "   Uhr, Mut, Buch"
+          "j → como la y de «yo», no jota     Presiona 4",
+          "   ja, Jahr, jetzt"
         ],
         "pronunciation": "Lektion eins",
         "pronunciation_mappings": {
-          "1": "Mann, Tag, alt",
-          "2": "essen, Bett, echt",
-          "3": "vier, Kino, wir",
-          "4": "Sohn, rot, Boot",
-          "5": "Uhr, Mut, Buch"
+          "1": "wir, Wasser, Welt",
+          "2": "vier, Vater, von",
+          "3": "Zeit, zehn, zu",
+          "4": "ja, Jahr, jetzt"
         }
       },
       {
         "page": 2,
-        "total_pages": 7,
+        "total_pages": 2,
         "content": [
-          "EL UMLAUT (los dos puntos) cambia la vocal:",
+          "Dos parejas se parecen mucho, pero",
+          "suenan muy distinto. Fíjate en el orden",
+          "de las letras:",
+          "",
+          "ei → «ai», como en «hay»           Presiona 1",
+          "   mein, nein, Zeit",
+          "",
+          "ie → una i larga, como en «sí»     Presiona 2",
+          "   Liebe, vier, wie",
+          "",
+          "Cada tarjeta dice su palabra. Escucha y",
+          "repítela: la voz es tu maestra.",
+          "",
+          "Las diéresis (ä ö ü) y las demás parejas",
+          "de vocales tienen su lección muy pronto."
+        ],
+        "pronunciation_mappings": {
+          "1": "mein, nein, Zeit",
+          "2": "Liebe, vier, wie"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "068",
+    "trigger_word": "wollen",
+    "trigger_card_number": 24,
+    "title": "LECCIÓN 2: DIÉRESIS Y DIPTONGOS",
+    "header_color": "cyan",
+    "unless_tier0": true,
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "Tres vocales llevan dos puntos. Cambian",
+          "el sonido y el sentido: schon es «ya»,",
+          "schön es «bonito».",
           "",
           "ä → como la e de mesa              Presiona 1",
           "   Käse, Mädchen, Männer",
           "",
-          "ö → di 'e' con labios de 'o'       Presiona 2",
+          "ö → di «e» con labios de «o»       Presiona 2",
           "   schön, hören, können",
           "",
-          "ü → di 'i' con labios de 'u'       Presiona 3",
-          "   über, Tür, Übung",
+          "ü → di «i» con labios de «u»       Presiona 3",
+          "   über, Tür, fünf",
           "",
-          "OJO: ¿sin umlauts en tu teclado? Usa ae, oe,",
-          "ue (Käse = Kaese, schön = schoen, Tür = Tuer)",
+          "ß → una ss fuerte, nunca una b     Presiona 4",
+          "   Straße, groß, Fuß",
           "",
-          "ß (Eszett) → suena como ss         Presiona 4",
-          "   Straße, groß, Fuß"
+          "¿Sin diéresis en el teclado? Escribe ae,",
+          "oe, ue: Kaese, schoen, Tuer."
         ],
         "pronunciation_mappings": {
           "1": "Käse, Mädchen, Männer",
           "2": "schön, hören, können",
-          "3": "über, Tür, Übung",
+          "3": "über, Tür, fünf",
           "4": "Straße, groß, Fuß"
         }
       },
       {
-        "page": 3,
-        "total_pages": 7,
+        "page": 2,
+        "total_pages": 2,
         "content": [
-          "Consonantes conocidas que en alemán",
-          "suenan distinto:",
+          "Algunas parejas se funden en un sonido:",
           "",
-          "w → v inglesa (labio y dientes)    Presiona 1",
-          "   Wasser, Welt, wir",
+          "au → como «au» en «causa»          Presiona 1",
+          "   Haus, braun, Auto",
           "",
-          "v → suena como f                   Presiona 2",
-          "   Vater, vier, von",
+          "eu y äu → como «oy» en «hoy»       Presiona 2",
+          "   neu, heute, Häuser",
           "",
-          "j → como la y de 'yo'              Presiona 3",
-          "   ja, Jahr, jetzt",
+          "Dos grafías, un sonido: Haus es una casa,",
+          "Häuser son muchas, y la vocal cambia",
+          "con ellas.",
           "",
-          "z → como 'ts'                      Presiona 4",
-          "   Zeit, zehn, zu",
-          "",
-          "ch → entre 'j' y 'sh'              Presiona 5",
-          "   ich, acht, auch"
+          "¿Tres vocales seguidas? Lee la pareja",
+          "y luego la última sola:            Presiona 3",
+          "   Frauen, bauen, teuer"
         ],
         "pronunciation_mappings": {
-          "1": "Wasser, Welt, wir",
-          "2": "Vater, vier, von",
-          "3": "ja, Jahr, jetzt",
-          "4": "Zeit, zehn, zu",
-          "5": "ich, acht, auch"
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 7,
-        "content": [
-          "Combinaciones de vocales del alemán:",
-          "",
-          "au = como 'au' de 'auto'           Presiona 1",
-          "   braun, Haus, Auto",
-          "",
-          "ei / ai = como 'ai' de 'aire'      Presiona 2",
-          "   ein, mein, Mai",
-          "",
-          "eu / äu = como 'oy' de 'hoy'       Presiona 3",
-          "   neu, heute, Deutsch",
-          "",
-          "ie = 'i' larga (nunca 'ie')        Presiona 4",
-          "   Liebe, Tier, Spiel",
-          "",
-          "COMBINACIONES TRAICIONERAS:        Presiona 5",
-          "aue: Frauen, bauen, klauen",
-          "eue: teuer, Steuer, Abenteuer"
-        ],
-        "pronunciation_mappings": {
-          "1": "braun, Haus, Auto",
-          "2": "ein, mein, Mai",
-          "3": "neu, heute, Deutsch",
-          "4": "Liebe, Tier, Spiel",
-          "5": "Frauen, bauen, klauen, teuer, Steuer, Abenteuer"
-        }
-      },
-      {
-        "page": 5,
-        "total_pages": 7,
-        "content": [
-          "TERMINACIONES EN EL HABLA NATURAL:",
-          "",
-          "-en → casi no se pronuncia         Presiona 1",
-          "   sprechen → 'sprech'n'",
-          "   haben → 'hab'n'",
-          "",
-          "-e → una 'e' débil, casi muda      Presiona 2",
-          "   Katze → 'KAT-se'",
-          "   bitte → 'BI-te'",
-          "",
-          "-er → 'r' suavizada, casi 'a'      Presiona 3",
-          "   Vater → 'Vata'",
-          "   Mutter → 'Mutta'",
-          "",
-          "La última letra se endurece:",
-          "   b → p:  gab, Urlaub, halb",
-          "   d → t:  Rad, Kind, Hund",
-          "   g → k:  Tag, Zug, weg           Presiona 4"
-        ],
-        "pronunciation_mappings": {
-          "1": "sprechen, haben",
-          "2": "Katze, bitte",
-          "3": "Vater, Mutter",
-          "4": "gab, Urlaub, halb, Rad, Kind, Hund, Tag, Zug, weg"
-        }
-      },
-      {
-        "page": 6,
-        "total_pages": 7,
-        "content": [
-          "Las sílabas se cortan de otro modo.",
-          "Ojo con 'sh' y 'th' dentro de la palabra:",
-          "",
-          "s + h = ..s + h.. (¡nunca 'sh'!)   Presiona 1",
-          "   bisher → bis-her (no 'bi-sher')",
-          "   Gasheizung → gas-heizung",
-          "",
-          "t + h = ..t + h.. (¡nunca 'th'!)   Presiona 2",
-          "   Rathaus → Rat-haus (no 'Ra-thaus')",
-          "   Guthaben → Gut-haben",
-          "",
-          "GRUPOS (¡se oyen las dos letras!):",
-          "",
-          "pf: Pferd, Apfel, Kopf             Presiona 3",
-          "kn: Knie, Knabe, Knopf             Presiona 4",
-          "",
-          "ng = UN solo sonido (inglés sing)  Presiona 5",
-          "   singen, lang, Finger (¡sin g en Finger!)"
-        ],
-        "pronunciation_mappings": {
-          "1": "Bisher, Gasheizung",
-          "2": "Rathaus, Guthaben",
-          "3": "Pferd, Apfel, Kopf",
-          "4": "Knie, Knabe, Knopf",
-          "5": "singen, lang, Finger"
-        }
-      },
-      {
-        "page": 7,
-        "total_pages": 7,
-        "content": [
-          "COMBINACIONES ESPECIALES:",
-          "",
-          "sp/st inicial = 'shp'/'sht'         Presiona 1",
-          "   spielen → 'shpielen'",
-          "   Straße → 'shtraße', Student → 'shtudent'",
-          "",
-          "LOS DOS SONIDOS DE 'CH':",
-          "Tras a/o/u/au → j fuerte, atrás     Presiona 2",
-          "   Buch, auch, Dach, noch",
-          "Tras e/i/ä/ö/ü/eu → 'sh' suave      Presiona 3",
-          "   ich, nicht, Bücher, Mädchen",
-          "",
-          "LA 'R' ALEMANA:                     Presiona 4",
-          "Al inicio o en medio: uvular, en la garganta",
-          "   rot, Brot, Frage",
-          "Al final (-er): se suaviza casi a una 'a'",
-          "   Vater → 'Vatah', Mutter → 'Muttah'"
-        ],
-        "pronunciation_mappings": {
-          "1": "spielen, Straße, Student",
-          "2": "Buch, auch, Dach, noch",
-          "3": "ich, nicht, Bücher, Mädchen",
-          "4": "rot, Brot, Frage, Vater, Mutter"
+          "1": "Haus, braun, Auto",
+          "2": "neu, heute, Häuser",
+          "3": "Frauen, bauen, teuer"
         }
       }
     ]
   },
   {
     "lesson_id": "002",
-    "trigger_word": "dürfen",
-    "trigger_card_number": 4,
-    "title": "LECCIÓN 2: VERBOS MODALES",
+    "trigger_word": "Sprache",
+    "trigger_card_number": 27,
+    "title": "LECCIÓN 4: VERBOS MODALES",
     "header_color": "cyan",
     "pages": [
       {
@@ -253,9 +166,9 @@
   },
   {
     "lesson_id": "003",
-    "trigger_word": "wann",
-    "trigger_card_number": 18,
-    "title": "LECCIÓN 3: PALABRAS DE PREGUNTA",
+    "trigger_word": "Wort",
+    "trigger_card_number": 29,
+    "title": "LECCIÓN 5: PALABRAS DE PREGUNTA",
     "header_color": "cyan",
     "pages": [
       {
@@ -287,7 +200,7 @@
     "lesson_id": "004",
     "trigger_word": "Frage",
     "trigger_card_number": 25,
-    "title": "LECCIÓN 4: GÉNERO Y ARTÍCULOS",
+    "title": "LECCIÓN 3: GÉNERO Y ARTÍCULOS",
     "header_color": "cyan",
     "pages": [
       {
@@ -344,12 +257,12 @@
     "lesson_id": "005",
     "trigger_word": "eins",
     "trigger_card_number": 33,
-    "title": "LECCIÓN 5: LOS NÚMEROS EN ALEMÁN",
+    "title": "LECCIÓN 6: LOS NÚMEROS EN ALEMÁN",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "NÚMEROS BÁSICOS (1-12):",
           "",
@@ -379,7 +292,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "CONSEJOS DE PRONUNCIACIÓN:",
           "",
@@ -405,36 +318,6 @@
           "2": "Es ist drei Uhr. Es ist halb vier.",
           "3": "zwanzig, vierzig, hundert, sechstausend, zweitausendsechshundertachtundzwanzig"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "ORDINALES (primero, segundo, tercero...):",
-          "",
-          "1-19: -te (ojo con 1º, 3º y 7º)    Presiona 1",
-          "erste (1º)     vierte (4º)    siebte (7º)",
-          "zweite (2º)    fünfte (5º)    achte (8º)",
-          "dritte (3º)    sechste (6º)   neunte (9º)",
-          "",
-          "20+: agrega -ste al número:        Presiona 2",
-          "zwanzigste (20º), einundzwanzigste (21º)",
-          "dreißigste (30º), hundertste (100º)",
-          "",
-          "COMO ADJETIVOS (con terminación):  Presiona 3",
-          "der erste Mann (el primer hombre)",
-          "die zweite Frau (la segunda mujer)",
-          "das dritte Kind (el tercer niño)",
-          "",
-          "LAS FECHAS usan ordinales:         Presiona 4",
-          "Am dritten Mai. (El tres de mayo)"
-        ],
-        "pronunciation_mappings": {
-          "1": "erste, zweite, dritte, vierte, fünfte, sechste, siebte, achte, neunte",
-          "2": "zwanzigste, einundzwanzigste, dreißigste, hundertste",
-          "3": "der erste Mann, die zweite Frau, das dritte Kind",
-          "4": "Am dritten Mai"
-        }
       }
     ]
   },
@@ -442,7 +325,7 @@
     "lesson_id": "006",
     "trigger_word": "antworten",
     "trigger_card_number": 68,
-    "title": "LECCIÓN 6: EL PRESENTE",
+    "title": "LECCIÓN 7: EL PRESENTE",
     "header_color": "cyan",
     "pages": [
       {
@@ -476,7 +359,7 @@
     "lesson_id": "007",
     "trigger_word": "Geld",
     "trigger_card_number": 190,
-    "title": "LECCIÓN 7: LA NEGACIÓN",
+    "title": "LECCIÓN 8: LA NEGACIÓN",
     "header_color": "cyan",
     "pages": [
       {

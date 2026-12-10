@@ -4,7 +4,7 @@
     "trigger_word": "mji",
     "trigger_card_number": 1,
     "header_color": "cyan",
-    "title": "LEKTION 12: ORT IST EIN SUFFIX",
+    "title": "LEKTION 18: ORT IST EIN SUFFIX",
     "pages": [
       {
         "page": 1,
@@ -63,7 +63,7 @@
     "trigger_word": "lugha",
     "trigger_card_number": 1,
     "header_color": "yellow",
-    "title": "LEKTION 13: KI MACHT SPRACHE",
+    "title": "LEKTION 19: KI MACHT SPRACHE",
     "pages": [
       {
         "page": 1,
@@ -125,11 +125,11 @@
     "trigger_word": "juu",
     "trigger_card_number": 1,
     "header_color": "green",
-    "title": "LEKTION 14: OBEN, UNTEN, DRINNEN",
+    "title": "LEKTION 20: OBEN, UNTEN, DRINNEN",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "pronunciation_mappings": {
           "1": "Juu ya. Chini ya. Ndani ya. Ninaweka kitabu juu ya meza."
         },
@@ -154,7 +154,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "pronunciation_mappings": {
           "1": "Kaskazini. Kusini. Mashariki. Magharibi.",
           "2": "Kushoto. Kuume."
@@ -179,33 +179,6 @@
           "",
           "Hör sie dir an:                   Drücke 2"
         ]
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "Zwei Kürzel gibt es hier und sonst kaum",
-          "irgendwo: pa und ku, die Ortsklassen.",
-          "",
-          "   pa   mahali    ein Ort, eine Stelle",
-          "   ku   kushoto   die linke Seite",
-          "        kuume     die rechte Seite",
-          "",
-          "Hör sie dir an:                   Drücke 1",
-          "",
-          "pa zeigt auf eine bestimmte Stelle, ku",
-          "auf eine allgemeine Richtung. Keines",
-          "hat einen Plural — ein Ort ist ein Ort.",
-          "",
-          "Die Klasse steuert auch die Angleichung:",
-          "mahali pazuri, ein guter Ort.",
-          "",
-          "Steht ku oder pa im grauen Feld, ist das",
-          "Wort ein Wo, kein Was."
-        ],
-        "pronunciation_mappings": {
-          "1": "Mahali. Kushoto. Kuume."
-        }
       }
     ]
   },
@@ -214,7 +187,7 @@
     "trigger_word": "kujenga",
     "trigger_card_number": 1,
     "header_color": "red",
-    "title": "LEKTION 15: SCHON FERTIG: -ME-",
+    "title": "LEKTION 22: SCHON FERTIG: -ME-",
     "pages": [
       {
         "page": 1,
@@ -224,7 +197,7 @@
           "2": "Amefika. Tumemaliza."
         },
         "content": [
-          "Du hast es in Lektion 6 probiert. Jetzt mach",
+          "Du hast es in Lektion 9 probiert. Jetzt mach",
           "es dir zu eigen. Die Perle -me- bedeutet",
           "FERTIG, und das Ergebnis steht vor dir:",
           "",
@@ -266,6 +239,42 @@
           "Maschine kommt mit den Verneinungslektionen",
           "in Pareto 1."
         ]
+      }
+    ]
+  },
+  {
+    "lesson_id": "056",
+    "trigger_word": "mahali",
+    "trigger_card_number": 21,
+    "title": "LEKTION 21: DIE ORTSKLASSEN",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "Zwei Kürzel gibt es hier und sonst kaum",
+          "irgendwo: pa und ku, die Ortsklassen.",
+          "",
+          "   pa   mahali    ein Ort, eine Stelle",
+          "   ku   kushoto   die linke Seite",
+          "        kuume     die rechte Seite",
+          "",
+          "Hör sie dir an:                   Drücke 1",
+          "",
+          "pa zeigt auf eine bestimmte Stelle, ku",
+          "auf eine allgemeine Richtung. Keines",
+          "hat einen Plural — ein Ort ist ein Ort.",
+          "",
+          "Die Klasse steuert auch die Angleichung:",
+          "mahali pazuri, ein guter Ort.",
+          "",
+          "Steht ku oder pa im grauen Feld, ist das",
+          "Wort ein Wo, kein Was."
+        ],
+        "pronunciation_mappings": {
+          "1": "Mahali. Kushoto. Kuume."
+        }
       }
     ]
   }

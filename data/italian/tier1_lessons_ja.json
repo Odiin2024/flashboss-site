@@ -8,7 +8,7 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 6,
+        "total_pages": 2,
         "content": [
           "ようこそ！イタリア語はほぼ表音的で、",
           "文字はほとんどいつも同じ音を表します。",
@@ -40,36 +40,7 @@
       },
       {
         "page": 2,
-        "total_pages": 6,
-        "content": [
-          "E と O には2種類の音があります：",
-          "広い音（口を大きく）と狭い音です。",
-          "",
-          "   è  広いエ（口を大きく開ける）       1を押す",
-          "      è（～である）, bene, sette, caffè",
-          "   é  狭いエ（口の開きを小さく）       2を押す",
-          "      e（そして）, sera, tre, perché",
-          "",
-          "   ò  広いオ（口を縦に大きく）         3を押す",
-          "      ho（私は持つ）, otto, cosa, però",
-          "   ó  狭いオ（唇を丸くすぼめる）       4を押す",
-          "      o（または）, sole, nome, ora",
-          "",
-          "つづりで区別できるのは語末の母音だけ：",
-          "caffè, perché。それ以外は耳で覚えます。",
-          "地域による違いもあり、どちらの発音でも",
-          "ちゃんと通じます。"
-        ],
-        "pronunciation_mappings": {
-          "1": "È. Bene. Sette. Caffè.",
-          "2": "E. Sera. Tre. Perché.",
-          "3": "Ho. Otto. Cosa. Però.",
-          "4": "O. Sole. Nome. Ora."
-        }
-      },
-      {
-        "page": 3,
-        "total_pages": 6,
+        "total_pages": 2,
         "content": [
           "ローマ字読みと違う子音に注意：",
           "",
@@ -97,106 +68,84 @@
           "4": "Gatto. Gusto. Lago.",
           "5": "Gente. Gelato. Magia."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "062",
+    "trigger_word": "martedì",
+    "trigger_card_number": 37,
+    "title": "第5課: 曜日・日付・時刻",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 4,
-        "total_pages": 6,
+        "page": 1,
+        "total_pages": 2,
         "content": [
-          "二重字 — 2文字で1つの音：",
+          "曜日 — 小文字で書きます：              1を押す",
+          "   lunedì, martedì, mercoledì, giovedì,",
+          "   venerdì, sabato, domenica",
+          "   （-dì は「日」の意：アクセント記号を書く）",
           "",
-          "   ch + e/i = 硬い音「ケ・キ」         1を押す",
-          "      chiave, perché, anche",
+          "   lunedì    = 月曜日に（今度の）      2を押す",
+          "   il lunedì = 毎週月曜日に",
           "",
-          "   gh + e/i = 硬い音「ゲ・ギ」         2を押す",
-          "      spaghetti, ghiaccio, lunghi",
+          "月 — これも小文字：                    3を押す",
+          "   gennaio, febbraio, marzo, aprile,",
+          "   maggio, giugno, luglio, agosto,",
+          "   settembre, ottobre, novembre, dicembre",
           "",
-          "   gli =「リャ・リョ」の「リ」         3を押す",
-          "      famiglia, figlio, gli",
-          "",
-          "   gn =「ニャ・ニョ」の「ニ」          4を押す",
-          "      gnocchi, lasagna, ogni",
-          "",
-          "   sc + e/i =「シェ・シ」              5を押す",
-          "      sciare, pesce, scena",
-          "",
-          "それ以外の sc は「スク」：scuola, scopo。"
+          "日付 — il + 数字 + 月：                4を押す",
+          "   il 15 agosto = 8月15日",
+          "   il primo maggio = 5月1日（primo = 1番目）"
         ],
         "pronunciation_mappings": {
-          "1": "Chiave. Perché. Anche.",
-          "2": "Spaghetti. Ghiaccio. Lunghi.",
-          "3": "Famiglia. Figlio. Gli.",
-          "4": "Gnocchi. Lasagna. Ogni.",
-          "5": "Sciare. Pesce. Scena."
+          "1": "Lunedì. Martedì. Mercoledì. Giovedì. Venerdì. Sabato. Domenica.",
+          "2": "Lunedì. Il lunedì.",
+          "3": "Gennaio. Febbraio. Marzo. Aprile. Maggio. Giugno. Luglio. Agosto. Settembre. Ottobre. Novembre. Dicembre.",
+          "4": "Il quindici agosto. Il primo maggio."
         }
       },
       {
-        "page": 5,
-        "total_pages": 6,
+        "page": 2,
+        "total_pages": 2,
         "content": [
-          "重子音 — 同じ子音を2つ重ねる：",
+          "何時ですか？ — che ora è?              1を押す",
+          "   è l'una      = 1時です",
+          "   sono le due  = 2時です",
+          "   sono le otto = 8時です",
+          "   （una には è、ほかは sono）",
           "",
-          "「っ」「ん」のように音を長く保ちます。",
-          "長さで意味が変わります：               1を押す",
+          "分 — e（と）、meno（引く）：           2を押す",
+          "   sono le due e dieci = 2:10",
+          "   sono le due e un quarto = 2:15",
+          "   sono le due e mezzo = 2:30",
+          "   sono le tre meno un quarto = 2:45",
           "",
-          "   nono / nonno         （9番目 / 祖父）",
-          "   capello / cappello   （髪 / 帽子）",
-          "   casa / cassa         （家 / レジ）",
-          "",
-          "アクセントの位置：",
-          "たいていの語は後ろから2番目の音節を",
-          "強く読みます：CA-sa, MAM-ma, LI-bro    2を押す",
-          "",
-          "語末にアクセントがある語は記号で示します：",
-          "città, perché, papà, lunedì。          3を押す",
-          "",
-          "始める前に、もう一つだけ…"
+          "何時に？ — a che ora?                  3を押す",
+          "   all'una = 1時に",
+          "   alle otto = 8時に",
+          "   alle otto di sera = 夜8時に",
+          "   （a + le = alle：あとで詳しく）"
         ],
         "pronunciation_mappings": {
-          "1": "Nono. Nonno. Capello. Cappello. Casa. Cassa.",
-          "2": "Casa. Mamma. Libro.",
-          "3": "Città. Perché. Papà. Lunedì."
-        }
-      },
-      {
-        "page": 6,
-        "total_pages": 6,
-        "content": [
-          "イタリア語の文のかたち：",
-          "",
-          "すぐに気づくことが3つあります：",
-          "",
-          "1.「私は」を言わない — 代名詞は省略。",
-          "   誰のことかは動詞の語尾で分かります：",
-          "   ho = 私は持つ、hai = 君は持つ       1を押す",
-          "   つまり「Ho una cosa」= 物を1つ持っている",
-          "",
-          "2. 形容詞は名詞の後ろに置きます：",
-          "   libro rosso = 赤い本                2を押す",
-          "   parola nuova = 新しい単語",
-          "   （よく使う一部は前に置く — 後の課で）",
-          "",
-          "3. non は動詞の前に置きます：",
-          "   non capisco = 分かりません          3を押す",
-          "   non ho = 持っていません"
-        ],
-        "pronunciation_mappings": {
-          "1": "Ho. Hai. Ho una cosa.",
-          "2": "Libro rosso. Parola nuova.",
-          "3": "Non capisco. Non ho."
+          "1": "Che ora è? È l'una. Sono le due. Sono le otto.",
+          "2": "Sono le due e dieci. Sono le due e un quarto. Sono le due e mezzo. Sono le tre meno un quarto.",
+          "3": "A che ora? All'una. Alle otto. Alle otto di sera."
         }
       }
     ]
   },
   {
     "lesson_id": "004",
-    "trigger_word": "grazie",
-    "trigger_card_number": 5,
-    "title": "第2課: あいさつと疑問詞",
+    "trigger_word": "e",
+    "trigger_card_number": 43,
+    "title": "第6課: あいさつと疑問詞",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "あいさつ：",
           "",
@@ -224,7 +173,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "名前を聞く・言う：                     1を押す",
           "   come ti chiami? = 名前は何ていうの？",
@@ -249,43 +198,14 @@
           "2": "Per favore. Grazie. Prego. Scusa.",
           "3": "Non capisco. Puoi ripetere? Più lentamente. Come si dice?"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "疑問詞 — 1つはもう知っていますね：",
-          "come? = どう？（come stai?）",
-          "",
-          "   chi?    = 誰？                      1を押す",
-          "      chi è? = 誰ですか？",
-          "   cosa?   = 何？                      2を押す",
-          "      cos'è? = それは何？",
-          "   dove?   = どこ？                    3を押す",
-          "      dov'è? = どこにある？",
-          "   quando? = いつ？                    4を押す",
-          "      quando arrivi? = いつ着くの？",
-          "   perché? = なぜ？（「なぜなら」も）  5を押す",
-          "      perché no? = なぜいけないの？",
-          "   quanto? = いくら？どれだけ？        6を押す",
-          "      quanto costa? = いくらですか？"
-        ],
-        "pronunciation_mappings": {
-          "1": "Chi? Chi è?",
-          "2": "Cosa? Cos'è?",
-          "3": "Dove? Dov'è?",
-          "4": "Quando? Quando arrivi?",
-          "5": "Perché? Perché no?",
-          "6": "Quanto? Quanto costa?"
-        }
       }
     ]
   },
   {
     "lesson_id": "002",
-    "trigger_word": "favore",
-    "trigger_card_number": 10,
-    "title": "第3課: 冠詞と省略",
+    "trigger_word": "euro",
+    "trigger_card_number": 35,
+    "title": "第4課: 冠詞と省略",
     "header_color": "green",
     "pages": [
       {
@@ -350,15 +270,52 @@
     ]
   },
   {
-    "lesson_id": "003",
-    "trigger_word": "come",
-    "trigger_card_number": 13,
-    "title": "第4課: ESSERE、AVERE、C'È",
+    "lesson_id": "064",
+    "trigger_word": "quello",
+    "trigger_card_number": 62,
+    "title": "第10課: これ・あれ:questo, quello",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 1,
+        "content": [
+          "QUESTO =「この」— 4つの形：            1を押す",
+          "   questo libro, questa casa,",
+          "   questi libri, queste case",
+          "   quest'anno = 今年（母音の前）",
+          "",
+          "QUELLO =「あの」— 名詞につく定冠詞に",
+          "合わせて形が変わります：               2を押す",
+          "   quel libro     (il libro)",
+          "   quello zio     (lo zio)",
+          "   quella casa    (la casa)",
+          "   quell'amico    (l'amico)",
+          "   quei libri     (i libri)",
+          "   quegli amici   (gli amici)",
+          "   quelle case    (le case)",
+          "",
+          "単独では quello：quello è mio!         3を押す",
+          "   = あれは私のだ！"
+        ],
+        "pronunciation_mappings": {
+          "1": "Questo libro. Questa casa. Questi libri. Queste case. Quest'anno.",
+          "2": "Quel libro. Quello zio. Quella casa. Quell'amico. Quei libri. Quegli amici. Quelle case.",
+          "3": "Quello è mio!"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "003",
+    "trigger_word": "essere",
+    "trigger_card_number": 65,
+    "title": "第11課: ESSERE、AVERE、C'È",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "ESSERE =「～である」                   1を押す",
           "",
@@ -386,7 +343,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "ESSERE は「何であるか」を言います：    1を押す",
           "   è a casa    = 彼は家にいます",
@@ -409,77 +366,19 @@
           "3": "Sto bene. Come stai?",
           "4": "Sto a casa."
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 4,
-        "content": [
-          "AVERE =「持つ」                        1を押す",
-          "",
-          "   io        ho        私は持つ",
-          "   tu        hai       君は持つ",
-          "   lui, lei  ha        彼／彼女は持つ",
-          "   noi       abbiamo   私たちは持つ",
-          "   voi       avete     君たちは持つ",
-          "   loro      hanno     彼らは持つ",
-          "",
-          "h は無音 — 決して発音しません：        2を押す",
-          "   ho, hai, ha, hanno",
-          "   （hanno は anno「年」と同じ音）",
-          "",
-          "空腹・寒さ・年齢は AVERE で言います：  3を押す",
-          "   ho fame    = お腹がすいた",
-          "   ho freddo  = 寒い",
-          "   ho 30 anni = 30歳です",
-          "      （直訳：30年を持っている）"
-        ],
-        "pronunciation_mappings": {
-          "1": "Io ho. Tu hai. Lui ha. Lei ha. Noi abbiamo. Voi avete. Loro hanno.",
-          "2": "Ho. Hai. Ha. Hanno. Anno.",
-          "3": "Ho fame. Ho freddo. Ho trent'anni."
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "C'È = ～がある    CI SONO = ～がある（複数）",
-          "",
-          "これも ESSERE です：ci（そこに）+ è",
-          "（ある）→ c'è。複数は ci + sono。",
-          "",
-          "   c'è un bar qui?                     1を押す",
-          "      = ここにバールはありますか？",
-          "   ci sono due bar                     2を押す",
-          "      = バールが2軒あります",
-          "",
-          "否定 — non を先頭に：                  3を押す",
-          "   non c'è tempo = 時間がない",
-          "   non ci sono problemi",
-          "      = 問題ありません",
-          "",
-          "人が「いるか」を聞くときにも：         4を押す",
-          "   c'è Marco? = マルコはいますか？"
-        ],
-        "pronunciation_mappings": {
-          "1": "C'è un bar qui?",
-          "2": "Ci sono due bar.",
-          "3": "Non c'è tempo. Non ci sono problemi.",
-          "4": "C'è Marco?"
-        }
       }
     ]
   },
   {
     "lesson_id": "009",
-    "trigger_word": "uno",
-    "trigger_card_number": 23,
-    "title": "第5課: 数字、日付と時刻",
+    "trigger_word": "tre",
+    "trigger_card_number": 25,
+    "title": "第2課: 数字、日付と時刻",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "数字 0～10：                           1を押す",
           "   0 zero      4 quattro    8 otto",
@@ -509,7 +408,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "10の位：                               1を押す",
           "   20 venti       60 sessanta",
@@ -534,61 +433,43 @@
           "2": "Ventuno. Ventotto. Ventitré. Duecento. Duemila.",
           "3": "Primo. Secondo. Terzo. Quarto. Quinto. Sesto. Settimo. Ottavo. Nono. Decimo."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "058",
+    "trigger_word": "sette",
+    "trigger_card_number": 29,
+    "title": "第3課: 開いた e・o と閉じた e・o",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 4,
+        "page": 1,
+        "total_pages": 1,
         "content": [
-          "曜日 — 小文字で書きます：              1を押す",
-          "   lunedì, martedì, mercoledì, giovedì,",
-          "   venerdì, sabato, domenica",
-          "   （-dì は「日」の意：アクセント記号を書く）",
+          "E と O には2種類の音があります：",
+          "広い音（口を大きく）と狭い音です。",
           "",
-          "   lunedì    = 月曜日に（今度の）      2を押す",
-          "   il lunedì = 毎週月曜日に",
+          "   è  広いエ（口を大きく開ける）       1を押す",
+          "      è（～である）, bene, sette, caffè",
+          "   é  狭いエ（口の開きを小さく）       2を押す",
+          "      e（そして）, sera, tre, perché",
           "",
-          "月 — これも小文字：                    3を押す",
-          "   gennaio, febbraio, marzo, aprile,",
-          "   maggio, giugno, luglio, agosto,",
-          "   settembre, ottobre, novembre, dicembre",
+          "   ò  広いオ（口を縦に大きく）         3を押す",
+          "      ho（私は持つ）, otto, cosa, però",
+          "   ó  狭いオ（唇を丸くすぼめる）       4を押す",
+          "      o（または）, sole, nome, ora",
           "",
-          "日付 — il + 数字 + 月：                4を押す",
-          "   il 15 agosto = 8月15日",
-          "   il primo maggio = 5月1日（primo = 1番目）"
+          "つづりで区別できるのは語末の母音だけ：",
+          "caffè, perché。それ以外は耳で覚えます。",
+          "地域による違いもあり、どちらの発音でも",
+          "ちゃんと通じます。"
         ],
         "pronunciation_mappings": {
-          "1": "Lunedì. Martedì. Mercoledì. Giovedì. Venerdì. Sabato. Domenica.",
-          "2": "Lunedì. Il lunedì.",
-          "3": "Gennaio. Febbraio. Marzo. Aprile. Maggio. Giugno. Luglio. Agosto. Settembre. Ottobre. Novembre. Dicembre.",
-          "4": "Il quindici agosto. Il primo maggio."
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "何時ですか？ — che ora è?              1を押す",
-          "   è l'una      = 1時です",
-          "   sono le due  = 2時です",
-          "   sono le otto = 8時です",
-          "   （una には è、ほかは sono）",
-          "",
-          "分 — e（と）、meno（引く）：           2を押す",
-          "   sono le due e dieci = 2:10",
-          "   sono le due e un quarto = 2:15",
-          "   sono le due e mezzo = 2:30",
-          "   sono le tre meno un quarto = 2:45",
-          "",
-          "何時に？ — a che ora?                  3を押す",
-          "   all'una = 1時に",
-          "   alle otto = 8時に",
-          "   alle otto di sera = 夜8時に",
-          "   （a + le = alle：次の課で詳しく）"
-        ],
-        "pronunciation_mappings": {
-          "1": "Che ora è? È l'una. Sono le due. Sono le otto.",
-          "2": "Sono le due e dieci. Sono le due e un quarto. Sono le due e mezzo. Sono le tre meno un quarto.",
-          "3": "A che ora? All'una. Alle otto. Alle otto di sera."
+          "1": "È. Bene. Sette. Caffè.",
+          "2": "E. Sera. Tre. Perché.",
+          "3": "Ho. Otto. Cosa. Però.",
+          "4": "O. Sole. Nome. Ora."
         }
       }
     ]
@@ -597,7 +478,7 @@
     "lesson_id": "006",
     "trigger_word": "di",
     "trigger_card_number": 46,
-    "title": "第6課: 前置詞と冠詞の結合",
+    "title": "第7課: 前置詞と冠詞の結合",
     "header_color": "green",
     "pages": [
       {
@@ -662,15 +543,118 @@
     ]
   },
   {
-    "lesson_id": "050",
-    "trigger_word": "mio",
-    "trigger_card_number": 63,
-    "title": "第7課: 所有形容詞と家族",
+    "lesson_id": "059",
+    "trigger_word": "anche",
+    "trigger_card_number": 54,
+    "title": "第8課: 二文字の音と二重子音",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
+        "content": [
+          "二重字 — 2文字で1つの音：",
+          "",
+          "   ch + e/i = 硬い音「ケ・キ」         1を押す",
+          "      chiave, perché, anche",
+          "",
+          "   gh + e/i = 硬い音「ゲ・ギ」         2を押す",
+          "      spaghetti, ghiaccio, lunghi",
+          "",
+          "   gli =「リャ・リョ」の「リ」         3を押す",
+          "      famiglia, figlio, gli",
+          "",
+          "   gn =「ニャ・ニョ」の「ニ」          4を押す",
+          "      gnocchi, lasagna, ogni",
+          "",
+          "   sc + e/i =「シェ・シ」              5を押す",
+          "      sciare, pesce, scena",
+          "",
+          "それ以外の sc は「スク」：scuola, scopo。"
+        ],
+        "pronunciation_mappings": {
+          "1": "Chiave. Perché. Anche.",
+          "2": "Spaghetti. Ghiaccio. Lunghi.",
+          "3": "Famiglia. Figlio. Gli.",
+          "4": "Gnocchi. Lasagna. Ogni.",
+          "5": "Sciare. Pesce. Scena."
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "重子音 — 同じ子音を2つ重ねる：",
+          "",
+          "「っ」「ん」のように音を長く保ちます。",
+          "長さで意味が変わります：               1を押す",
+          "",
+          "   nono / nonno         （9番目 / 祖父）",
+          "   capello / cappello   （髪 / 帽子）",
+          "   casa / cassa         （家 / レジ）",
+          "",
+          "アクセントの位置：",
+          "たいていの語は後ろから2番目の音節を",
+          "強く読みます：CA-sa, MAM-ma, LI-bro    2を押す",
+          "",
+          "語末にアクセントがある語は記号で示します：",
+          "città, perché, papà, lunedì。          3を押す"
+        ],
+        "pronunciation_mappings": {
+          "1": "Nono. Nonno. Capello. Cappello. Casa. Cassa.",
+          "2": "Casa. Mamma. Libro.",
+          "3": "Città. Perché. Papà. Lunedì."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "060",
+    "trigger_word": "mai",
+    "trigger_card_number": 56,
+    "title": "第9課: イタリア語の文のかたち",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "イタリア語の文のかたち：",
+          "",
+          "すぐに気づくことが3つあります：",
+          "",
+          "1.「私は」を言わない — 代名詞は省略。",
+          "   誰のことかは動詞の語尾で分かります：",
+          "   ho = 私は持つ、hai = 君は持つ       1を押す",
+          "   つまり「Ho una cosa」= 物を1つ持っている",
+          "",
+          "2. 形容詞は名詞の後ろに置きます：",
+          "   libro rosso = 赤い本                2を押す",
+          "   parola nuova = 新しい単語",
+          "   （よく使う一部は前に置く — 後の課で）",
+          "",
+          "3. non は動詞の前に置きます：",
+          "   non capisco = 分かりません          3を押す",
+          "   non ho = 持っていません"
+        ],
+        "pronunciation_mappings": {
+          "1": "Ho. Hai. Ho una cosa.",
+          "2": "Libro rosso. Parola nuova.",
+          "3": "Non capisco. Non ho."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "050",
+    "trigger_word": "famiglia",
+    "trigger_card_number": 112,
+    "title": "第16課: 所有形容詞と家族",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "「私の」「君の」などは持ち主ではなく、",
           "持たれる「物」に一致します：           1を押す",
@@ -700,7 +684,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "家族のルール：",
           "",
@@ -725,47 +709,86 @@
           "2": "I miei fratelli. Il mio caro padre. Il loro figlio. La mia mamma. Il mio papà.",
           "3": "La mia famiglia. Il mio amico. La mia casa."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "061",
+    "trigger_word": "avere",
+    "trigger_card_number": 67,
+    "title": "第12課: avere(持つ)と c'è",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 2,
         "content": [
-          "QUESTO =「この」— 4つの形：            1を押す",
-          "   questo libro, questa casa,",
-          "   questi libri, queste case",
-          "   quest'anno = 今年（母音の前）",
+          "AVERE =「持つ」                        1を押す",
           "",
-          "QUELLO =「あの」— 名詞につく定冠詞に",
-          "合わせて形が変わります：               2を押す",
-          "   quel libro     (il libro)",
-          "   quello zio     (lo zio)",
-          "   quella casa    (la casa)",
-          "   quell'amico    (l'amico)",
-          "   quei libri     (i libri)",
-          "   quegli amici   (gli amici)",
-          "   quelle case    (le case)",
+          "   io        ho        私は持つ",
+          "   tu        hai       君は持つ",
+          "   lui, lei  ha        彼／彼女は持つ",
+          "   noi       abbiamo   私たちは持つ",
+          "   voi       avete     君たちは持つ",
+          "   loro      hanno     彼らは持つ",
           "",
-          "単独では quello：quello è mio!         3を押す",
-          "   = あれは私のだ！"
+          "h は無音 — 決して発音しません：        2を押す",
+          "   ho, hai, ha, hanno",
+          "   （hanno は anno「年」と同じ音）",
+          "",
+          "空腹・寒さ・年齢は AVERE で言います：  3を押す",
+          "   ho fame    = お腹がすいた",
+          "   ho freddo  = 寒い",
+          "   ho 30 anni = 30歳です",
+          "      （直訳：30年を持っている）"
         ],
         "pronunciation_mappings": {
-          "1": "Questo libro. Questa casa. Questi libri. Queste case. Quest'anno.",
-          "2": "Quel libro. Quello zio. Quella casa. Quell'amico. Quei libri. Quegli amici. Quelle case.",
-          "3": "Quello è mio!"
+          "1": "Io ho. Tu hai. Lui ha. Lei ha. Noi abbiamo. Voi avete. Loro hanno.",
+          "2": "Ho. Hai. Ha. Hanno. Anno.",
+          "3": "Ho fame. Ho freddo. Ho trent'anni."
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "C'È = ～がある    CI SONO = ～がある（複数）",
+          "",
+          "これも ESSERE です：ci（そこに）+ è",
+          "（ある）→ c'è。複数は ci + sono。",
+          "",
+          "   c'è un bar qui?                     1を押す",
+          "      = ここにバールはありますか？",
+          "   ci sono due bar                     2を押す",
+          "      = バールが2軒あります",
+          "",
+          "否定 — non を先頭に：                  3を押す",
+          "   non c'è tempo = 時間がない",
+          "   non ci sono problemi",
+          "      = 問題ありません",
+          "",
+          "人が「いるか」を聞くときにも：         4を押す",
+          "   c'è Marco? = マルコはいますか？"
+        ],
+        "pronunciation_mappings": {
+          "1": "C'è un bar qui?",
+          "2": "Ci sono due bar.",
+          "3": "Non c'è tempo. Non ci sono problemi.",
+          "4": "C'è Marco?"
         }
       }
     ]
   },
   {
     "lesson_id": "005",
-    "trigger_word": "fare",
-    "trigger_card_number": 69,
-    "title": "第8課: 動詞と一致",
+    "trigger_word": "parlare",
+    "trigger_card_number": 90,
+    "title": "第14課: 動詞と一致",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "現在形：語尾 -are, -ere, -ire を外し、",
           "人称ごとの語尾を付けます：",
@@ -794,7 +817,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "-IRE 動詞の多くは -ISC- が入ります：   1を押す",
           "   capire（分かる）、finire（終える）",
@@ -818,35 +841,6 @@
           "2": "Io faccio. Tu fai. Lui fa. Noi facciamo. Voi fate. Loro fanno. Fa caldo.",
           "3": "Parlo. Parlano. Capisco. Capiscono."
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "形容詞は名詞に一致します：",
-          "",
-          "-O 形容詞 — 4つの形：                  1を押す",
-          "   il libro nuovo    la casa nuova",
-          "   i libri nuovi     le case nuove",
-          "",
-          "-E 形容詞 — 2つの形：                  2を押す",
-          "   il libro grande   la casa grande",
-          "   i libri grandi    le case grandi",
-          "",
-          "位置：ふつうは名詞の後ろ。ただし短くて",
-          "よく使う一部の語は前に：bello, buono,",
-          "grande, piccolo, vecchio。",
-          "",
-          "名詞の前で短くなるものも：             3を押す",
-          "   un buon caffè  （buono → buon：un と同じ）",
-          "   un bel ricordo （bello → bel：quel と同じ）",
-          "   buon + giorno = buongiorno!"
-        ],
-        "pronunciation_mappings": {
-          "1": "Il libro nuovo. La casa nuova. I libri nuovi. Le case nuove.",
-          "2": "Il libro grande. La casa grande. I libri grandi. Le case grandi.",
-          "3": "Un buon caffè. Un bel ricordo. Buongiorno!"
-        }
       }
     ]
   },
@@ -854,7 +848,7 @@
     "lesson_id": "051",
     "trigger_word": "potere",
     "trigger_card_number": 70,
-    "title": "第9課: VOLERE、POTERE、DOVERE",
+    "title": "第13課: VOLERE、POTERE、DOVERE",
     "header_color": "green",
     "pages": [
       {
@@ -914,15 +908,53 @@
     ]
   },
   {
-    "lesson_id": "007",
-    "trigger_word": "signore",
-    "trigger_card_number": 126,
-    "title": "第10課: 名詞の性と複数形",
+    "lesson_id": "063",
+    "trigger_word": "domanda",
+    "trigger_card_number": 93,
+    "title": "第15課: 疑問詞",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 1,
+        "content": [
+          "疑問詞 — 1つはもう知っていますね：",
+          "come? = どう？（come stai?）",
+          "",
+          "   chi?    = 誰？                      1を押す",
+          "      chi è? = 誰ですか？",
+          "   cosa?   = 何？                      2を押す",
+          "      cos'è? = それは何？",
+          "   dove?   = どこ？                    3を押す",
+          "      dov'è? = どこにある？",
+          "   quando? = いつ？                    4を押す",
+          "      quando arrivi? = いつ着くの？",
+          "   perché? = なぜ？（「なぜなら」も）  5を押す",
+          "      perché no? = なぜいけないの？",
+          "   quanto? = いくら？どれだけ？        6を押す",
+          "      quanto costa? = いくらですか？"
+        ],
+        "pronunciation_mappings": {
+          "1": "Chi? Chi è?",
+          "2": "Cosa? Cos'è?",
+          "3": "Dove? Dov'è?",
+          "4": "Quando? Quando arrivi?",
+          "5": "Perché? Perché no?",
+          "6": "Quanto? Quanto costa?"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "007",
+    "trigger_word": "signore",
+    "trigger_card_number": 126,
+    "title": "第17課: 名詞の性と複数形",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "名詞は男性か女性のどちらかです。",
           "たいていは語尾で分かります：",
@@ -949,7 +981,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "複数形のつづり：",
           "",
@@ -974,10 +1006,57 @@
           "2": "Parco. Parchi. Tedesco. Tedeschi. Medico. Medici. Unico. Unici. Amico. Amici.",
           "3": "Figlio. Figli. Negozio. Negozi. Bacio. Baci. Occhio. Occhi. Zio. Zii."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "065",
+    "trigger_word": "bravo",
+    "trigger_card_number": 130,
+    "title": "第18課: 形容詞の一致",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "形容詞は名詞に一致します：",
+          "",
+          "-O 形容詞 — 4つの形：                  1を押す",
+          "   il libro nuovo    la casa nuova",
+          "   i libri nuovi     le case nuove",
+          "",
+          "-E 形容詞 — 2つの形：                  2を押す",
+          "   il libro grande   la casa grande",
+          "   i libri grandi    le case grandi",
+          "",
+          "位置：ふつうは名詞の後ろ。ただし短くて",
+          "よく使う一部の語は前に：bello, buono,",
+          "grande, piccolo, vecchio。",
+          "",
+          "名詞の前で短くなるものも：             3を押す",
+          "   un buon caffè  （buono → buon：un と同じ）",
+          "   un bel ricordo （bello → bel：quel と同じ）",
+          "   buon + giorno = buongiorno!"
+        ],
+        "pronunciation_mappings": {
+          "1": "Il libro nuovo. La casa nuova. I libri nuovi. Le case nuove.",
+          "2": "Il libro grande. La casa grande. I libri grandi. Le case grandi.",
+          "3": "Un buon caffè. Un bel ricordo. Buongiorno!"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "066",
+    "trigger_word": "film",
+    "trigger_card_number": 140,
+    "title": "第19課: 名詞の性:例外",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "-a なのに男性（ギリシャ語起源）：      1を押す",
           "   il problema, il sistema, il tema,",

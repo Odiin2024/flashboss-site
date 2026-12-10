@@ -8,7 +8,7 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "インドネシア語へようこそ。",
           "",
@@ -32,7 +32,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "pronunciation_mappings": {
           "1": "Cari. Coba.",
           "2": "Jadi. Juga.",
@@ -59,66 +59,14 @@
           "yは常にyesのy音で、母音に",
           "なりません：saya, ya, ayah."
         ]
-      },
-      {
-        "page": 3,
-        "total_pages": 4,
-        "pronunciation_mappings": {
-          "1": "Besar. Sebentar.",
-          "2": "Enak. Meja."
-        },
-        "content": [
-          "母音 e には二つの役割がありますが、",
-          "ページ上ではどちらか判別できません。",
-          "",
-          "「about」の弱い uh 音                 1を押す",
-          "   besar, 大きい; sebentar, しばらく",
-          "",
-          "明確な eh 音（少ない語で使われる）    2を押す",
-          "   enak, おいしい; meja, 机",
-          "",
-          "他の母音は純粋で短いです。a は father、",
-          "i は machine、o は more、u は rule のよう",
-          "に発音され、どれも滑音になりません。",
-          "",
-          "アクセントは軽いです。英語が一つの音節を",
-          "強く打つところ、インドネシア語では音節を",
-          "均等に保ち、最後から二番目に少し傾きます。"
-        ]
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "pronunciation_mappings": {
-          "1": "Selamat datang!"
-        },
-        "content": [
-          "各カードには語一つと、それを使った文、",
-          "そして簡単な注釈が載っています。注釈には",
-          "語幹や関連語が含まれており、ゆっくり読む",
-          "価値があります。",
-          "",
-          "",
-          "このようなレッスンは、初めて必要になる",
-          "カードで現れます。全26課で五つの階層に",
-          "わたってこの言語の文法全体をカバーして",
-          "います。",
-          "",
-          "次は「こんにちは」「ありがとう」「ごめん",
-          "なさい」のカードです。そこからは難しく",
-          "なく、着実に進みます。",
-          "",
-          "   Selamat datang!                    1を押す",
-          "   ＝ようこそ。"
-        ]
       }
     ]
   },
   {
     "lesson_id": "002",
-    "trigger_word": "kabar",
-    "trigger_card_number": 11,
-    "title": "第2課：大事なものが先",
+    "trigger_word": "orang",
+    "trigger_card_number": 27,
+    "title": "第4課：大事なものが先",
     "header_color": "cyan",
     "pages": [
       {
@@ -171,9 +119,9 @@
   },
   {
     "lesson_id": "003",
-    "trigger_word": "ayo",
-    "trigger_card_number": 20,
-    "title": "第3課：小さな言葉",
+    "trigger_word": "tempat",
+    "trigger_card_number": 40,
+    "title": "第7課：小さな言葉",
     "header_color": "cyan",
     "pages": [
       {
@@ -213,7 +161,7 @@
           "   lagi   また、もっと memang  確かに",
           "   segera すぐに",
           "",
-          "そして数です。第9課で百や千へと",
+          "そして数です。第15課で百や千へと",
           "組み立てていきます。まずは一から十まで：",
           "",
           "",
@@ -225,15 +173,50 @@
     ]
   },
   {
+    "lesson_id": "058",
+    "trigger_word": "semoga",
+    "trigger_card_number": 25,
+    "title": "第2課：カードの見方",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
+        "pronunciation_mappings": {
+          "1": "Selamat datang!"
+        },
+        "content": [
+          "各カードには語一つと、それを使った文、",
+          "そして簡単な注釈が載っています。注釈には",
+          "語幹や関連語が含まれており、ゆっくり読む",
+          "価値があります。",
+          "",
+          "",
+          "このようなレッスンは、初めて必要になる",
+          "カードで現れます。全26課で五つの階層に",
+          "わたってこの言語の文法全体をカバーして",
+          "います。",
+          "",
+          "次は「こんにちは」「ありがとう」「ごめん",
+          "なさい」のカードです。そこからは難しく",
+          "なく、着実に進みます。",
+          "",
+          "   Selamat datang!                    1を押す",
+          "   ＝ようこそ。"
+        ]
+      }
+    ]
+  },
+  {
     "lesson_id": "004",
     "trigger_word": "nama",
     "trigger_card_number": 26,
     "header_color": "cyan",
-    "title": "第4課：人を表す言葉",
+    "title": "第3課：人を表す言葉",
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "インドネシア語の代名詞は形が変わりません。",
           "変わる点は、どの語を使えるかです。",
@@ -257,7 +240,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "「私たち」には二つの言い方があり、",
           "どの席でもこの違いが重要です。",
@@ -278,52 +261,40 @@
           "",
           "   Nama saya Budi. = 私の名前はブディです。"
         ]
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "059",
+    "trigger_word": "negara",
+    "trigger_card_number": 30,
+    "title": "第5課：e の二つの音",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 4,
+        "page": 1,
+        "total_pages": 1,
+        "pronunciation_mappings": {
+          "1": "Besar. Sebentar.",
+          "2": "Enak. Meja."
+        },
         "content": [
-          "三人称の代名詞のうち三つは語尾にもなり、",
-          "名詞の後ろにくっつきます。",
+          "母音 e には二つの役割がありますが、",
+          "ページ上ではどちらか判別できません。",
           "",
-          "   -ku   = 私の    rumahku  = 私の家",
-          "   -mu   = あなたの temanmu  = あなたの友達",
-          "   -nya  = 彼の・彼女の・その、または「その」",
+          "「about」の弱い uh 音                 1を押す",
+          "   besar, 大きい; sebentar, しばらく",
           "",
-          "   Rumahku di Jakarta.",
-          "   = 私の家はジャカルタにあります。",
-          "   Temanmu orang baik.",
-          "   = あなたの友達はいい人です。",
+          "明確な eh 音（少ない語で使われる）    2を押す",
+          "   enak, おいしい; meja, 机",
           "",
-          "-nya はこの言語で最も多用される語尾です。",
-          "「彼の」「彼女の」のほか、すでに話題に",
-          "出たものを指す働きもあり、英語の the の",
-          "ような役割を果たします。",
+          "他の母音は純粋で短いです。a は father、",
+          "i は machine、o は more、u は rule のよう",
+          "に発音され、どれも滑音になりません。",
           "",
-          "   namanya = 彼の名前、または単に「その名前」"
-        ]
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "代名詞はあと二つでそろいます。",
-          "",
-          "   kalian  あなたたち（グループに）",
-          "   beliau  あの方（敬意を込めて）",
-          "",
-          "kalian は唯一の複数の「あなた」です。先生が",
-          "クラスに、あなたが友達二人に使います。",
-          "beliau は先生、年長者、役人に使い、",
-          "自分には決して使いません。",
-          "",
-          "人は orang で数えます：",
-          "",
-          "   seorang teman   = 友達一人",
-          "   dua orang anak  = 子ども二人",
-          "",
-          "se- は「一」の意味です。他の数え方の語は",
-          "第16課で扱います。"
+          "アクセントは軽いです。英語が一つの音節を",
+          "強く打つところ、インドネシア語では音節を",
+          "均等に保ち、最後から二番目に少し傾きます。"
         ]
       }
     ]
@@ -333,11 +304,11 @@
     "trigger_word": "asal",
     "trigger_card_number": 35,
     "header_color": "cyan",
-    "title": "第5課：質問のしかた",
+    "title": "第6課：質問のしかた",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "疑問文には語順の変更も補助動詞も",
           "必要ありません。疑問詞が、答えが入る",
@@ -360,7 +331,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "pronunciation_mappings": {
           "1": "Ada kabar dari dia?"
         },
@@ -384,30 +355,6 @@
           "   Apakah ini rumah Anda?",
           "   = これはあなたの家ですか？"
         ]
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "di, ke, dari のほかにも、名詞を文に",
-          "結びつける小さな語がいくつかあります。",
-          "",
-          "   untuk    ～のために   dengan   ～と",
-          "   tanpa    ～なしで     tentang  ～について",
-          "   kepada   ～に（人に）",
-          "   pada     ～に（時・人）",
-          "   seperti  ～のように  sampai, hingga ～まで",
-          "   sejak    ～以来       menurut  ～によると",
-          "   sebelum  ～の前に     setelah  ～の後に",
-          "   selama   ～の間       antara   ～と～の間",
-          "",
-          "   Kopi saya tanpa gula.",
-          "   = 私のコーヒーは砂糖なしです。",
-          "   Saya ke dokter dengan ayah saya.",
-          "   = 父と一緒に医者に行きました。",
-          "",
-          "場所を表す語は第12課で加わります。"
-        ]
       }
     ]
   },
@@ -416,11 +363,11 @@
     "trigger_word": "manusia",
     "trigger_card_number": 46,
     "header_color": "cyan",
-    "title": "第6課：否定の言い方",
+    "title": "第8課：否定の言い方",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "インドネシア語は「いいえ」を二語で言い分け、",
           "どちらを使うかが、文法で最初に問われる",
@@ -444,7 +391,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "さらに二つの否定語があります。",
           "",
@@ -465,29 +412,94 @@
           "しょっちゅう耳にします。理解はしても、",
           "書くときは tidak を使います。"
         ]
+      }
+    ]
+  },
+  {
+    "lesson_id": "060",
+    "trigger_word": "teman",
+    "trigger_card_number": 49,
+    "title": "第9課：代名詞のつづき",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "三人称の代名詞のうち三つは語尾にもなり、",
+          "名詞の後ろにくっつきます。",
+          "",
+          "   -ku   = 私の    rumahku  = 私の家",
+          "   -mu   = あなたの temanmu  = あなたの友達",
+          "   -nya  = 彼の・彼女の・その、または「その」",
+          "",
+          "   Rumahku di Jakarta.",
+          "   = 私の家はジャカルタにあります。",
+          "   Temanmu orang baik.",
+          "   = あなたの友達はいい人です。",
+          "",
+          "-nya はこの言語で最も多用される語尾です。",
+          "「彼の」「彼女の」のほか、すでに話題に",
+          "出たものを指す働きもあり、英語の the の",
+          "ような役割を果たします。",
+          "",
+          "   namanya = 彼の名前、または単に「その名前」"
+        ]
       },
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 2,
+        "total_pages": 2,
         "content": [
-          "節と節は、これも形の変わらない小さな語で",
-          "つなぎます。",
+          "代名詞はあと二つでそろいます。",
           "",
-          "   dan      ～と         atau     または",
-          "   tapi     しかし（書き言葉では tetapi）",
-          "   karena   ～なので     jadi     だから",
-          "   lalu     それから     kalau    もし",
-          "   jika     もし（文語） supaya   ～するように",
-          "   ketika   ～するとき   bahwa    ～ということ",
-          "   walaupun ～けれども   sambil   ～しながら",
-          "   sehingga その結果     agar = supaya",
-          "   meskipun = walaupun   sementara  ～する一方",
+          "   kalian  あなたたち（グループに）",
+          "   beliau  あの方（敬意を込めて）",
           "",
-          "   Saya lapar, jadi saya makan.",
-          "   = お腹がすいたので、食べます。",
+          "kalian は唯一の複数の「あなた」です。先生が",
+          "クラスに、あなたが友達二人に使います。",
+          "beliau は先生、年長者、役人に使い、",
+          "自分には決して使いません。",
           "",
-          "   Saya tidak makan karena saya sakit.",
-          "   = 体調が悪いので、食べていません。"
+          "人は orang で数えます：",
+          "",
+          "   seorang teman   = 友達一人",
+          "   dua orang anak  = 子ども二人",
+          "",
+          "se- は「一」の意味です。他の数え方の語は",
+          "第25課で扱います。"
+        ]
+      }
+    ]
+  },
+  {
+    "lesson_id": "061",
+    "trigger_word": "keluarga",
+    "trigger_card_number": 53,
+    "title": "第10課：小さなことば、さらに",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "di, ke, dari のほかにも、名詞を文に",
+          "結びつける小さな語がいくつかあります。",
+          "",
+          "   untuk    ～のために   dengan   ～と",
+          "   tanpa    ～なしで     tentang  ～について",
+          "   kepada   ～に（人に）",
+          "   pada     ～に（時・人）",
+          "   seperti  ～のように  sampai, hingga ～まで",
+          "   sejak    ～以来       menurut  ～によると",
+          "   sebelum  ～の前に     setelah  ～の後に",
+          "   selama   ～の間       antara   ～と～の間",
+          "",
+          "   Kopi saya tanpa gula.",
+          "   = 私のコーヒーは砂糖なしです。",
+          "   Saya ke dokter dengan ayah saya.",
+          "   = 父と一緒に医者に行きました。",
+          "",
+          "場所を表す語は第20課で加わります。"
         ]
       }
     ]
@@ -497,11 +509,11 @@
     "trigger_word": "menikah",
     "trigger_card_number": 72,
     "header_color": "cyan",
-    "title": "第7課：時制のない時間",
+    "title": "第11課：時制のない時間",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "pronunciation_mappings": {
           "1": "Kakak saya sudah menikah.",
           "2": "Kami akan pergi ke kota besok."
@@ -528,7 +540,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "   Dia sedang membuat rumah.",
           "   = 彼は今まさに家を建てています。",
@@ -549,28 +561,38 @@
           "   Bayi kami lahir kemarin.",
           "   = 私たちの赤ちゃんは昨日生まれました。"
         ]
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "062",
+    "trigger_word": "jadi",
+    "trigger_card_number": 82,
+    "title": "第12課：文をつなぐ",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
-          "程度を表す語は形容詞の前に置きます。",
-          "sekali だけは後ろに置きます。",
+          "節と節は、これも形の変わらない小さな語で",
+          "つなぎます。",
           "",
-          "   sangat   とても       terlalu  ～すぎる",
-          "   sekali   とても       cukup    十分に",
-          "   agak     やや         hanya    ～だけ",
-          "   Saya lapar sekali.  = とても空腹です。",
+          "   dan      ～と         atau     または",
+          "   tapi     しかし（書き言葉では tetapi）",
+          "   karena   ～なので     jadi     だから",
+          "   lalu     それから     kalau    もし",
+          "   jika     もし（文語） supaya   ～するように",
+          "   ketika   ～するとき   bahwa    ～ということ",
+          "   walaupun ～けれども   sambil   ～しながら",
+          "   sehingga その結果     agar = supaya",
+          "   meskipun = walaupun   sementara  ～する一方",
           "",
-          "頻度：",
-          "   selalu   いつも       sering   よく",
-          "   jarang   まれに       sekarang 今",
-          "   kadang-kadang  ときどき",
+          "   Saya lapar, jadi saya makan.",
+          "   = お腹がすいたので、食べます。",
           "",
-          "語に重みを加える語尾が二つあります：",
-          "   -lah  命令を和らげる：  Duduklah.",
-          "   -pun  ～さえ、～も：  Saya pun tahu.",
-          "         = 私でさえ知っています。"
+          "   Saya tidak makan karena saya sakit.",
+          "   = 体調が悪いので、食べていません。"
         ]
       }
     ]
@@ -580,11 +602,11 @@
     "trigger_word": "lihat",
     "trigger_card_number": 85,
     "header_color": "cyan",
-    "title": "第8課：能動接頭辞 meN-",
+    "title": "第13課：能動接頭辞 meN-",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "カードには lihat とあります。",
           "文には melihat とあります。",
@@ -607,7 +629,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "pronunciation_mappings": {
           "1": "Lihat. Melihat.",
           "2": "Buat. Membuat.",
@@ -634,10 +656,19 @@
           "語と全く違うように見える。",
           "接頭辞を剥がし、その子音を戻せば語幹。"
         ]
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "064",
+    "trigger_word": "coba",
+    "trigger_card_number": 90,
+    "title": "第14課：語根だけの形",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "語幹だけの形も間違いではありません。",
           "これは日常会話で使われる形で、",
@@ -665,11 +696,11 @@
     "trigger_word": "jam",
     "trigger_card_number": 153,
     "header_color": "cyan",
-    "title": "第9課：数と時刻の言い方",
+    "title": "第15課：数と時刻の言い方",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "   0 nol    4 empat    8 delapan",
           "   1 satu   5 lima     9 sembilan",
@@ -693,7 +724,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "pronunciation_mappings": {
           "1": "Sudah jam delapan, ayo makan."
         },
@@ -717,10 +748,19 @@
           "   kedua    = 2番目",
           "   ketiga   = 3番目"
         ]
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "065",
+    "trigger_word": "Senin",
+    "trigger_card_number": 170,
+    "title": "第16課：曜日",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "曜日は固有の名前なので、大文字で",
           "書き始めます：",
@@ -739,6 +779,38 @@
           "",
           "月名、祝祭日、宗教、言語、国籍も",
           "大文字で始めます。"
+        ]
+      }
+    ]
+  },
+  {
+    "lesson_id": "063",
+    "trigger_word": "enak",
+    "trigger_card_number": 200,
+    "title": "第17課：程度のことば",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "程度を表す語は形容詞の前に置きます。",
+          "sekali だけは後ろに置きます。",
+          "",
+          "   sangat   とても       terlalu  ～すぎる",
+          "   sekali   とても       cukup    十分に",
+          "   agak     やや         hanya    ～だけ",
+          "   Saya lapar sekali.  = とても空腹です。",
+          "",
+          "頻度：",
+          "   selalu   いつも       sering   よく",
+          "   jarang   まれに       sekarang 今",
+          "   kadang-kadang  ときどき",
+          "",
+          "語に重みを加える語尾が二つあります：",
+          "   -lah  命令を和らげる：  Duduklah.",
+          "   -pun  ～さえ、～も：  Saya pun tahu.",
+          "         = 私でさえ知っています。"
         ]
       }
     ]

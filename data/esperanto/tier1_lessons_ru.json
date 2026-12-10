@@ -7,7 +7,7 @@
         "pages": [
             {
                 "page": 1,
-                "total_pages": 3,
+                "total_pages": 2,
                 "content": [
                     "Произношение в эсперанто регулярное:",
                     "каждая буква всегда звучит одинаково.",
@@ -39,7 +39,7 @@
             },
             {
                 "page": 2,
-                "total_pages": 3,
+                "total_pages": 2,
                 "content": [
                     "Некоторые согласные имеют диакритику.",
                     "Выглядит сложно, но стоит выучить —",
@@ -67,44 +67,13 @@
                     "4": "Ŝipo. Fiŝo. Ŝranko.",
                     "5": "Aŭ. Aŭto. Eŭropo."
                 }
-            },
-            {
-                "page": 3,
-                "total_pages": 3,
-                "content": [
-                    "ЕЩЁ НЕСКОЛЬКО ВАЖНЫХ БУКВ:",
-                    "",
-                    "C = «ц» как в «цирк»:                  Нажми 1",
-                    "   cent, certa, facila",
-                    "",
-                    "J = «й» как в «йод»:                   Нажми 2",
-                    "   jes, jam, jaro",
-                    "",
-                    "G = всегда «г», как в «гора»:          Нажми 3",
-                    "   granda, legi, grava",
-                    "",
-                    "Ĥ = «х» как в «хор» (редко):           Нажми 4",
-                    "   ĥoro, eĥo",
-                    "",
-                    "УДАРЕНИЕ: всегда на предпоследний",
-                    "слог. Считай каждую гласную:           Нажми 5",
-                    "   a-MI-ko, fa-CI-la, es-pe-RAN-to",
-                    "   fa-mi-LI-o"
-                ],
-                "pronunciation_mappings": {
-                    "1": "Cent. Certa. Facila.",
-                    "2": "Jes. Jam. Jaro.",
-                    "3": "Granda. Legi. Grava.",
-                    "4": "Ĥoro. Eĥo.",
-                    "5": "Amiko. Facila. Esperanto. Familio."
-                }
             }
         ]
     },
     {
         "lesson_id": "002",
-        "trigger_word": "estas",
-        "title": "УРОК 2: НАСТОЯЩЕЕ ВРЕМЯ",
+        "trigger_word": "havi",
+        "title": "УРОК 15: НАСТОЯЩЕЕ ВРЕМЯ",
         "header_color": "green",
         "pages": [
             {
@@ -140,8 +109,8 @@
     },
     {
         "lesson_id": "004",
-        "trigger_word": "bone",
-        "title": "УРОК 3: НАРЕЧИЯ НА -E",
+        "trigger_word": "bedaŭrinde",
+        "title": "УРОК 20: НАРЕЧИЯ НА -E",
         "header_color": "green",
         "pages": [
             {
@@ -201,8 +170,8 @@
     },
     {
         "lesson_id": "030",
-        "trigger_word": "bonvolu",
-        "title": "УРОК 4: ПРИКАЗЫ И ПРОСЬБЫ",
+        "trigger_word": "iam",
+        "title": "УРОК 7: ПРИКАЗЫ И ПРОСЬБЫ",
         "header_color": "green",
         "pages": [
             {
@@ -259,8 +228,8 @@
     },
     {
         "lesson_id": "006",
-        "trigger_word": "helpo",
-        "title": "УРОК 5: АРТИКЛЬ «LA»",
+        "trigger_word": "nomo",
+        "title": "УРОК 9: АРТИКЛЬ «LA»",
         "header_color": "green",
         "pages": [
             {
@@ -296,8 +265,8 @@
     },
     {
         "lesson_id": "005",
-        "trigger_word": "kio",
-        "title": "УРОК 6: ВОПРОСИТЕЛЬНЫЕ СЛОВА KI-",
+        "trigger_word": "kiel",
+        "title": "УРОК 4: ВОПРОСИТЕЛЬНЫЕ СЛОВА KI-",
         "header_color": "green",
         "pages": [
             {
@@ -361,7 +330,7 @@
     {
         "lesson_id": "007",
         "trigger_word": "ĉu",
-        "title": "УРОК 7: ВОПРОСЫ ДА/НЕТ",
+        "title": "УРОК 2: ВОПРОСЫ ДА/НЕТ",
         "header_color": "green",
         "pages": [
             {
@@ -399,7 +368,7 @@
     {
         "lesson_id": "013",
         "trigger_word": "kompreni",
-        "title": "УРОК 8: ВИНИТЕЛЬНЫЙ -N (ОБЪЕКТ)",
+        "title": "УРОК 3: ВИНИТЕЛЬНЫЙ -N (ОБЪЕКТ)",
         "header_color": "green",
         "pages": [
             {
@@ -465,7 +434,7 @@
     {
         "lesson_id": "071",
         "trigger_word": "kiom",
-        "title": "УРОК 9: КОЛИЧЕСТВО С DA",
+        "title": "УРОК 5: КОЛИЧЕСТВО С DA",
         "header_color": "green",
         "pages": [
             {
@@ -520,7 +489,7 @@
     {
         "lesson_id": "016",
         "trigger_word": "mia",
-        "title": "УРОК 10: ПРИТЯЖАТЕЛЬНЫЕ СЛОВА",
+        "title": "УРОК 8: ПРИТЯЖАТЕЛЬНЫЕ СЛОВА",
         "header_color": "green",
         "pages": [
             {
@@ -558,7 +527,7 @@
     {
         "lesson_id": "017",
         "trigger_word": "mem",
-        "title": "УРОК 11: ВОЗВРАТНЫЕ СЛОВА И MEM",
+        "title": "УРОК 10: ВОЗВРАТНЫЕ СЛОВА И MEM",
         "header_color": "green",
         "pages": [
             {
@@ -618,7 +587,7 @@
     {
         "lesson_id": "003",
         "trigger_word": "alia",
-        "title": "УРОК 12: ПРИЛАГАТЕЛЬНЫЕ -A И -J",
+        "title": "УРОК 11: ПРИЛАГАТЕЛЬНЫЕ -A И -J",
         "header_color": "green",
         "pages": [
             {
@@ -682,7 +651,7 @@
     {
         "lesson_id": "014",
         "trigger_word": "en",
-        "title": "УРОК 13: -N ДЛЯ НАПРАВЛЕНИЯ",
+        "title": "УРОК 12: -N ДЛЯ НАПРАВЛЕНИЯ",
         "header_color": "green",
         "pages": [
             {
@@ -743,12 +712,12 @@
     {
         "lesson_id": "018",
         "trigger_word": "kun",
-        "title": "УРОК 14: ПРЕДЛОГИ",
+        "title": "УРОК 13: ПРЕДЛОГИ",
         "header_color": "green",
         "pages": [
             {
                 "page": 1,
-                "total_pages": 3,
+                "total_pages": 2,
                 "content": [
                     "Предлоги показывают связи между словами.",
                     "В эсперанто они НИКОГДА не меняются!",
@@ -775,7 +744,7 @@
             },
             {
                 "page": 2,
-                "total_pages": 3,
+                "total_pages": 2,
                 "content": [
                     "ЕЩЁ ВАЖНЫЕ ПРЕДЛОГИ:",
                     "",
@@ -795,37 +764,13 @@
                 "pronunciation_mappings": {
                     "1": "Mi iras al la parko. La libro de mia amiko. Ni parolas pri vi. Ŝi venas kun sia frato."
                 }
-            },
-            {
-                "page": 3,
-                "total_pages": 3,
-                "content": [
-                    "KUN ИЛИ PER? Оба могут значить «с»:    Нажми 1",
-                    "Mi venas kun amiko.",
-                    "= Я иду с другом. (вместе)",
-                    "Mi skribas per komputilo.",
-                    "= Я пишу на компьютере. (с его помощью)",
-                    "",
-                    "JE — универсальный предлог, когда другой",
-                    "не подходит:                           Нажми 2",
-                    "Je la tria horo.  = В три часа.",
-                    "",
-                    "EL = ИЗ (НАРУЖУ):                      Нажми 3",
-                    "Ŝi venas el la domo.",
-                    "= Она выходит из дома."
-                ],
-                "pronunciation_mappings": {
-                    "1": "Mi venas kun amiko. Mi skribas per komputilo.",
-                    "2": "Je la tria horo.",
-                    "3": "Ŝi venas el la domo."
-                }
             }
         ]
     },
     {
         "lesson_id": "015",
         "trigger_word": "voli",
-        "title": "УРОК 15: МОДАЛЬНЫЕ ГЛАГОЛЫ",
+        "title": "УРОК 16: МОДАЛЬНЫЕ ГЛАГОЛЫ",
         "header_color": "green",
         "pages": [
             {
@@ -862,7 +807,7 @@
     {
         "lesson_id": "011",
         "trigger_word": "estis",
-        "title": "УРОК 16: ПРОШЕДШЕЕ ВРЕМЯ",
+        "title": "УРОК 17: ПРОШЕДШЕЕ ВРЕМЯ",
         "header_color": "green",
         "pages": [
             {
@@ -897,7 +842,7 @@
     {
         "lesson_id": "012",
         "trigger_word": "estos",
-        "title": "УРОК 17: БУДУЩЕЕ ВРЕМЯ",
+        "title": "УРОК 18: БУДУЩЕЕ ВРЕМЯ",
         "header_color": "green",
         "pages": [
             {
@@ -932,7 +877,7 @@
     {
         "lesson_id": "029",
         "trigger_word": "estus",
-        "title": "УРОК 18: УСЛОВНОЕ НАКЛОНЕНИЕ",
+        "title": "УРОК 19: УСЛОВНОЕ НАКЛОНЕНИЕ",
         "header_color": "green",
         "pages": [
             {
@@ -969,7 +914,7 @@
     {
         "lesson_id": "010",
         "trigger_word": "unu",
-        "title": "УРОК 19: СИСТЕМА ЧИСЕЛ",
+        "title": "УРОК 21: СИСТЕМА ЧИСЕЛ",
         "header_color": "green",
         "pages": [
             {
@@ -1033,7 +978,7 @@
     {
         "lesson_id": "009",
         "trigger_word": "malbona",
-        "title": "УРОК 20: MAL- — ПРОТИВОПОЛОЖНОСТЬ",
+        "title": "УРОК 22: MAL- — ПРОТИВОПОЛОЖНОСТЬ",
         "header_color": "green",
         "pages": [
             {
@@ -1062,6 +1007,77 @@
                 "pronunciation_mappings": {
                     "1": "Bona. Malbona. Granda. Malgranda. Nova. Malnova. Juna. Maljuna. Alta. Malalta.",
                     "2": "Fermi. Malfermi. Ami. Malami."
+                }
+            }
+        ]
+    },
+    {
+        "lesson_id": "077",
+        "trigger_word": "ĉio",
+        "title": "УРОК 6: ЕЩЁ БУКВЫ И УДАРЕНИЕ",
+        "header_color": "green",
+        "pages": [
+            {
+                "page": 1,
+                "total_pages": 1,
+                "content": [
+                    "ЕЩЁ НЕСКОЛЬКО ВАЖНЫХ БУКВ:",
+                    "",
+                    "C = «ц» как в «цирк»:                  Нажми 1",
+                    "   cent, certa, facila",
+                    "",
+                    "J = «й» как в «йод»:                   Нажми 2",
+                    "   jes, jam, jaro",
+                    "",
+                    "G = всегда «г», как в «гора»:          Нажми 3",
+                    "   granda, legi, grava",
+                    "",
+                    "Ĥ = «х» как в «хор» (редко):           Нажми 4",
+                    "   ĥoro, eĥo",
+                    "",
+                    "УДАРЕНИЕ: всегда на предпоследний",
+                    "слог. Считай каждую гласную:           Нажми 5",
+                    "   a-MI-ko, fa-CI-la, es-pe-RAN-to",
+                    "   fa-mi-LI-o"
+                ],
+                "pronunciation_mappings": {
+                    "1": "Cent. Certa. Facila.",
+                    "2": "Jes. Jam. Jaro.",
+                    "3": "Granda. Legi. Grava.",
+                    "4": "Ĥoro. Eĥo.",
+                    "5": "Amiko. Facila. Esperanto. Familio."
+                }
+            }
+        ]
+    },
+    {
+        "lesson_id": "078",
+        "trigger_word": "per",
+        "title": "УРОК 14: KUN ИЛИ PER?",
+        "header_color": "green",
+        "pages": [
+            {
+                "page": 1,
+                "total_pages": 1,
+                "content": [
+                    "KUN ИЛИ PER? Оба могут значить «с»:    Нажми 1",
+                    "Mi venas kun amiko.",
+                    "= Я иду с другом. (вместе)",
+                    "Mi skribas per komputilo.",
+                    "= Я пишу на компьютере. (с его помощью)",
+                    "",
+                    "JE — универсальный предлог, когда другой",
+                    "не подходит:                           Нажми 2",
+                    "Je la tria horo.  = В три часа.",
+                    "",
+                    "EL = ИЗ (НАРУЖУ):                      Нажми 3",
+                    "Ŝi venas el la domo.",
+                    "= Она выходит из дома."
+                ],
+                "pronunciation_mappings": {
+                    "1": "Mi venas kun amiko. Mi skribas per komputilo.",
+                    "2": "Je la tria horo.",
+                    "3": "Ŝi venas el la domo."
                 }
             }
         ]

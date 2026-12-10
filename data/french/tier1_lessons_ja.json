@@ -8,7 +8,7 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "Bienvenue!フランス語はつづりが難しく",
           "見えますが、音の規則はとても一貫しています。",
@@ -39,7 +39,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "鼻母音:息を鼻から抜き、母音を言ったら",
           "n/m は最後まで発音しません:",
@@ -66,74 +66,13 @@
           "3": "Bon. Maison. Non.",
           "4": "Un. Lundi. Parfum."
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 4,
-        "content": [
-          "英語とちがう読み方をする子音:",
-          "",
-          "h = つねに無音。読みません           1を押す",
-          "   habiter, homme, heure",
-          "",
-          "c + e/i/y =「ス」の音                2を押す",
-          "   ici, cinéma, merci",
-          "c + a/o/u =「ク」の音                3を押す",
-          "   café, comme, cousin",
-          "ç = どの母音の前でも「ス」の音       4を押す",
-          "   ça, français, garçon",
-          "",
-          "g + e/i/y = 濁った「ジュ」の音       5を押す",
-          "   âge, manger, gilet",
-          "g + a/o/u = 硬い「グ」の音           6を押す",
-          "   gauche, gomme, légume",
-          "gn =「ニャ行」の子音                 8を押す",
-          "   montagne, gagner, ligne"
-        ],
-        "pronunciation_mappings": {
-          "1": "Habiter. Homme. Heure.",
-          "2": "Ici. Cinéma. Merci.",
-          "3": "Café. Comme. Cousin.",
-          "4": "Ça. Français. Garçon.",
-          "5": "Âge. Manger. Gilet.",
-          "6": "Gauche. Gomme. Légume.",
-          "8": "Montagne. Gagner. Ligne."
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "語末の子音は無音です。語の最後の子音は",
-          "ほとんど発音しません:",
-          "",
-          "trop, beaucoup, nez, gros             1を押す",
-          "(語末の p, p, z, s は読まない)",
-          "",
-          "例外:「CaReFuL」の文字は              2を押す",
-          "語末でも発音します:",
-          "c, r, f, l → avec, professeur, chef,",
-          "animal",
-          "",
-          "アクセント:つねに語や句の最後の音節に",
-          "置かれます。スペイン語や英語より",
-          "ずっと単純です。",
-          "",
-          "あと2つの音は後の課で学びます:",
-          "エリジオン(l'ami)とリエゾン(les amis)。",
-          "必要なカードで説明します。"
-        ],
-        "pronunciation_mappings": {
-          "1": "Trop. Beaucoup. Nez. Gros.",
-          "2": "Avec. Professeur. Chef. Animal."
-        }
       }
     ]
   },
   {
     "lesson_id": "002",
-    "trigger_word": "âge",
-    "trigger_card_number": 8,
+    "trigger_word": "père",
+    "trigger_card_number": 26,
     "title": "第2課：カードの読み方",
     "header_color": "green",
     "pages": [
@@ -191,9 +130,9 @@
   },
   {
     "lesson_id": "003",
-    "trigger_word": "madame",
-    "trigger_card_number": 18,
-    "title": "第3課：tu と vous",
+    "trigger_word": "copain",
+    "trigger_card_number": 42,
+    "title": "第4課：tu と vous",
     "header_color": "green",
     "pages": [
       {
@@ -251,67 +190,85 @@
     ]
   },
   {
-    "lesson_id": "004",
-    "trigger_word": "être",
-    "trigger_card_number": 76,
-    "title": "第4課：動詞の現在形",
+    "lesson_id": "039",
+    "trigger_word": "enfant",
+    "trigger_card_number": 31,
+    "title": "第3課：子音",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
-          "フランス語の動詞は3つのグループ:",
-          "-ER(parler)  -IR(finir)  -RE(vendre)",
+          "英語とちがう読み方をする子音:",
           "",
-          "-ER が最大のグループで、新しい動詞は",
-          "ほとんど -ER です。-er を取って付けます:",
+          "h = つねに無音。読みません           1を押す",
+          "   habiter, homme, heure",
           "",
-          "je parle          = わたしは話す     1を押す",
-          "tu parles         = 君は話す",
-          "il/elle parle     = 彼/彼女は話す",
-          "nous parlons      = わたしたちは話す",
-          "vous parlez       = あなた(方)は話す",
-          "ils/elles parlent = 彼らは話す",
+          "c + e/i/y =「ス」の音                2を押す",
+          "   ici, cinéma, merci",
+          "c + a/o/u =「ク」の音                3を押す",
+          "   café, comme, cousin",
+          "ç = どの母音の前でも「ス」の音       4を押す",
+          "   ça, français, garçon",
           "",
-          "parle/parles/parle/parlent の音は",
-          "すべて同じです。nous と vous だけが音を",
-          "変えます。語尾をよく聞きましょう。"
+          "g + e/i/y = 濁った「ジュ」の音       5を押す",
+          "   âge, manger, gilet",
+          "g + a/o/u = 硬い「グ」の音           6を押す",
+          "   gauche, gomme, légume",
+          "gn =「ニャ行」の子音                 8を押す",
+          "   montagne, gagner, ligne"
         ],
-        "pronunciation": "Leçon quatre",
         "pronunciation_mappings": {
-          "1": "je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent"
+          "1": "Habiter. Homme. Heure.",
+          "2": "Ici. Cinéma. Merci.",
+          "3": "Café. Comme. Cousin.",
+          "4": "Ça. Français. Garçon.",
+          "5": "Âge. Manger. Gilet.",
+          "6": "Gauche. Gomme. Légume.",
+          "8": "Montagne. Gagner. Ligne."
         }
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
-          "-IR 型の動詞(finir = 終える):        1を押す",
+          "語末の子音は無音です。語の最後の子音は",
+          "ほとんど発音しません:",
           "",
-          "je finis            = わたしは終える",
-          "tu finis            = 君は終える",
-          "il/elle finit       = 彼/彼女は終える",
-          "nous finissons      = わたしたちは終える",
-          "vous finissez       = あなた(方)は終える",
-          "ils/elles finissent = 彼らは終える",
+          "trop, beaucoup, nez, gros             1を押す",
+          "(語末の p, p, z, s は読まない)",
           "",
-          "-RE 型の動詞(vendre = 売る):         2を押す",
+          "例外:「CaReFuL」の文字は              2を押す",
+          "語末でも発音します:",
+          "c, r, f, l → avec, professeur, chef,",
+          "animal",
           "",
-          "je vends            = わたしは売る",
-          "tu vends            = 君は売る",
-          "il/elle vend        = 彼/彼女は売る",
-          "nous vendons        = わたしたちは売る",
-          "ils/elles vendent   = 彼らは売る"
+          "アクセント:つねに語や句の最後の音節に",
+          "置かれます。スペイン語や英語より",
+          "ずっと単純です。",
+          "",
+          "あと2つの音は後の課で学びます:",
+          "エリジオン(l'ami)とリエゾン(les amis)。",
+          "必要なカードで説明します。"
         ],
         "pronunciation_mappings": {
-          "1": "je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent",
-          "2": "je vends, tu vends, il vend, nous vendons, ils vendent"
+          "1": "Trop. Beaucoup. Nez. Gros.",
+          "2": "Avec. Professeur. Chef. Animal."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "040",
+    "trigger_word": "être",
+    "trigger_card_number": 76,
+    "title": "第5課：4大不規則動詞",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "最重要の4つ。不規則ですが、",
           "使う頻度は最高です。完全に覚えましょう:",
@@ -342,10 +299,71 @@
     ]
   },
   {
+    "lesson_id": "004",
+    "trigger_word": "regarder",
+    "trigger_card_number": 89,
+    "title": "第6課：動詞の現在形",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "フランス語の動詞は3つのグループ:",
+          "-ER(parler)  -IR(finir)  -RE(vendre)",
+          "",
+          "-ER が最大のグループで、新しい動詞は",
+          "ほとんど -ER です。-er を取って付けます:",
+          "",
+          "je parle          = わたしは話す     1を押す",
+          "tu parles         = 君は話す",
+          "il/elle parle     = 彼/彼女は話す",
+          "nous parlons      = わたしたちは話す",
+          "vous parlez       = あなた(方)は話す",
+          "ils/elles parlent = 彼らは話す",
+          "",
+          "parle/parles/parle/parlent の音は",
+          "すべて同じです。nous と vous だけが音を",
+          "変えます。語尾をよく聞きましょう。"
+        ],
+        "pronunciation": "Leçon quatre",
+        "pronunciation_mappings": {
+          "1": "je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent"
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "-IR 型の動詞(finir = 終える):        1を押す",
+          "",
+          "je finis            = わたしは終える",
+          "tu finis            = 君は終える",
+          "il/elle finit       = 彼/彼女は終える",
+          "nous finissons      = わたしたちは終える",
+          "vous finissez       = あなた(方)は終える",
+          "ils/elles finissent = 彼らは終える",
+          "",
+          "-RE 型の動詞(vendre = 売る):         2を押す",
+          "",
+          "je vends            = わたしは売る",
+          "tu vends            = 君は売る",
+          "il/elle vend        = 彼/彼女は売る",
+          "nous vendons        = わたしたちは売る",
+          "ils/elles vendent   = 彼らは売る"
+        ],
+        "pronunciation_mappings": {
+          "1": "je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent",
+          "2": "je vends, tu vends, il vend, nous vendons, ils vendent"
+        }
+      }
+    ]
+  },
+  {
     "lesson_id": "005",
     "trigger_word": "essayer",
     "trigger_card_number": 99,
-    "title": "第5課：否定",
+    "title": "第7課：否定",
     "header_color": "green",
     "pages": [
       {
@@ -412,12 +430,12 @@
     "lesson_id": "006",
     "trigger_word": "heure",
     "trigger_card_number": 151,
-    "title": "第6課：il y a と時刻の言い方",
+    "title": "第8課：il y a と時刻の言い方",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "il y a =「〜がある/いる」。この1つの",
           "形だけで、単数でも複数でも",
@@ -448,7 +466,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "時刻は il est + heure(s) で表します:",
           "",
@@ -475,10 +493,19 @@
           "4": "il est deux heures dix",
           "5": "il est trois heures moins dix"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "041",
+    "trigger_word": "été",
+    "trigger_card_number": 178,
+    "title": "第9課：リエゾン",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "リエゾン:語末の読まない子音が、",
           "次の母音の前で目を覚まします:",
@@ -494,7 +521,7 @@
           "les amis → les_amis [z]              6を押す",
           "très utile → très_utile [z]          8を押す",
           "",
-          "第8課でリエゾンを本格的に扱います。"
+          "第12課でリエゾンを本格的に扱います。"
         ],
         "pronunciation_mappings": {
           "1": "deux heures",

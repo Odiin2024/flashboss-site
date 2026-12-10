@@ -8,220 +8,133 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 7,
+        "total_pages": 2,
         "content": [
-          "欢迎！德语发音规则一致",
-          "且合乎逻辑。我们先从元音开始。",
+          "欢迎！德语的拼写几乎总是",
+          "和读音一致。只要学会几个字母，",
+          "每张卡片你都能读出来。",
           "",
-          "a → 如英语 bard 中的 a                   按 1",
-          "   Mann, Tag, alt",
+          "大多数字母的读音和你预想的一样。",
+          "但这四个不一样：",
           "",
-          "e → 如英语 bet 中的 e                    按 2",
-          "   essen, Bett, echt",
+          "w → 像英语的 v                           按 1",
+          "   wir, Wasser, Welt",
           "",
-          "i → 如英语 machine 中的 i                按 3",
-          "   vier, Kino, wir",
+          "v → 像拼音的 f                           按 2",
+          "   vier, Vater, von",
           "",
-          "o → 如英语 over 中的 o                   按 4",
-          "   Sohn, rot, Boot",
+          "z → 像拼音的 c                           按 3",
+          "   Zeit, zehn, zu",
           "",
-          "u → 如英语 moon 中的 u                   按 5",
-          "   Uhr, Mut, Buch"
+          "j → 像拼音的 y                           按 4",
+          "   ja, Jahr, jetzt"
         ],
         "pronunciation": "Lektion eins",
         "pronunciation_mappings": {
-          "1": "Mann, Tag, alt",
-          "2": "essen, Bett, echt",
-          "3": "vier, Kino, wir",
-          "4": "Sohn, rot, Boot",
-          "5": "Uhr, Mut, Buch"
+          "1": "wir, Wasser, Welt",
+          "2": "vier, Vater, von",
+          "3": "Zeit, zehn, zu",
+          "4": "ja, Jahr, jetzt"
         }
       },
       {
         "page": 2,
-        "total_pages": 7,
+        "total_pages": 2,
         "content": [
-          "变音符号（两点）会改变元音：",
+          "有两组字母看起来很像，读音却完全",
+          "不同。读出第二个字母的英文名称",
+          "就对了：",
+          "",
+          "ei → 读作 I，像“爱”                      按 1",
+          "   mein, nein, Zeit",
+          "",
+          "ie → 读作 E，像“衣”                      按 2",
+          "   Liebe, vier, wie",
+          "",
+          "每张卡片都会读出单词。仔细听，",
+          "跟着说：声音就是你的老师。",
+          "",
+          "变元音（ä ö ü）和其他元音组合，",
+          "稍后会有专门的一课。"
+        ],
+        "pronunciation_mappings": {
+          "1": "mein, nein, Zeit",
+          "2": "Liebe, vier, wie"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "068",
+    "trigger_word": "wollen",
+    "trigger_card_number": 24,
+    "title": "第2课：变元音与元音组合",
+    "header_color": "cyan",
+    "unless_tier0": true,
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "有三个元音上面带两点。两点会改变",
+          "读音，也会改变意思：schon 是“已经”，",
+          "schön 是“美丽”。",
           "",
           "ä → 类似 bed 中的 e                      按 1",
           "   Käse, Mädchen, Männer",
           "",
-          "ö → 发 ay（hay）的音，双唇收圆           按 2",
+          "ö → 发 e 的口型，同时圆唇                按 2",
           "   schön, hören, können",
           "",
-          "ü → 发 ee（see）的音，双唇收圆           按 3",
-          "   über, Tür, Übung",
+          "ü → 就是拼音的 ü，像“鱼”                 按 3",
+          "   über, Tür, fünf",
           "",
-          "提示：无法输入变音？可用 ae、oe、ue 代替",
-          "（Käse = Kaese，schön = schoen，Tür = Tuer）",
+          "ß → 清脆的 ss，不是 b                    按 4",
+          "   Straße, groß, Fuß",
           "",
-          "ß（Eszett）→ 发音同 ss                   按 4",
-          "   Straße, groß, Fuß"
+          "键盘上没有变元音？可以打 ae、oe、",
+          "ue：Kaese, schoen, Tuer。"
         ],
         "pronunciation_mappings": {
           "1": "Käse, Mädchen, Männer",
           "2": "schön, hören, können",
-          "3": "über, Tür, Übung",
+          "3": "über, Tür, fünf",
           "4": "Straße, groß, Fuß"
         }
       },
       {
-        "page": 3,
-        "total_pages": 7,
+        "page": 2,
+        "total_pages": 2,
         "content": [
-          "部分辅音与英语拼写相同，",
-          "但发音不同：",
+          "有些元音组合会融合成一个音：",
           "",
-          "w → 如英语 v                             按 1",
-          "   Wasser, Welt, wir",
+          "au → 像拼音的 ao                         按 1",
+          "   Haus, braun, Auto",
           "",
-          "v → 如英语 f                             按 2",
-          "   Vater, vier, von",
+          "eu 和 äu → 像英语 boy 的 oy              按 2",
+          "   neu, heute, Häuser",
           "",
-          "j → 如英语 y                             按 3",
-          "   ja, Jahr, jetzt",
+          "拼法两种，读音一个：Haus 是一座房子，",
+          "Häuser 是很多座，元音也随之",
+          "改变。",
           "",
-          "z → 如 ts                                按 4",
-          "   Zeit, zehn, zu",
-          "",
-          "ch → 介于 chorus 与 chime 之间           按 5",
-          "   ich, acht, auch"
+          "三个元音连在一起？先读组合，",
+          "再单独读最后一个：                       按 3",
+          "   Frauen, bauen, teuer"
         ],
         "pronunciation_mappings": {
-          "1": "Wasser, Welt, wir",
-          "2": "Vater, vier, von",
-          "3": "ja, Jahr, jetzt",
-          "4": "Zeit, zehn, zu",
-          "5": "ich, acht, auch"
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 7,
-        "content": [
-          "德语元音组合：",
-          "",
-          "au = 如 COW 中的 ow                      按 1",
-          "   braun, Haus, Auto",
-          "",
-          "ei / ai = 如 eye 或 I                    按 2",
-          "   ein, mein, Mai",
-          "",
-          "eu / äu = 如 BOY 中的 oy                 按 3",
-          "   neu, heute, Deutsch",
-          "",
-          "ie = 如 see 中的 ee                      按 4",
-          "   Liebe, Tier, Spiel",
-          "",
-          "较难组合：                               按 5",
-          "aue: Frauen, bauen, klauen",
-          "eue: teuer, Steuer, Abenteuer"
-        ],
-        "pronunciation_mappings": {
-          "1": "braun, Haus, Auto",
-          "2": "ein, mein, Mai",
-          "3": "neu, heute, Deutsch",
-          "4": "Liebe, Tier, Spiel",
-          "5": "Frauen, bauen, klauen, teuer, Steuer, Abenteuer"
-        }
-      },
-      {
-        "page": 5,
-        "total_pages": 7,
-        "content": [
-          "自然语流中的词尾变化：",
-          "",
-          "-en 词尾 → 弱读：                        按 1",
-          "   sprechen → 'sprech'n'",
-          "   haben → 'hab'n'",
-          "",
-          "-e 词尾 → 如英语 sofa 中的 a             按 2",
-          "   Katze → 'KAT-suh'",
-          "   bitte → 'BIT-uh'",
-          "",
-          "-er 词尾 → r 音弱化：                    按 3",
-          "   Vater → 'Vata'",
-          "   Mutter → 'Mutta'",
-          "",
-          "词尾清化（Auslautverhärtung）：",
-          "   b → p： gab, Urlaub, halb",
-          "   d → t： Rad, Kind, Hund",
-          "   g → k： Tag, Zug, weg                 按 4"
-        ],
-        "pronunciation_mappings": {
-          "1": "sprechen, haben",
-          "2": "Katze, bitte",
-          "3": "Vater, Mutter",
-          "4": "gab, Urlaub, halb, Rad, Kind, Hund, Tag, Zug, weg"
-        }
-      },
-      {
-        "page": 6,
-        "total_pages": 7,
-        "content": [
-          "音节划分方式与英语不同。",
-          "最明显的例子是 'sh' 和 'th'：",
-          "",
-          "s + h = ..s + h..（非 'sh' 音！）        按 1",
-          "   bisher → bis-her（非 'bi-sher'）",
-          "   Gasheizung → gas-heizung",
-          "",
-          "t + h = ..t + h..（非 'th' 音！）        按 2",
-          "   Rathaus → Rat-haus（非 'Ra-thaus'）",
-          "   Guthaben → Gut-haben",
-          "",
-          "辅音丛（两个音都要发出！）：",
-          "",
-          "pf： Pferd, Apfel, Kopf                  按 3",
-          "kn： Knie, Knabe, Knopf                  按 4",
-          "",
-          "ng = 一个音，如英语 singer               按 5",
-          "   singen, lang, Finger（Finger 不发 g！）"
-        ],
-        "pronunciation_mappings": {
-          "1": "Bisher, Gasheizung",
-          "2": "Rathaus, Guthaben",
-          "3": "Pferd, Apfel, Kopf",
-          "4": "Knie, Knabe, Knopf",
-          "5": "singen, lang, Finger"
-        }
-      },
-      {
-        "page": 7,
-        "total_pages": 7,
-        "content": [
-          "特殊组合：",
-          "",
-          "词首 sp/st = 'shp'/'sht'：                按 1",
-          "   spielen → 'shpielen'",
-          "   Straße → 'shtraße'，Student → 'shtudent'",
-          "",
-          "两种 'CH' 音：",
-          "a/o/u/au 后 → 'ach'（喉后部）：           按 2",
-          "   Buch, auch, Dach, noch",
-          "e/i/ä/ö/ü/eu 后 → 'ich'（舌前部）：       按 3",
-          "   ich, nicht, Bücher, Mädchen",
-          "",
-          "德语 'R' 音：                             按 4",
-          "词首/词中：小舌音（喉后部）",
-          "   rot, Brot, Frage",
-          "词尾（-er）：弱化为 'ah' 音",
-          "   Vater → 'Vatah'，Mutter → 'Muttah'"
-        ],
-        "pronunciation_mappings": {
-          "1": "spielen, Straße, Student",
-          "2": "Buch, auch, Dach, noch",
-          "3": "ich, nicht, Bücher, Mädchen",
-          "4": "rot, Brot, Frage, Vater, Mutter"
+          "1": "Haus, braun, Auto",
+          "2": "neu, heute, Häuser",
+          "3": "Frauen, bauen, teuer"
         }
       }
     ]
   },
   {
     "lesson_id": "002",
-    "trigger_word": "dürfen",
-    "trigger_card_number": 4,
-    "title": "第2课：情态动词",
+    "trigger_word": "Sprache",
+    "trigger_card_number": 27,
+    "title": "第4课：情态动词",
     "header_color": "cyan",
     "pages": [
       {
@@ -253,9 +166,9 @@
   },
   {
     "lesson_id": "003",
-    "trigger_word": "wann",
-    "trigger_card_number": 18,
-    "title": "第3课：疑问词",
+    "trigger_word": "Wort",
+    "trigger_card_number": 29,
+    "title": "第5课：疑问词",
     "header_color": "cyan",
     "pages": [
       {
@@ -286,7 +199,7 @@
     "lesson_id": "004",
     "trigger_word": "Frage",
     "trigger_card_number": 25,
-    "title": "第4课：性别与冠词",
+    "title": "第3课：性别与冠词",
     "header_color": "cyan",
     "pages": [
       {
@@ -343,12 +256,12 @@
     "lesson_id": "005",
     "trigger_word": "eins",
     "trigger_card_number": 33,
-    "title": "第5课：德语数字",
+    "title": "第6课：德语数字",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "基础数字（1-12）：",
           "",
@@ -378,7 +291,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "发音提示：",
           "",
@@ -404,36 +317,6 @@
           "2": "Es ist drei Uhr. Es ist halb vier.",
           "3": "zwanzig, vierzig, hundert, sechstausend, zweitausendsechshundertachtundzwanzig"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "序数词（第一、第二、第三……）：",
-          "",
-          "1-19：加-te（但 erste、dritte、siebte）  按 1",
-          "erste（第1）    vierte（第4）   siebte（第7）",
-          "zweite（第2）   fünfte（第5）   achte（第8）",
-          "dritte（第3）   sechste（第6）  neunte（第9）",
-          "",
-          "20及以上：在数字后加 -ste：              按 2",
-          "zwanzigste（第20），einundzwanzigste（第21）",
-          "dreißigste（第30），hundertste（第100）",
-          "",
-          "作形容词时（需变格！）：                 按 3",
-          "der erste Mann（第一个男人）",
-          "die zweite Frau（第二个女人）",
-          "das dritte Kind（第三个孩子）",
-          "",
-          "日期使用序数词：                         按 4",
-          "Am dritten Mai.（五月三日）"
-        ],
-        "pronunciation_mappings": {
-          "1": "erste, zweite, dritte, vierte, fünfte, sechste, siebte, achte, neunte",
-          "2": "zwanzigste, einundzwanzigste, dreißigste, hundertste",
-          "3": "der erste Mann, die zweite Frau, das dritte Kind",
-          "4": "Am dritten Mai"
-        }
       }
     ]
   },
@@ -441,7 +324,7 @@
     "lesson_id": "006",
     "trigger_word": "antworten",
     "trigger_card_number": 68,
-    "title": "第6课：现在时动词",
+    "title": "第7课：现在时动词",
     "header_color": "cyan",
     "pages": [
       {
@@ -475,7 +358,7 @@
     "lesson_id": "007",
     "trigger_word": "Geld",
     "trigger_card_number": 190,
-    "title": "第7课：否定",
+    "title": "第8课：否定",
     "header_color": "cyan",
     "pages": [
       {

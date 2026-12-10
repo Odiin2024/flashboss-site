@@ -8,7 +8,7 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "欢迎！法语拼写看似复杂，",
           "但发音规则非常一致。",
@@ -39,7 +39,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "鼻化元音——气流从鼻腔通过，",
           "发出元音但不要读出后面的 n/m：",
@@ -66,74 +66,13 @@
           "3": "Bon. Maison. Non.",
           "4": "Un. Lundi. Parfum."
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 4,
-        "content": [
-          "与英语不同的辅音：",
-          "",
-          "h = 始终不发音                          按 1",
-          "   habiter, homme, heure",
-          "",
-          "c 在 e/i/y 前 = 软音「s」               按 2",
-          "   ici, cinéma, merci",
-          "c 在 a/o/u 前 = 硬音「k」               按 3",
-          "   café, comme, cousin",
-          "ç = 始终发软音「s」（任何元音前）       按 4",
-          "   ça, français, garçon",
-          "",
-          "g 在 e/i/y 前 = 软音（类似「zh」）      按 5",
-          "   âge, manger, gilet",
-          "g 在 a/o/u 前 = 硬音如「go」中的 g      按 6",
-          "   gauche, gomme, légume",
-          "gn = 如 canyon 中的「ny」               按 8",
-          "   montagne, gagner, ligne"
-        ],
-        "pronunciation_mappings": {
-          "1": "Habiter. Homme. Heure.",
-          "2": "Ici. Cinéma. Merci.",
-          "3": "Café. Comme. Cousin.",
-          "4": "Ça. Français. Garçon.",
-          "5": "Âge. Manger. Gilet.",
-          "6": "Gauche. Gomme. Légume.",
-          "8": "Montagne. Gagner. Ligne."
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "词尾辅音通常不发音：",
-          "",
-          "",
-          "trop, beaucoup, nez, gros                按 1",
-          "（词尾 p, p, z, s 均不发音）",
-          "",
-          "例外——「CaReFuL」字母在词尾时            按 2",
-          "需要发音：",
-          "c, r, f, l → avec, professeur, chef,",
-          "animal",
-          "",
-          "重音：始终落在单词或短语的",
-          "最后一个音节上——",
-          "比西班牙语或英语简单得多。",
-          "",
-          "还有两个发音现象将在后续课程",
-          "单独讲解：省音（l'ami）和连音",
-          "（les amis），出现在相关卡片中。"
-        ],
-        "pronunciation_mappings": {
-          "1": "Trop. Beaucoup. Nez. Gros.",
-          "2": "Avec. Professeur. Chef. Animal."
-        }
       }
     ]
   },
   {
     "lesson_id": "002",
-    "trigger_word": "âge",
-    "trigger_card_number": 8,
+    "trigger_word": "père",
+    "trigger_card_number": 26,
     "title": "第2课：阅读卡片",
     "header_color": "green",
     "pages": [
@@ -191,9 +130,9 @@
   },
   {
     "lesson_id": "003",
-    "trigger_word": "madame",
-    "trigger_card_number": 18,
-    "title": "第3课：TU VS VOUS",
+    "trigger_word": "copain",
+    "trigger_card_number": 42,
+    "title": "第4课：TU VS VOUS",
     "header_color": "green",
     "pages": [
       {
@@ -249,67 +188,85 @@
     ]
   },
   {
-    "lesson_id": "004",
-    "trigger_word": "être",
-    "trigger_card_number": 76,
-    "title": "第4课：现在时",
+    "lesson_id": "039",
+    "trigger_word": "enfant",
+    "trigger_card_number": 31,
+    "title": "第3课：辅音",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
-          "法语动词分为三大类：",
-          "-ER（parler）  -IR（finir）  -RE（vendre）",
+          "与英语不同的辅音：",
           "",
-          "-ER 是最大的一类——大多数新学的",
-          "动词都属于 -ER 类。去掉 -er，加上：",
+          "h = 始终不发音                          按 1",
+          "   habiter, homme, heure",
           "",
-          "je parle            = 我说              按 1",
-          "tu parles           = 你说",
-          "il/elle parle       = 他／她说",
-          "nous parlons        = 我们说",
-          "vous parlez = 您／你们说（正式或复数）",
-          "ils/elles parlent   = 他们／她们说",
+          "c 在 e/i/y 前 = 软音「s」               按 2",
+          "   ici, cinéma, merci",
+          "c 在 a/o/u 前 = 硬音「k」               按 3",
+          "   café, comme, cousin",
+          "ç = 始终发软音「s」（任何元音前）       按 4",
+          "   ça, français, garçon",
           "",
-          "parle／parles／parle／parlent 的发音",
-          "完全相同——只有 nous 和 vous 的发音",
-          "发生变化。注意听词尾。"
+          "g 在 e/i/y 前 = 软音（类似「zh」）      按 5",
+          "   âge, manger, gilet",
+          "g 在 a/o/u 前 = 硬音如「go」中的 g      按 6",
+          "   gauche, gomme, légume",
+          "gn = 如 canyon 中的「ny」               按 8",
+          "   montagne, gagner, ligne"
         ],
-        "pronunciation": "Leçon quatre",
         "pronunciation_mappings": {
-          "1": "je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent"
+          "1": "Habiter. Homme. Heure.",
+          "2": "Ici. Cinéma. Merci.",
+          "3": "Café. Comme. Cousin.",
+          "4": "Ça. Français. Garçon.",
+          "5": "Âge. Manger. Gilet.",
+          "6": "Gauche. Gomme. Légume.",
+          "8": "Montagne. Gagner. Ligne."
         }
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
-          "-IR 动词（finir = 完成）：              按 1",
+          "词尾辅音通常不发音：",
           "",
-          "je finis            = 我完成",
-          "tu finis            = 你完成",
-          "il/elle finit       = 他／她完成",
-          "nous finissons      = 我们完成",
-          "vous finissez       = 您／你们完成",
-          "ils/elles finissent = 他们／她们完成",
           "",
-          "-RE 动词（vendre = 出售）：             按 2",
+          "trop, beaucoup, nez, gros                按 1",
+          "（词尾 p, p, z, s 均不发音）",
           "",
-          "je vends            = 我出售",
-          "tu vends            = 你出售",
-          "il/elle vend        = 他／她出售",
-          "nous vendons        = 我们出售",
-          "ils/elles vendent   = 他们／她们出售"
+          "例外——「CaReFuL」字母在词尾时            按 2",
+          "需要发音：",
+          "c, r, f, l → avec, professeur, chef,",
+          "animal",
+          "",
+          "重音：始终落在单词或短语的",
+          "最后一个音节上——",
+          "比西班牙语或英语简单得多。",
+          "",
+          "还有两个发音现象将在后续课程",
+          "单独讲解：省音（l'ami）和连音",
+          "（les amis），出现在相关卡片中。"
         ],
         "pronunciation_mappings": {
-          "1": "je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent",
-          "2": "je vends, tu vends, il vend, nous vendons, ils vendent"
+          "1": "Trop. Beaucoup. Nez. Gros.",
+          "2": "Avec. Professeur. Chef. Animal."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "040",
+    "trigger_word": "être",
+    "trigger_card_number": 76,
+    "title": "第5课：四大不规则动词",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "四大高频不规则动词，使用极其频繁。",
           "务必彻底牢记：",
@@ -340,10 +297,71 @@
     ]
   },
   {
+    "lesson_id": "004",
+    "trigger_word": "regarder",
+    "trigger_card_number": 89,
+    "title": "第6课：现在时",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "法语动词分为三大类：",
+          "-ER（parler）  -IR（finir）  -RE（vendre）",
+          "",
+          "-ER 是最大的一类——大多数新学的",
+          "动词都属于 -ER 类。去掉 -er，加上：",
+          "",
+          "je parle            = 我说              按 1",
+          "tu parles           = 你说",
+          "il/elle parle       = 他／她说",
+          "nous parlons        = 我们说",
+          "vous parlez = 您／你们说（正式或复数）",
+          "ils/elles parlent   = 他们／她们说",
+          "",
+          "parle／parles／parle／parlent 的发音",
+          "完全相同——只有 nous 和 vous 的发音",
+          "发生变化。注意听词尾。"
+        ],
+        "pronunciation": "Leçon quatre",
+        "pronunciation_mappings": {
+          "1": "je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent"
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "-IR 动词（finir = 完成）：              按 1",
+          "",
+          "je finis            = 我完成",
+          "tu finis            = 你完成",
+          "il/elle finit       = 他／她完成",
+          "nous finissons      = 我们完成",
+          "vous finissez       = 您／你们完成",
+          "ils/elles finissent = 他们／她们完成",
+          "",
+          "-RE 动词（vendre = 出售）：             按 2",
+          "",
+          "je vends            = 我出售",
+          "tu vends            = 你出售",
+          "il/elle vend        = 他／她出售",
+          "nous vendons        = 我们出售",
+          "ils/elles vendent   = 他们／她们出售"
+        ],
+        "pronunciation_mappings": {
+          "1": "je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent",
+          "2": "je vends, tu vends, il vend, nous vendons, ils vendent"
+        }
+      }
+    ]
+  },
+  {
     "lesson_id": "005",
     "trigger_word": "essayer",
     "trigger_card_number": 99,
-    "title": "第5课：否定",
+    "title": "第7课：否定",
     "header_color": "green",
     "pages": [
       {
@@ -410,12 +428,12 @@
     "lesson_id": "006",
     "trigger_word": "heure",
     "trigger_card_number": 151,
-    "title": "第6课：IL Y A 与报时",
+    "title": "第8课：IL Y A 与报时",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "IL Y A = 有……（表示存在）——",
           "这是一个固定短语，",
@@ -446,7 +464,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "报时使用 il est + heure(s)：",
           "",
@@ -473,10 +491,19 @@
           "4": "il est deux heures dix",
           "5": "il est trois heures moins dix"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "041",
+    "trigger_word": "été",
+    "trigger_card_number": 178,
+    "title": "第9课：联诵",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "联诵（Liaison）——词尾原本不发音的辅音",
           "在下一个元音前会“苏醒”：",
@@ -492,7 +519,7 @@
           "les amis → les_amis [z]                 按 6",
           "très utile → très_utile [z]             按 8",
           "",
-          "第8课将全面讲解联诵规则。"
+          "第12课将全面讲解联诵规则。"
         ],
         "pronunciation_mappings": {
           "1": "deux heures",

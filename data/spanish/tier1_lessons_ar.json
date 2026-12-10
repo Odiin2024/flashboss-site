@@ -8,7 +8,7 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "أهلا بك! النطق من أسهل ما في الإسبانية،",
           "فلكل حرف صوت ثابت تقريبا. للعربية ثلاث",
@@ -40,7 +40,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "صوامت تستحق الانتباه:",
           "",
@@ -68,62 +68,6 @@
           "4": "mañana, año, niño",
           "5": "perro, carro, arroz"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 4,
-        "content": [
-          "صوامت أخرى:",
-          "",
-          "‎v = باء، مثل b تماما‏‎              للاستماع 1",
-          "   vivir, verde, vamos",
-          "",
-          "‎z = سين؛ ثاء (في إسبانيا)‏‎         للاستماع 2",
-          "   zapato, vez, corazón",
-          "",
-          "‎c قبل e/i = سين، مثل z            للاستماع 3",
-          "   cine, hacer, ciudad",
-          "",
-          "‎c قبل a/o/u = كاف‏‎                 للاستماع 4",
-          "   casa, como, cuando",
-          "",
-          "‎g قبل e/i = خاء، مثل j            للاستماع 5",
-          "   gente, página, general",
-          "‏g قبل a/o/u = كالجيم المصرية (g)",
-          "وبين حركتين تلين إلى غين خفيفة: agua, lago"
-        ],
-        "pronunciation_mappings": {
-          "1": "vivir, verde, vamos",
-          "2": "zapato, vez, corazón",
-          "3": "cine, hacer, ciudad",
-          "4": "casa, como, cuando",
-          "5": "gente, página, general"
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "النبر وعلامته: قواعد بسيطة",
-          "",
-          "كلمة تنتهي بحركة أو n أو s:",
-          "   النبر على المقطع قبل الأخير",
-          "   CA-sa, HA-blan, CO-men",
-          "",
-          "كلمة تنتهي بأي حرف آخر:",
-          "   النبر على المقطع الأخير",
-          "   ha-BLAR, ciu-DAD, co-MER",
-          "",
-          "علامة النبر (´) تتقدم على القاعدة!",
-          "   فهي تبين موضع النبر",
-          "   ca-FÉ, ra-ZÓN, te-LÉ-fo-no",
-          "",
-          "علامتا ¿ و ¡ في أول الجملة خاصتان بالإسبانية!",
-          "   ¿Cómo estás?  ¡Hola!",
-          "",
-          "والقاعدة: ما يكتب هو ما ينطق."
-        ],
-        "pronunciation_mappings": {}
       }
     ]
   },
@@ -192,10 +136,75 @@
     ]
   },
   {
+    "lesson_id": "057",
+    "trigger_word": "apellido",
+    "trigger_card_number": 27,
+    "title": "الدرس 3: الأصوات والنبر",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "صوامت أخرى:",
+          "",
+          "‎v = باء، مثل b تماما‏‎              للاستماع 1",
+          "   vivir, verde, vamos",
+          "",
+          "‎z = سين؛ ثاء (في إسبانيا)‏‎         للاستماع 2",
+          "   zapato, vez, corazón",
+          "",
+          "‎c قبل e/i = سين، مثل z            للاستماع 3",
+          "   cine, hacer, ciudad",
+          "",
+          "‎c قبل a/o/u = كاف‏‎                 للاستماع 4",
+          "   casa, como, cuando",
+          "",
+          "‎g قبل e/i = خاء، مثل j            للاستماع 5",
+          "   gente, página, general",
+          "‏g قبل a/o/u = كالجيم المصرية (g)",
+          "وبين حركتين تلين إلى غين خفيفة: agua, lago"
+        ],
+        "pronunciation_mappings": {
+          "1": "vivir, verde, vamos",
+          "2": "zapato, vez, corazón",
+          "3": "cine, hacer, ciudad",
+          "4": "casa, como, cuando",
+          "5": "gente, página, general"
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "النبر وعلامته: قواعد بسيطة",
+          "",
+          "كلمة تنتهي بحركة أو n أو s:",
+          "   النبر على المقطع قبل الأخير",
+          "   CA-sa, HA-blan, CO-men",
+          "",
+          "كلمة تنتهي بأي حرف آخر:",
+          "   النبر على المقطع الأخير",
+          "   ha-BLAR, ciu-DAD, co-MER",
+          "",
+          "علامة النبر (´) تتقدم على القاعدة!",
+          "   فهي تبين موضع النبر",
+          "   ca-FÉ, ra-ZÓN, te-LÉ-fo-no",
+          "",
+          "علامتا ¿ و ¡ في أول الجملة خاصتان بالإسبانية!",
+          "   ¿Cómo estás?  ¡Hola!",
+          "",
+          "والقاعدة: ما يكتب هو ما ينطق."
+        ],
+        "pronunciation_mappings": {}
+      }
+    ]
+  },
+  {
     "lesson_id": "003",
     "trigger_word": "español",
     "trigger_card_number": 29,
-    "title": "الدرس 3: أدوات الاستفهام",
+    "title": "الدرس 4: أدوات الاستفهام",
     "header_color": "green",
     "pages": [
       {
@@ -233,7 +242,7 @@
     "lesson_id": "004",
     "trigger_word": "salir",
     "trigger_card_number": 50,
-    "title": "الدرس 4: الزمن الحاضر",
+    "title": "الدرس 5: الزمن الحاضر",
     "header_color": "green",
     "pages": [
       {
@@ -298,7 +307,7 @@
     "lesson_id": "005",
     "trigger_word": "mediodía",
     "trigger_card_number": 58,
-    "title": "الدرس 5: أفعال يتغير جذرها",
+    "title": "الدرس 6: أفعال يتغير جذرها",
     "header_color": "green",
     "pages": [
       {
@@ -335,7 +344,7 @@
     "lesson_id": "006",
     "trigger_word": "vez",
     "trigger_card_number": 76,
-    "title": "الدرس 6: HAY وتراكيب أساسية",
+    "title": "الدرس 7: HAY وتراكيب أساسية",
     "header_color": "green",
     "pages": [
       {
@@ -372,12 +381,12 @@
     "lesson_id": "007",
     "trigger_word": "joven",
     "trigger_card_number": 105,
-    "title": "الدرس 7: SER أم ESTAR",
+    "title": "الدرس 8: SER أم ESTAR",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "عرفنا نهايات الأفعال المنتظمة، فلنتعرف الآن",
           "إلى الأربعة الكبار من الأفعال غير القياسية،",
@@ -408,7 +417,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "العربية تقول «أنا طالب» بلا فعل، أما",
           "الإسبانية فتحتاج فعلا، ولها فعلان للكينونة:",
@@ -433,36 +442,6 @@
           "1": "soy estudiante, ella es inteligente, somos de México, son las cuatro",
           "2": "estoy cansado, ella está feliz, estamos en casa"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "المعنى يتغير بين ser و estar!‎",
-          "",
-          "‎ser aburrido = ممل (بطبعه)‏‎         للاستماع 1",
-          "‎estar aburrido = يشعر بالملل (الآن)",
-          "",
-          "‎ser listo = ذكي‏‎                    للاستماع 2",
-          "‎estar listo = جاهز",
-          "‎ser malo = سيئ (في طبعه)",
-          "‎estar malo = مريض",
-          "",
-          "‎SER (تصريف):‏‎                       للاستماع 3",
-          "soy, eres, es, somos, son",
-          "",
-          "‎ESTAR (تصريف):‏‎                     للاستماع 4",
-          "estoy, estás, está, estamos, están",
-          "",
-          "هذان أهم فعلين في الإسبانية، وسيظهران",
-          "في كل مكان."
-        ],
-        "pronunciation_mappings": {
-          "1": "ser aburrido, estar aburrido",
-          "2": "ser listo, estar listo, ser malo, estar malo",
-          "3": "soy, eres, es, somos, son",
-          "4": "estoy, estás, está, estamos, están"
-        }
       }
     ]
   },
@@ -470,7 +449,7 @@
     "lesson_id": "008",
     "trigger_word": "café",
     "trigger_card_number": 125,
-    "title": "الدرس 8: GUSTAR وأخواته",
+    "title": "الدرس 9: GUSTAR وأخواته",
     "header_color": "green",
     "pages": [
       {
@@ -505,15 +484,54 @@
     ]
   },
   {
-    "lesson_id": "009",
-    "trigger_word": "levantarse",
-    "trigger_card_number": 163,
-    "title": "الدرس 9: الأمر والمستقبل القريب",
+    "lesson_id": "058",
+    "trigger_word": "malo",
+    "trigger_card_number": 150,
+    "title": "الدرس 10: ser و estar والمعنى",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 1,
+        "content": [
+          "المعنى يتغير بين ser و estar!‎",
+          "",
+          "‎ser aburrido = ممل (بطبعه)‏‎         للاستماع 1",
+          "‎estar aburrido = يشعر بالملل (الآن)",
+          "",
+          "‎ser listo = ذكي‏‎                    للاستماع 2",
+          "‎estar listo = جاهز",
+          "‎ser malo = سيئ (في طبعه)",
+          "‎estar malo = مريض",
+          "",
+          "‎SER (تصريف):‏‎                       للاستماع 3",
+          "soy, eres, es, somos, son",
+          "",
+          "‎ESTAR (تصريف):‏‎                     للاستماع 4",
+          "estoy, estás, está, estamos, están",
+          "",
+          "هذان أهم فعلين في الإسبانية، وسيظهران",
+          "في كل مكان."
+        ],
+        "pronunciation_mappings": {
+          "1": "ser aburrido, estar aburrido",
+          "2": "ser listo, estar listo, ser malo, estar malo",
+          "3": "soy, eres, es, somos, son",
+          "4": "estoy, estás, está, estamos, están"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "009",
+    "trigger_word": "levantarse",
+    "trigger_card_number": 163,
+    "title": "الدرس 11: الأمر والمستقبل القريب",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "الأمر للمخاطب (tú)",
           "صيغة tú واحدة للمذكر والمؤنث، بخلاف العربية.",
@@ -543,7 +561,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "المستقبل القريب: ir + a + المصدر",
           "",
@@ -568,10 +586,19 @@
           "2": "voy, vas, va, vamos, van",
           "3": "estoy hablando, está comiendo"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "059",
+    "trigger_word": "acostarse",
+    "trigger_card_number": 178,
+    "title": "الدرس 12: الأفعال الانعكاسية",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "الأفعال الانعكاسية: يعود الفعل على فاعله.",
           "وتنتقل -se إلى الأمام بهذه الصيغ:",

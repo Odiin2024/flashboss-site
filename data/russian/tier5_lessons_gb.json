@@ -1,14 +1,121 @@
 [
   {
-    "lesson_id": "026",
-    "trigger_word": "больше",
-    "trigger_card_number": 876,
-    "title": "LESSON 26: COMPARING THINGS",
+    "lesson_id": "101",
+    "trigger_word": "вещь",
+    "trigger_card_number": 803,
+    "title": "LESSON 69: СВОЙ: ONE'S OWN",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 1,
+        "content": [
+          "свой means 'one's own'. It points back at",
+          "the subject of its sentence and changes",
+          "like мой (Lesson 10): свой, своя, своё, свои.",
+          "",
+          "   Он любит свою жену.                Press 1",
+          "   He loves his (own) wife.",
+          "   Он любит его жену.                 Press 2",
+          "   He loves his wife: another man's!",
+          "",
+          "With он, она and они the choice matters:",
+          "его, её and их always belong to someone",
+          "else. With я, ты, мы and вы both work:",
+          "   Я люблю свою работу.               Press 3",
+          "   Я люблю мою работу.                Press 4",
+          "   I love my work. (Both say it.)",
+          "",
+          "свой is never part of the subject itself:",
+          "Его брат врач, never Свой брат."
+        ],
+        "pronunciation_mappings": {
+          "1": "Он любит свою жену.",
+          "2": "Он любит его жену.",
+          "3": "Я люблю свою работу.",
+          "4": "Я люблю мою работу."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "102",
+    "trigger_word": "таблетка",
+    "trigger_card_number": 836,
+    "title": "LESSON 70: КОТОРЫЙ, ЧТО, ЕСЛИ",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "который joins two sentences. Its gender",
+          "and number come from the noun before it,",
+          "its case from its job in its own half.",
+          "A comma always stands in front of it.",
+          "",
+          "   У меня есть друг, который          Press 1",
+          "   живёт в Москве.",
+          "   I have a friend who lives in Moscow.",
+          "   Это девушка, которая               Press 2",
+          "   работает в банке.",
+          "   This is the girl who works at the bank.",
+          "   Это книга, которую я читаю.        Press 3",
+          "   This is the book I am reading.",
+          "   Это автобус, который мы ждём.      Press 4",
+          "   This is the bus we are waiting for.",
+          "",
+          "English can drop 'that' or 'which';",
+          "Russian never drops который."
+        ],
+        "pronunciation_mappings": {
+          "1": "У меня есть друг, который живёт в Москве.",
+          "2": "Это девушка, которая работает в банке.",
+          "3": "Это книга, которую я читаю.",
+          "4": "Это автобус, который мы ждём."
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "Two more joining words sit beside it.",
+          "",
+          "что, Lesson 3's 'what', also means 'that':",
+          "   Я знаю, что он дома.               Press 1",
+          "   I know (that) he is at home.",
+          "   Я думаю, что это правда.           Press 2",
+          "   I think it is true.",
+          "",
+          "If = если, for a real condition:",
+          "   Если хочешь, приходи.              Press 3",
+          "   Come over if you like.",
+          "   Если будет дождь, мы будем дома.   Press 4",
+          "   If it rains, we will stay at home.",
+          "",
+          "Both keep their comma. English says 'if it",
+          "rains'; Russian uses the future: будет.",
+          "'If' meaning 'whether' is a different word."
+        ],
+        "pronunciation_mappings": {
+          "1": "Я знаю, что он дома.",
+          "2": "Я думаю, что это правда.",
+          "3": "Если хочешь, приходи.",
+          "4": "Если будет дождь, мы будем дома."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "026",
+    "trigger_word": "больше",
+    "trigger_card_number": 876,
+    "title": "LESSON 71: COMPARING THINGS",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "To compare two things, add -ее to the",
           "adjective's stem. The new word never",
@@ -36,7 +143,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "The four you will hear most often are",
           "irregular. Learn them as words:",
@@ -61,10 +168,19 @@
           "3": "Мне нужно больше времени.",
           "4": "Говори меньше, слушай больше!"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "103",
+    "trigger_word": "самый",
+    "trigger_card_number": 880,
+    "title": "LESSON 72: OLDER, AND THE MOST",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 4,
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "A few more change the stem, then end in -е:",
           "   дорогой -> дороже, дешёвый -> дешевле",
@@ -72,7 +188,7 @@
           "   короткий -> короче, старый -> старше (age)",
           "",
           "чем can drop out. Then the second thing",
-          "goes into the genitive of Lesson 12,",
+          "goes into the genitive of Lesson 26,",
           "with no comma:",
           "   Брат старше сестры.                Press 1",
           "   My brother is older than my sister.",
@@ -90,8 +206,8 @@
         }
       },
       {
-        "page": 4,
-        "total_pages": 4,
+        "page": 2,
+        "total_pages": 2,
         "content": [
           "For 'the most', put самый in front of",
           "the adjective. It agrees with the noun",
@@ -125,12 +241,12 @@
     "lesson_id": "027",
     "trigger_word": "вообще",
     "trigger_card_number": 896,
-    "title": "LESSON 27: THE LITTLE WORDS",
+    "title": "LESSON 73: THE LITTLE WORDS",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 5,
+        "total_pages": 2,
         "content": [
           "Spoken Russian is held together by small",
           "words that mean nothing on their own.",
@@ -160,7 +276,7 @@
       },
       {
         "page": 2,
-        "total_pages": 5,
+        "total_pages": 2,
         "content": [
           "Speech throws away whatever the moment",
           "already supplies, often the verb",
@@ -171,7 +287,7 @@
           "That is ты Russian, at a kitchen table.",
           "To вы, keep the whole sentence.",
           "",
-          "Lesson 25 left one 'if' open: 'if' that",
+          "Lesson 70 left one 'if' open: 'if' that",
           "means 'whether'. That is ли, right after",
           "the word the question is about:",
           "   Я не знаю, дома ли он.             Press 4",
@@ -186,10 +302,19 @@
           "4": "Я не знаю, дома ли он.",
           "5": "Не знаешь, есть ли тут аптека?"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "104",
+    "trigger_word": "везде",
+    "trigger_card_number": 898,
+    "title": "LESSON 74: ALREADY, ONLY, EVEN",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 5,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "уже = already, ещё = still or yet. With",
           "не they turn into 'no longer' and",
@@ -217,10 +342,19 @@
           "4": "Я пью только чай.",
           "5": "Он работает даже в субботу."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "105",
+    "trigger_word": "внучка",
+    "trigger_card_number": 906,
+    "title": "LESSON 75: ВЕСЬ AND САМ",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 4,
-        "total_pages": 5,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "весь means 'all, the whole', and it",
           "changes like an adjective: весь день,",
@@ -234,7 +368,7 @@
           "",
           "сам = oneself: сам, сама, само, сами.",
           "It stresses the doer; the object",
-          "'oneself' is себя of Lesson 19.",
+          "'oneself' is себя of Lesson 45.",
           "   Я сам знаю.                        Press 3",
           "   I know that myself.",
           "   Она всё сделала сама.              Press 4",
@@ -246,34 +380,44 @@
           "3": "Я сам знаю.",
           "4": "Она всё сделала сама."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "082",
+    "trigger_word": "уважаемый",
+    "trigger_card_number": 962,
+    "title": "LESSON 76: ONE NAME, THREE FORMS",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 5,
-        "total_pages": 5,
+        "page": 1,
+        "total_pages": 1,
         "content": [
-          "Russian says 'no' twice, and both stay.",
-          "Every ни- word needs не before its verb:",
-          "никто, ничего, нигде, никуда, никогда.",
-          "   Никто не знает.                    Press 1",
-          "   Nobody knows.",
-          "   Я ничего не понимаю.               Press 2",
-          "   I don't understand anything.",
-          "   Он нигде не работает.              Press 3",
-          "   He doesn't work anywhere.",
-          "   Мы никуда не идём.                 Press 4",
-          "   We aren't going anywhere.",
+          "One man, three heights:",
           "",
-          "вообще means 'in general'. After не it",
-          "turns into 'at all':",
-          "   Я вообще не пью кофе.              Press 5",
-          "   I don't drink coffee at all."
+          "   Саша                               Press 1",
+          "   Александр                          Press 2",
+          "   Александр Иванович                 Press 3",
+          "",
+          "The first is his friends, the second a",
+          "form or a bad moment, the third the",
+          "clinic, the office, anyone he says вы to.",
+          "",
+          "On paper the order turns around, family",
+          "name first, and the nurse reads it whole:",
+          "",
+          "   Иванова Анна Петровна!             Press 4",
+          "",
+          "Ask for the отчество early. It is not a",
+          "formality: it is how you are allowed to",
+          "speak to a person."
         ],
         "pronunciation_mappings": {
-          "1": "Никто не знает.",
-          "2": "Я ничего не понимаю.",
-          "3": "Он нигде не работает.",
-          "4": "Мы никуда не идём.",
-          "5": "Я вообще не пью кофе."
+          "1": "Саша.",
+          "2": "Александр.",
+          "3": "Александр Иванович.",
+          "4": "Иванова Анна Петровна!"
         }
       }
     ]
@@ -282,12 +426,12 @@
     "lesson_id": "028",
     "trigger_word": "просить",
     "trigger_card_number": 966,
-    "title": "LESSON 28: POLITE БЫ AND ЧТОБЫ",
+    "title": "LESSON 77: POLITE БЫ AND ЧТОБЫ",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "Russian has no 'would'. One small word",
           "does its work: бы, beside a past form.",
@@ -315,7 +459,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "A request is softest as a question,",
           "with не and бы inside it:",
@@ -340,10 +484,19 @@
           "3": "Я прошу вас подписать документ.",
           "4": "Можно вас попросить?"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "107",
+    "trigger_word": "предлагать",
+    "trigger_card_number": 967,
+    "title": "LESSON 78: БЫ ALONE, AND ЧТОБЫ",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 4,
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "Speech can drop the verb and keep бы,",
           "with the person in the dative:",
@@ -370,8 +523,8 @@
         }
       },
       {
-        "page": 4,
-        "total_pages": 4,
+        "page": 2,
+        "total_pages": 2,
         "content": [
           "чтобы is что and бы grown together. Its",
           "first job is 'in order to'. When one",
@@ -402,15 +555,53 @@
     ]
   },
   {
-    "lesson_id": "029",
-    "trigger_word": "всё равно",
-    "trigger_card_number": 1000,
-    "title": "LESSON 29: ALL SIX CASES",
+    "lesson_id": "106",
+    "trigger_word": "извиняться",
+    "trigger_card_number": 971,
+    "title": "LESSON 79: NO, TWICE OVER",
     "header_color": "cyan",
     "pages": [
       {
         "page": 1,
-        "total_pages": 6,
+        "total_pages": 1,
+        "content": [
+          "Russian says 'no' twice, and both stay.",
+          "Every ни- word needs не before its verb:",
+          "никто, ничего, нигде, никуда, никогда.",
+          "   Никто не знает.                    Press 1",
+          "   Nobody knows.",
+          "   Я ничего не понимаю.               Press 2",
+          "   I don't understand anything.",
+          "   Он нигде не работает.              Press 3",
+          "   He doesn't work anywhere.",
+          "   Мы никуда не идём.                 Press 4",
+          "   We aren't going anywhere.",
+          "",
+          "вообще means 'in general'. After не it",
+          "turns into 'at all':",
+          "   Я вообще не пью кофе.              Press 5",
+          "   I don't drink coffee at all."
+        ],
+        "pronunciation_mappings": {
+          "1": "Никто не знает.",
+          "2": "Я ничего не понимаю.",
+          "3": "Он нигде не работает.",
+          "4": "Мы никуда не идём.",
+          "5": "Я вообще не пью кофе."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "029",
+    "trigger_word": "рассказывать",
+    "trigger_card_number": 974,
+    "title": "LESSON 80: SIX CASES IN ONE LINE",
+    "header_color": "cyan",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "A thousand words, and all six cases can",
           "stand in one sentence:",
@@ -435,7 +626,7 @@
       },
       {
         "page": 2,
-        "total_pages": 6,
+        "total_pages": 2,
         "content": [
           "Each case answers its own question.",
           "Ask the question and the ending follows.",
@@ -448,7 +639,7 @@
           "   What is it? It's a key.",
           "",
           "кого? что? asks for the accusative of",
-          "Lesson 9, the object: -а/-я turns into",
+          "Lesson 16, the object: -а/-я turns into",
           "-у/-ю, a living masculine takes -а/-я.",
           "   Кого ты ждёшь? Брата.              Press 3",
           "   Who are you waiting for? My brother.",
@@ -461,13 +652,22 @@
           "3": "Кого ты ждёшь? Брата.",
           "4": "Что ты читаешь? Книгу."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "153",
+    "trigger_word": "случайно",
+    "trigger_card_number": 990,
+    "title": "LESSON 81: THE CASE QUESTIONS",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 6,
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "кого? чего? asks for the genitive of",
-          "Lesson 12: 'of', 'from', 'without', and",
+          "Lesson 26: 'of', 'from', 'without', and",
           "every 'there is no'.",
           "   Чего у нас нет? Хлеба.             Press 1",
           "   What are we out of? Bread.",
@@ -475,7 +675,7 @@
           "   Who has the key? Dad.",
           "",
           "кому? чему? asks for the dative of",
-          "Lesson 18: to whom, for whom, and the",
+          "Lesson 42: to whom, for whom, and the",
           "мне of мне нравится.",
           "   Кому ты звонишь? Маме.             Press 3",
           "   Who are you calling? Mum.",
@@ -490,11 +690,11 @@
         }
       },
       {
-        "page": 4,
-        "total_pages": 6,
+        "page": 2,
+        "total_pages": 2,
         "content": [
           "кем? чем? asks for the instrumental of",
-          "Lesson 22: the tool, the company after",
+          "Lesson 57: the tool, the company after",
           "с, and the role.",
           "   Чем ты пишешь? Ручкой.             Press 1",
           "   What are you writing with? A pen.",
@@ -504,7 +704,7 @@
           "   What does your father do? A doctor.",
           "",
           "о ком? о чём? asks for the prepositional",
-          "of Lessons 6 and 24: where, and about",
+          "of Lessons 4 and 65: where, and about",
           "what. It never stands without a",
           "preposition.",
           "   О чём ты думаешь? О работе.        Press 4",
@@ -519,10 +719,19 @@
           "4": "О чём ты думаешь? О работе.",
           "5": "Где ключи? В сумке."
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "154",
+    "trigger_word": "всё равно",
+    "trigger_card_number": 1000,
+    "title": "LESSON 82: ALL SIX CASES",
+    "header_color": "cyan",
+    "pages": [
       {
-        "page": 5,
-        "total_pages": 6,
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "The whole system on one page, in the",
           "singular:",
@@ -547,13 +756,13 @@
         }
       },
       {
-        "page": 6,
-        "total_pages": 6,
+        "page": 2,
+        "total_pages": 2,
         "content": [
           "Six questions, six sets of endings, a",
           "thousand words. Core is complete.",
           "",
-          "The last card is всё равно: 'all the",
+          "Core's last card is всё равно: 'all the",
           "same', 'it doesn't matter':",
           "   Мне всё равно.                     Press 1",
           "   I don't mind either way.",

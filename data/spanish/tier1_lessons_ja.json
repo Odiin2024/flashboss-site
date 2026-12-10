@@ -8,7 +8,7 @@
     "pages": [
       {
         "page": 1,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "ようこそ!スペイン語の発音は、学ぶうえで",
           "いちばんやさしい部分の一つです。文字はほぼ",
@@ -40,7 +40,7 @@
       },
       {
         "page": 2,
-        "total_pages": 4,
+        "total_pages": 2,
         "content": [
           "英語とちがう読み方をする子音:",
           "",
@@ -68,62 +68,6 @@
           "4": "mañana, año, niño",
           "5": "perro, carro, arroz"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 4,
-        "content": [
-          "英語とちがう子音、つづき:",
-          "",
-          "v = b と同じ音。唇を軽く合わせる     1を押す",
-          "   vivir, verde, vamos",
-          "",
-          "z =「ス」の音(中南米)                2を押す",
-          "   zapato, vez, corazón",
-          "",
-          "e/i の前の c =「ス」の音             3を押す",
-          "   cine, hacer, ciudad",
-          "",
-          "a/o/u の前の c =「ク」の音           4を押す",
-          "   casa, como, cuando",
-          "",
-          "e/i の前の g = のどの奥の「ハ」の音  5を押す",
-          "   gente, página, general",
-          "",
-          "a/o/u の前の g は「ガ行」の音です。"
-        ],
-        "pronunciation_mappings": {
-          "1": "vivir, verde, vamos",
-          "2": "zapato, vez, corazón",
-          "3": "cine, hacer, ciudad",
-          "4": "casa, como, cuando",
-          "5": "gente, página, general"
-        }
-      },
-      {
-        "page": 4,
-        "total_pages": 4,
-        "content": [
-          "アクセント(強勢)の規則はかんたんです:",
-          "",
-          "母音・n・s で終わる語:",
-          "   後ろから2番目の音節を強く読みます",
-          "   CA-sa, HA-blan, CO-men",
-          "",
-          "それ以外の文字で終わる語:",
-          "   最後の音節を強く読みます",
-          "   ha-BLAR, ciu-DAD, co-MER",
-          "",
-          "アクセント記号(´)が付いたら例外です:",
-          "   記号の付いた音節を強く読みます",
-          "   ca-FÉ, ra-ZÓN, te-LÉ-fo-no",
-          "",
-          "¿ と ¡ はスペイン語だけの記号です:",
-          "   ¿Cómo estás?  ¡Hola!",
-          "",
-          "見えたとおりに読む。これが原則です。"
-        ],
-        "pronunciation_mappings": {}
       }
     ]
   },
@@ -192,10 +136,75 @@
     ]
   },
   {
+    "lesson_id": "057",
+    "trigger_word": "apellido",
+    "trigger_card_number": 27,
+    "title": "第3課：音とアクセント",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "英語とちがう子音、つづき:",
+          "",
+          "v = b と同じ音。唇を軽く合わせる     1を押す",
+          "   vivir, verde, vamos",
+          "",
+          "z =「ス」の音(中南米)                2を押す",
+          "   zapato, vez, corazón",
+          "",
+          "e/i の前の c =「ス」の音             3を押す",
+          "   cine, hacer, ciudad",
+          "",
+          "a/o/u の前の c =「ク」の音           4を押す",
+          "   casa, como, cuando",
+          "",
+          "e/i の前の g = のどの奥の「ハ」の音  5を押す",
+          "   gente, página, general",
+          "",
+          "a/o/u の前の g は「ガ行」の音です。"
+        ],
+        "pronunciation_mappings": {
+          "1": "vivir, verde, vamos",
+          "2": "zapato, vez, corazón",
+          "3": "cine, hacer, ciudad",
+          "4": "casa, como, cuando",
+          "5": "gente, página, general"
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "アクセント(強勢)の規則はかんたんです:",
+          "",
+          "母音・n・s で終わる語:",
+          "   後ろから2番目の音節を強く読みます",
+          "   CA-sa, HA-blan, CO-men",
+          "",
+          "それ以外の文字で終わる語:",
+          "   最後の音節を強く読みます",
+          "   ha-BLAR, ciu-DAD, co-MER",
+          "",
+          "アクセント記号(´)が付いたら例外です:",
+          "   記号の付いた音節を強く読みます",
+          "   ca-FÉ, ra-ZÓN, te-LÉ-fo-no",
+          "",
+          "¿ と ¡ はスペイン語だけの記号です:",
+          "   ¿Cómo estás?  ¡Hola!",
+          "",
+          "見えたとおりに読む。これが原則です。"
+        ],
+        "pronunciation_mappings": {}
+      }
+    ]
+  },
+  {
     "lesson_id": "003",
     "trigger_word": "español",
     "trigger_card_number": 29,
-    "title": "第3課：疑問詞",
+    "title": "第4課：疑問詞",
     "header_color": "green",
     "pages": [
       {
@@ -233,7 +242,7 @@
     "lesson_id": "004",
     "trigger_word": "salir",
     "trigger_card_number": 50,
-    "title": "第4課：現在形",
+    "title": "第5課：現在形",
     "header_color": "green",
     "pages": [
       {
@@ -296,7 +305,7 @@
     "lesson_id": "005",
     "trigger_word": "mediodía",
     "trigger_card_number": 58,
-    "title": "第5課：語幹の母音が変わる動詞",
+    "title": "第6課：語幹の母音が変わる動詞",
     "header_color": "green",
     "pages": [
       {
@@ -333,7 +342,7 @@
     "lesson_id": "006",
     "trigger_word": "vez",
     "trigger_card_number": 76,
-    "title": "第6課：HAY と基本の文型",
+    "title": "第7課：HAY と基本の文型",
     "header_color": "green",
     "pages": [
       {
@@ -370,12 +379,12 @@
     "lesson_id": "007",
     "trigger_word": "joven",
     "trigger_card_number": 105,
-    "title": "第7課：SER と ESTAR",
+    "title": "第8課：SER と ESTAR",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "規則動詞の語尾は学びました。次は最重要の",
           "不規則動詞4つです。規則から外れるので、",
@@ -406,7 +415,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "スペイン語には「である」の動詞が2つ:",
           "SER = それが何であるか",
@@ -431,36 +440,6 @@
           "1": "soy estudiante, ella es inteligente, somos de México, son las cuatro",
           "2": "estoy cansado, ella está feliz, estamos en casa"
         }
-      },
-      {
-        "page": 3,
-        "total_pages": 3,
-        "content": [
-          "ser と estar では意味が変わります!",
-          "",
-          "ser aburrido = つまらない人だ         1を押す",
-          "estar aburrido = 今退屈している",
-          "",
-          "ser listo = 賢い                      2を押す",
-          "estar listo = 準備ができている",
-          "ser malo = 性格が悪い",
-          "estar malo = 具合が悪い",
-          "",
-          "SER の活用:                           3を押す",
-          "soy, eres, es, somos, son",
-          "",
-          "ESTAR の活用:                         4を押す",
-          "estoy, estás, está, estamos, están",
-          "",
-          "この2つはスペイン語で最も重要な動詞です。",
-          "どんな文にも必ず出てきます。"
-        ],
-        "pronunciation_mappings": {
-          "1": "ser aburrido, estar aburrido",
-          "2": "ser listo, estar listo, ser malo, estar malo",
-          "3": "soy, eres, es, somos, son",
-          "4": "estoy, estás, está, estamos, están"
-        }
       }
     ]
   },
@@ -468,7 +447,7 @@
     "lesson_id": "008",
     "trigger_word": "café",
     "trigger_card_number": 125,
-    "title": "第8課：GUSTAR と同じ型の動詞",
+    "title": "第9課：GUSTAR と同じ型の動詞",
     "header_color": "green",
     "pages": [
       {
@@ -503,15 +482,54 @@
     ]
   },
   {
-    "lesson_id": "009",
-    "trigger_word": "levantarse",
-    "trigger_card_number": 163,
-    "title": "第9課：命令形と近い未来",
+    "lesson_id": "058",
+    "trigger_word": "malo",
+    "trigger_card_number": 150,
+    "title": "第10課：ser/estar と意味",
     "header_color": "green",
     "pages": [
       {
         "page": 1,
-        "total_pages": 3,
+        "total_pages": 1,
+        "content": [
+          "ser と estar では意味が変わります!",
+          "",
+          "ser aburrido = つまらない人だ         1を押す",
+          "estar aburrido = 今退屈している",
+          "",
+          "ser listo = 賢い                      2を押す",
+          "estar listo = 準備ができている",
+          "ser malo = 性格が悪い",
+          "estar malo = 具合が悪い",
+          "",
+          "SER の活用:                           3を押す",
+          "soy, eres, es, somos, son",
+          "",
+          "ESTAR の活用:                         4を押す",
+          "estoy, estás, está, estamos, están",
+          "",
+          "この2つはスペイン語で最も重要な動詞です。",
+          "どんな文にも必ず出てきます。"
+        ],
+        "pronunciation_mappings": {
+          "1": "ser aburrido, estar aburrido",
+          "2": "ser listo, estar listo, ser malo, estar malo",
+          "3": "soy, eres, es, somos, son",
+          "4": "estoy, estás, está, estamos, están"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "009",
+    "trigger_word": "levantarse",
+    "trigger_card_number": 163,
+    "title": "第11課：命令形と近い未来",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
         "content": [
           "親しい相手への命令形(tú)",
           "",
@@ -541,7 +559,7 @@
       },
       {
         "page": 2,
-        "total_pages": 3,
+        "total_pages": 2,
         "content": [
           "近い未来の言い方:ir + a + 不定詞",
           "",
@@ -566,10 +584,19 @@
           "2": "voy, vas, va, vamos, van",
           "3": "estoy hablando, está comiendo"
         }
-      },
+      }
+    ]
+  },
+  {
+    "lesson_id": "059",
+    "trigger_word": "acostarse",
+    "trigger_card_number": 178,
+    "title": "第12課：再帰動詞",
+    "header_color": "green",
+    "pages": [
       {
-        "page": 3,
-        "total_pages": 3,
+        "page": 1,
+        "total_pages": 1,
         "content": [
           "再帰動詞:動作が自分自身に返ってきます。",
           "-se は me, te, se, nos, se の形で",
