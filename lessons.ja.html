@@ -338,8 +338,8 @@ function niceTitle(t){ return String(t||'').toLowerCase().replace(/(^|[^a-z'])([
 /* "Lesson N: Title" for every lesson — N from the (sequential) lesson_id, so milestone/
    resource pages that carry no number in their title get one too. */
 function bareTitle(L){ return niceTitle(String((L&&L.title)||'').replace(/^\s*(?:lesson|lektion|lecci[oó]n|урок|leçon|الدرس)\s+\d+\s*[:.：–—-]\s*/i,'').replace(/^\s*第\s*\d+\s*[课課]\s*[:：.–—-]?\s*/,'').replace(/^\s*(?:レッスン|课程)\s*\d+\s*[:：.–—-]?\s*/,'').trim()); }
-/* The number shown is the in-game number from the title (lessons are numbered as met); the lesson_id is only a stable key for audio and URLs. Fallback to the id when a title carries no number. */
-function lessonNum(L){ const m=String((L&&L.title)||'').match(/^\s*(?:(?:lesson|lektion|lecci[oó]n|урок|leçon|الدرس|レッスン|课程)\s*|第\s*)(\d+)/i); return m?parseInt(m[1],10):parseInt(L&&L.lesson_id,10); }
+/* The number shown is the in-game number from the title (lessons are numbered as met); the lesson_id is only a stable key for audio and URLs. A title with no number (prefaces, welcomes) shows none. */
+function lessonNum(L){ const m=String((L&&L.title)||'').match(/^\s*(?:(?:lesson|lektion|lecci[oó]n|урок|leçon|الدرس|レッスン|课程)\s*|第\s*)(\d+)/i); return m?parseInt(m[1],10):NaN; }
 function lessonLabel(L){ const n=lessonNum(L); return (isNaN(n)||n===0?'':'レッスン'+n+'：')+bareTitle(L); }  // window header — lesson_id 000 (GETTING STARTED, WELCOME TO TOKI PONA) is a preface, not lesson 0: it shows its bare title
 function optLabel(L){ const n=lessonNum(L); return (isNaN(n)||n===0?'':n+': ')+bareTitle(L); }              // dropdown (category is already "Lesson")
 function foreignKeyOf(page){ return Object.keys(page).find(k=>k!=='english' && Array.isArray(page[k])); }
