@@ -12,6 +12,7 @@
 @page { size: A4; margin: 0; }
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
+body { font-variant-ligatures: no-common-ligatures; }
 body { font-family: "Noto Serif", serif; font-size: 10.4pt; line-height: 1.5; color: var(--ink);
   -webkit-print-color-adjust: exact; print-color-adjust: exact; }
 
