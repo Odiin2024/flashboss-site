@@ -11,7 +11,9 @@ L="$1"; [ -n "$L" ] || { echo "usage: $0 <lang>"; exit 2; }
 cd "$(dirname "$0")"
 H=head.$L.html; [ -f "$H" ] || H=head.html
 O=opt; [ -d "opt_$L" ] && O=opt_$L
-{ cat "$H"; cat parts_$L/*.html; cat tail.html; } | sed "s|\.\./shots/|$O/|g" > manual_$L.html
+{ cat "$H"; cat parts_$L/*.html; cat tail.html; } > manual_$L.html
+# per picture: the language's own shot where it exists, else the English one
+python3 -c 'import re,os,sys;f,O=sys.argv[1:];t=open(f).read();t=re.sub(r"\.\./shots/([^\"\x27 )]+)",lambda m:(O if os.path.exists(O+"/"+m.group(1)) else "opt")+"/"+m.group(1),t);open(f,"w").write(t)' manual_$L.html "$O"
 google-chrome --headless=new --disable-gpu --no-sandbox --no-pdf-header-footer --run-all-compositor-stages-before-draw --virtual-time-budget=8000 \
   --user-data-dir="$PWD/.chrome_$L" --print-to-pdf=manual_$L.pdf "file://$PWD/manual_$L.html" 2>/dev/null
 google-chrome --headless=new --disable-gpu --no-sandbox --virtual-time-budget=8000 --user-data-dir="$PWD/.chrome_$L" --window-size=794,1123 --dump-dom "file://$PWD/manual_$L.html" 2>/dev/null | grep -o "ROOM_MM[^<]*"
