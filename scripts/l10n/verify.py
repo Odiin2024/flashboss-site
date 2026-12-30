@@ -42,7 +42,7 @@ import re, sys, pathlib, html as H
 from collections import Counter
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
-from localize_new_pages import BASE, LOCALES, NATIVE, THOUSANDS, HTML_LANG, page_name
+from localize_new_pages import BASE, BETA, LOCALES, NATIVE, THOUSANDS, HTML_LANG, page_name
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
 PACKS = ["English Advance", "German Roots", "Norman Roots",
@@ -76,7 +76,7 @@ FUNC = re.compile(r"(?<![-\w])(the|and|with|from|that|this|which|every|your|you|
 # fires at the very start of a line, where an English article is what it is.
 STRANDED = re.compile(r"^(an?|the)\s", re.I)
 BANNED = [(re.compile(r"\b[ABC][12]\b"), "CEFR level code"),
-          (re.compile(r"\b\d+\s*(hours?|hrs?|Stunden|horas|時間|小时|часов)\b", re.I), "hours figure"),
+          (re.compile(r"\b\d+\s*(hours?|hrs?|Stunden|horas|jam|時間|小时|часов)\b", re.I), "hours figure"),
           (re.compile(r"[$€£¥]\s?\d"), "price")]
 
 
@@ -144,7 +144,7 @@ def check(base, loc):
     for l in LOCALES:
         if (ROOT / page_name(base, l)).exists() and f'>{NATIVE[l]}</a>' not in lo:
             bad.append(f"switcher missing {NATIVE[l]}")
-    if 'class="beta-note"' not in lo:
+    if loc in BETA and 'class="beta-note"' not in lo:   # pt and id carry none, by rule
         bad.append("beta-translation notice absent")
 
     left = [x for x in text_lines(lo)

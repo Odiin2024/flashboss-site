@@ -20,7 +20,7 @@
    MAINTENANCE: AVAIL maps each page's base name -> the locales that
    have a translated file. When a localized page ships (or a locale
    is dropped), update the one line here. Keep it in sync with the
-   hreflang blocks. Locale codes: de, es, ja, zh, ru.
+   hreflang blocks. Locale codes: de, es, ja, zh, ru, ar, pt, id.
    ============================================================ */
 (function () {
   var AVAIL = {
@@ -29,8 +29,8 @@
     'voices':         ['de', 'es', 'ja', 'zh', 'ru', 'ar'],
     'about':          ['de', 'es', 'ja', 'zh', 'ru', 'ar'],
     'resources':      ['de', 'es', 'ja', 'zh', 'ru'],
-    'wordlists':      ['de', 'es', 'ja', 'zh', 'ru', 'ar'],
-    'lessons':        ['de', 'es', 'ja', 'zh', 'ru', 'ar'],
+    'wordlists':      ['de', 'es', 'ja', 'zh', 'ru', 'ar', 'pt', 'id'],
+    'lessons':        ['de', 'es', 'ja', 'zh', 'ru', 'ar', 'pt', 'id'],
     'latin-roots':    ['de', 'es', 'ja', 'zh', 'ru'],
     'french':         ['de', 'es', 'ja', 'zh', 'ru'],
     'toki-pona':      ['de', 'es', 'ja', 'zh', 'ru'],

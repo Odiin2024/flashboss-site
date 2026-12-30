@@ -33,9 +33,10 @@ CANON, and it is not negotiable:
 import re, sys, pathlib
 
 BASE = "https://odiin2024.github.io/flashboss-site/"
-LOCALES = ["en", "de", "es", "ja", "zh", "ru", "ar"]
+LOCALES = ["en", "de", "es", "ja", "zh", "ru", "ar", "pt", "id"]
 NATIVE = {"en": "English", "de": "Deutsch", "es": "Español",
-          "ja": "日本語", "zh": "简体中文", "ru": "Русский", "ar": "العربية"}
+          "ja": "日本語", "zh": "简体中文", "ru": "Русский", "ar": "العربية",
+          "pt": "Português", "id": "Bahasa Indonesia"}
 # Right-to-left locales: <html dir="rtl">, an Arabic-capable font and the RTL
 # overrides below. Odiin 2026-11-01: Arabic is a fully supported site language.
 RTL = {"ar"}
@@ -56,21 +57,23 @@ BETA = {
 # exist rather than assumed: de/es "1.000", ja/zh "1,000", ru "1000" (67 plain
 # occurrences across the Russian pages against 3 stray comma forms). NOTHING IS
 # RECOUNTED — this only reshapes a separator the English page already wrote.
-THOUSANDS = {"en": ",", "de": ".", "es": ".", "ja": ",", "zh": ",", "ru": "", "ar": ","}  # ar: ASCII digits, 3,000 (house rule)
+THOUSANDS = {"en": ",", "de": ".", "es": ".", "ja": ",", "zh": ",", "ru": "", "ar": ",", "pt": ".", "id": "."}  # ar: ASCII digits, 3,000 (house rule)
 
 # The language button's accessible name, lifted from the home page of each
 # locale so the new pages say what the established ones already say.
 # The <html lang> attribute is not always the locale code. The site writes
 # zh-Hans, the script subtag, on 18 pages against 4 stragglers that write plain
 # zh; the FILE NAME and the hreflang stay "zh" either way.
-HTML_LANG = {"en": "en", "de": "de", "es": "es", "ja": "ja", "zh": "zh-Hans", "ru": "ru", "ar": "ar"}
+HTML_LANG = {"en": "en", "de": "de", "es": "es", "ja": "ja", "zh": "zh-Hans", "ru": "ru", "ar": "ar",
+             "pt": "pt-BR", "id": "id"}
 
 SWITCH_LABEL = {"en": "Choose language", "de": "Sprache wählen", "es": "Elegir idioma",
-                "ja": "言語を選択", "zh": "选择语言", "ru": "Выбрать язык", "ar": "اختيار اللغة"}
+                "ja": "言語を選択", "zh": "选择语言", "ru": "Выбрать язык", "ar": "اختيار اللغة",
+                "pt": "Escolher idioma", "id": "Pilih bahasa"}
 # Steam's own l= value per locale, so a store link opens in the reader's language
 # (the same map scripts/stamp_nav.py uses for the menu's Steam button).
 STEAM_L = {"de": "german", "es": "spanish", "ja": "japanese", "zh": "schinese",
-           "ru": "russian", "ar": "arabic"}
+           "ru": "russian", "ar": "arabic", "pt": "brazilian", "id": "indonesian"}
 
 
 def assets(s, loc):
@@ -191,9 +194,10 @@ def page_url(base, loc):
     return BASE if (base == "index" and loc == "en") else BASE + page_name(base, loc)
 
 
-def build(base, loc, strings, title, description, rtl_css=""):
+def build(base, loc, strings, title, description, rtl_css="", src=None):
     """Return the finished HTML for <base>.<loc>.html."""
-    src = open(f"{base}.html", encoding="utf-8").read()
+    if src is None:   # scripts/l10n/segments.py hands over the page with its prose already placed
+        src = open(f"{base}.html", encoding="utf-8").read()
     s = src
 
     # ---- prose, longest first so a short key cannot eat part of a long one ----
@@ -254,12 +258,15 @@ def build(base, loc, strings, title, description, rtl_css=""):
                lambda m: m.group(1) + loc.upper() + '<span class="lang-caret">', s, count=1)
 
     # ---- the beta notice, and the style it needs ----
-    s = s.replace("</style>", BETA_CSS + "</style>", 1)
-    note = BETA[loc].format(en=page_name(base, "en"))
-    s = s.replace("<body>", f'<body>\n<div class="beta-note" role="status">{note}</div>', 1)
+    # Portuguese and Indonesian carry none (Odiin's rule: no "not reviewed" notes on them).
+    if loc in BETA:
+        s = s.replace("</style>", BETA_CSS + "</style>", 1)
+        note = BETA[loc].format(en=page_name(base, "en"))
+        s = s.replace("<body>", f'<body>\n<div class="beta-note" role="status">{note}</div>', 1)
 
     # ---- say in the file that the prose is self-made ----
-    s = s.replace("<title>", (
+    if loc in BETA:
+      s = s.replace("<title>", (
         "<!-- SELF-TRANSLATED, %s. The prose on this page was written by Claude\n"
         "     (Opus), not by the translation fleet, on Odiin's word of 2026-09-20:\n"
         "     good enough for now, and flagged for a translation/adversarial pass\n"

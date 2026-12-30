@@ -24,9 +24,9 @@ Idempotent: a second run changes nothing. Re-run after adding a page.
 import glob, os, re, sys
 
 SITE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-LOCS = ("de", "es", "ja", "zh", "ru", "ar")
+LOCS = ("de", "es", "ja", "zh", "ru", "ar", "pt", "id")
 STEAM_L = {"de": "german", "es": "spanish", "ja": "japanese", "zh": "schinese", "ru": "russian",
-           "ar": "arabic"}
+           "ar": "arabic", "pt": "brazilian", "id": "indonesian"}
 
 # label per locale, copied from what each locale's pages already called these
 LABELS = {
@@ -38,6 +38,8 @@ LABELS = {
     "ru": ["главная", "наборы", "списки слов", "уроки", "руководство", "steam"],
     # ar: Arabic site pages 2026-11-02; terms from the game's lang/ar.json + the Arabic Steam copy
     "ar": ["الرئيسية", "الحزم", "قوائم الكلمات", "الدروس", "الدليل", "Steam"],
+    "pt": ["início", "pacotes", "listas de palavras", "lições", "manual", "steam"],
+    "id": ["beranda", "paket", "daftar kata", "pelajaran", "panduan", "steam"],
 }
 SECTION = {"home": 0, "packs": 1, "wordlists": 2, "lessons": 3}
 UNDER_PACKS = {"english", "esperanto", "french", "german", "italian", "latin", "spanish",
@@ -58,7 +60,8 @@ for _b in UNDER_PACKS:
 for _b in ("wordlists", "lessons"):
     PARENTS[_b] = ["home", "resources"]
 RESOURCES = {"": "resources", "de": "Ressourcen", "es": "recursos", "ja": "リソース",
-             "zh": "资源", "ru": "материалы", "ar": "الموارد"}
+             "zh": "资源", "ru": "материалы", "ar": "الموارد",
+             "pt": "recursos", "id": "sumber belajar"}
 
 # Each page's own label (fb-here) and its own extra menu links (fb-extra) live in the
 # page; on the first run they come from the nav as it was before the shared menu
@@ -156,9 +159,9 @@ def stamp(path):
     if here:
         crumbs.append(f'<span class="fb-here">{here}</span>')
     trail = '<span class="fb-sep"> · </span>'.join(crumbs)
-    new_inner = ("\n  <span class=\"fb-crumbs\"><a class=\"fb-logo\" href=\"index%s.html\">FLASHBOSS</a>"
+    new_inner = ("\n  <span class=\"fb-crumbs\"><a class=\"fb-logo\" href=\"index%s.html\"%s>FLASHBOSS</a>"
                  "<span class=\"fb-pipe\">|</span>%s</span>\n  <span class=\"fb-links\">\n%s\n  </span>\n"
-                 % (sfx, trail, "\n".join(links)))
+                 % (sfx, ' dir="ltr"' if re.search(r'class="fb-logo"[^>]*dir="ltr"', inner) else "", trail, "\n".join(links)))
     # phones: Steam sits up top beside the language switch, the five links wrap below
     new_inner += (f'  <a class="fb-steam fb-steam-m" href="{steam_url}" target="_blank" rel="noopener">{lab[5]}</a>\n')
     if langsw:
