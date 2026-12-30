@@ -32,23 +32,23 @@
     'wordlists':      ['de', 'es', 'ja', 'zh', 'ru', 'ar', 'pt', 'id'],
     'lessons':        ['de', 'es', 'ja', 'zh', 'ru', 'ar', 'pt', 'id'],
     'latin-roots':    ['de', 'es', 'ja', 'zh', 'ru'],
-    'french':         ['de', 'es', 'ja', 'zh', 'ru'],
-    'toki-pona':      ['de', 'es', 'ja', 'zh', 'ru'],
+    'french':         ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
+    'toki-pona':      ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
     'german-roots':   ['de', 'es', 'ja', 'zh', 'ru'],
     'norman-roots':   ['de', 'es', 'ja', 'zh', 'ru'],
     'german':         ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
     'spanish':        ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
     'italian':        ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
-    'esperanto':      ['de', 'es', 'ja', 'zh', 'ru'],
+    'esperanto':      ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
     'index':          ['de', 'es', 'ja', 'zh', 'ru', 'ar', 'pt', 'id'],
     'greek-roots':    ['de', 'es', 'ja', 'zh', 'ru'],
     'english':        ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
     'affiliate':      ['de', 'es', 'ja', 'zh', 'ru'],
     'in-development': ['de', 'es', 'ja', 'zh', 'ru'],
     'immersion':      ['de', 'es', 'ja', 'zh', 'ru'],
-    'swahili':        ['de', 'es', 'ja', 'zh', 'ru'],
+    'swahili':        ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
     'the-guide':      ['de', 'es', 'ja', 'zh', 'ru'],
-    'latin':          ['de', 'es', 'ja', 'zh', 'ru']
+    'latin':          ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id']
   };
   try {
     var file = location.pathname.split('/').pop();

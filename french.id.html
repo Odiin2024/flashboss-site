@@ -1,0 +1,668 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belajar Kosakata Bahasa Prancis dengan Pertarungan Bos | FlashBoss</title>
+<meta name="description" content="Belajar kosakata bahasa Prancis: 3.000 kata paling berguna dari bahasa Prancis di Prancis, dalam kartu belajar dengan pengulangan berjarak, warna untuk gender, dan pertarungan bos.">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://odiin2024.github.io/flashboss-site/french.id.html">
+<link rel="alternate" hreflang="en" href="https://odiin2024.github.io/flashboss-site/french.html">
+<link rel="alternate" hreflang="de" href="https://odiin2024.github.io/flashboss-site/french.de.html">
+<link rel="alternate" hreflang="es" href="https://odiin2024.github.io/flashboss-site/french.es.html">
+<link rel="alternate" hreflang="ja" href="https://odiin2024.github.io/flashboss-site/french.ja.html">
+<link rel="alternate" hreflang="zh" href="https://odiin2024.github.io/flashboss-site/french.zh.html">
+<link rel="alternate" hreflang="ru" href="https://odiin2024.github.io/flashboss-site/french.ru.html">
+<link rel="alternate" hreflang="pt" href="https://odiin2024.github.io/flashboss-site/french.pt.html">
+<link rel="alternate" hreflang="id" href="https://odiin2024.github.io/flashboss-site/french.id.html">
+<link rel="alternate" hreflang="x-default" href="https://odiin2024.github.io/flashboss-site/french.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   FlashBoss — French page
+   Aesthetic: phosphor terminal. The through-line is the pack's
+   own Lesson 3: VOUS -> TU. The page opens cool, formal, zinc —
+   the polite stranger — and warms as you scroll until it is
+   the friend across the table. ONE smooth ramp, no hard turn.
+
+   TUNE THESE FIRST:
+   --masc / --fem   -> match the game's gender colours (le / la).
+   background.png   -> hero banner image (site default; no French flag art yet).
+   ============================================================ */
+:root{
+  --mono:'JetBrains Mono', ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace;
+
+  /* gender colour-coding — RETUNE to the game's exact palette */
+  --masc:#83b6dd;   /* le */
+  --fem:#ff8fa3;    /* la */
+
+  /* VOUS palette (top — cool, formal, Paris zinc under morning cloud) */
+  --v-bg:#100d08;
+  --v-ink:#ecdcb6;
+  --v-dim:#b3a075;
+  --v-accent:#83b6dd;   /* zinc silver — the polite distance */
+
+  /* TU palette (bottom — warm, close, the lamp over the table) */
+  --t-bg:#171421;
+  --t-ink:#ecdcb6;
+  --t-dim:#b3a075;
+  --t-accent:#e0a93f;   /* copper ember — the language gone familiar */
+
+  /* mood: 0 = vous, 1 = tu. Driven by scroll. ONE smooth ramp. */
+  --mood:0;
+
+  --line:color-mix(in oklab, #3a3120, #3a3120 calc(var(--mood) * 100%));
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0; font-family:var(--mono);
+  background:#100d08;
+  background:color-mix(in oklab, var(--v-bg), var(--t-bg) calc(var(--mood)*100%));
+  color:color-mix(in oklab, var(--v-ink), var(--t-ink) calc(var(--mood)*100%));
+  line-height:1.6; -webkit-font-smoothing:antialiased;
+  transition:background 120ms linear, color 120ms linear; overflow-x:hidden;
+}
+.overlay{position:fixed; inset:0; pointer-events:none; z-index:9999;
+  background:repeating-linear-gradient(to bottom,rgba(0,0,0,0) 0 2px,rgba(0,0,0,.045) 3px,rgba(0,0,0,0) 4px); mix-blend-mode:multiply;}
+.vignette{position:fixed; inset:0; pointer-events:none; z-index:9998;
+  background:radial-gradient(120% 90% at 50% 35%, transparent 55%, rgba(0,0,0,.5) 100%);}
+.wrap{max-width:880px; margin:0 auto; padding:0 24px;}
+
+nav{display:flex; align-items:center; padding:18px 24px; font-size:13px; letter-spacing:.04em; border-bottom:1px solid var(--line);}
+nav .brand{font-weight:500; letter-spacing:.1em; color:var(--v-dim); margin-right:auto;}
+nav .brand a, nav .brand .sep{color:var(--v-dim); text-decoration:none;}
+nav .brand a:hover{color:var(--v-ink);}
+nav .brand .here{font-weight:800; color:var(--v-ink);}
+nav .brand .logo{font-weight:800; letter-spacing:.18em; color:var(--v-ink);}
+nav .brand .logo:hover{color:var(--v-accent);}
+nav .brand .pipe{color:var(--v-dim); margin:0 11px;}
+.nav-mobile{display:none;}
+.nav-mobile a{color:inherit; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:.08em; opacity:.85;}
+.nav-mobile a:hover{opacity:1; color:var(--v-accent);}
+@media(max-width:640px){ nav .brand, nav .links{display:none;} .nav-mobile{display:flex; flex:1; justify-content:space-between; align-items:center;} .nav-mobile .r{display:flex; gap:18px;} }
+nav .links a{color:inherit; text-decoration:none; opacity:.7; margin-left:22px;}
+nav .links a:hover{opacity:1; text-decoration:underline; text-underline-offset:4px;}
+nav .links a.steam{font-weight:800; opacity:1; color:var(--v-ink);}
+nav .lang-switch{position:relative; margin-left:22px;}
+nav .lang-toggle{display:inline-flex; align-items:center; gap:5px; font-family:var(--mono); font-size:12px; font-weight:700; letter-spacing:.1em; color:var(--v-ink); background:var(--v-bg); border:1px solid var(--v-dim); padding:5px 8px; line-height:1; cursor:pointer;}
+nav .lang-toggle:hover, nav .lang-toggle[aria-expanded="true"]{background:var(--v-ink); color:var(--v-bg);}
+nav .lang-caret{font-size:8px; line-height:1; transition:transform .15s ease;}
+nav .lang-toggle[aria-expanded="true"] .lang-caret{transform:rotate(180deg);}
+nav .lang-menu{position:absolute; top:calc(100% + 5px); right:0; margin:0; padding:4px; list-style:none; background:var(--v-bg); border:1px solid var(--v-dim); min-width:120px; z-index:50;}
+nav .lang-menu[hidden]{display:none;}
+nav .lang-menu li{margin:0; padding-left:0; position:static;}
+nav .lang-menu li::before{content:none;}
+nav .lang-menu a{display:block; font-family:var(--mono); font-size:12px; letter-spacing:.06em; color:var(--v-ink); text-decoration:none; padding:7px 10px; white-space:nowrap; opacity:1; margin:0;}
+nav .lang-menu a:hover{background:var(--v-ink); color:var(--v-bg); text-decoration:none;}
+nav .lang-menu a[aria-current="true"]{color:var(--v-accent);}
+nav .lang-menu a[aria-current="true"]:hover{color:var(--v-bg);}
+
+.reveal{opacity:0; transform:translateY(14px); transition:opacity .7s ease, transform .7s ease;}
+.reveal.in{opacity:1; transform:none;}
+
+/* HERO — image band. The <img> carries the alt text; the gradient
+   sits over it so the type stays legible whatever the art is. */
+.hero{position:relative; padding:84px 0 36px; overflow:hidden; background:#100d08;}
+.hero .hero-img{position:absolute; inset:0; z-index:0; width:100%; height:100%; object-fit:cover; object-position:center 30%;}
+.hero::after{content:""; position:absolute; inset:0; z-index:1;
+  background:linear-gradient(180deg, rgba(16,13,8,.60) 0%, rgba(16,13,8,.84) 55%, #100d08 100%);}
+.hero .wrap{position:relative; z-index:2;}
+.kicker{font-size:12px; letter-spacing:.32em; text-transform:uppercase; color:var(--v-dim); opacity:.9; margin-bottom:26px;}
+.kicker b{color:var(--v-accent); font-weight:700;}.hero h1, .hero .h1{font-size:clamp(44px,11vw,104px); line-height:.92; margin:0; font-weight:800; letter-spacing:-.01em;}
+.cursor{display:inline-block; width:.6em; height:1em; vertical-align:-.08em; background:color-mix(in oklab, var(--v-accent), transparent 30%); margin-left:.12em; animation:blink 1.05s steps(1) infinite;}
+@keyframes blink{50%{opacity:0;}}
+.hero .tagline{font-size:clamp(17px,2.7vw,23px); max-width:44ch; margin:30px 0 0; color:var(--v-ink); font-weight:500;}
+.hero .sig{font-size:13px; letter-spacing:.24em; text-transform:uppercase; color:var(--v-accent); margin:14px 0 0; opacity:.9;}
+.hero .lede{font-size:clamp(15px,2.2vw,18px); max-width:50ch; margin:24px 0 0; color:var(--v-dim);}
+.hero .lede b{color:var(--v-ink); font-weight:700;}
+.btn{display:inline-block; font-family:var(--mono); font-size:14px; font-weight:700; letter-spacing:.08em; color:#100d08; background:color-mix(in oklab, var(--v-accent), transparent 22%);
+  padding:14px 26px; text-decoration:none; border:0; box-shadow:6px 6px 0 color-mix(in oklab, var(--v-accent), #000 62%); transition:transform .12s ease, box-shadow .12s ease;}
+.btn:hover{transform:translate(-2px,-2px); box-shadow:8px 8px 0 color-mix(in oklab, var(--v-accent), #000 62%);}
+.btn:active{transform:translate(3px,3px); box-shadow:2px 2px 0 color-mix(in oklab, var(--v-accent), #000 62%);}
+.btn.hot{color:#171421; background:var(--t-accent); box-shadow:6px 6px 0 color-mix(in oklab, var(--t-accent), #000 60%);}
+.btn.hot:hover{box-shadow:8px 8px 0 color-mix(in oklab, var(--t-accent), #000 60%);}
+.hero .actions{display:grid; grid-template-columns:repeat(3,1fr); gap:9px; margin-top:40px; max-width:520px;}
+.hero .actions .btn{margin-top:0; width:100%; padding:13px 6px; text-align:center; font-size:clamp(11px,3.2vw,14px); letter-spacing:.01em; white-space:nowrap;}
+
+section{padding:64px 0;}
+section.wrap{padding-top:64px; padding-bottom:64px;}  /* .wrap's padding:0 24px outranks section{}; without this every wrapped section lost its spacing and the frame tags sat on the text above */
+.hero + section{padding-top:48px;}
+.frame{border:1px solid var(--line); position:relative; padding:34px 30px 32px;}
+.frame > .tag{position:absolute; top:-12px; left:22px;
+  background:color-mix(in oklab, var(--v-bg), var(--t-bg) calc(var(--mood)*100%));
+  padding:4px 12px; line-height:1; font-size:11px; letter-spacing:.3em; text-transform:uppercase;
+  color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+h2{font-size:clamp(26px,5vw,40px); margin:0 0 8px; font-weight:800; letter-spacing:-.01em;}
+.sub{color:var(--v-dim); font-size:14px; letter-spacing:.04em; margin:0 0 26px;}
+.sub.fr{font-style:italic; font-size:16px; opacity:.92;}
+.sub a{color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%)); text-decoration:none; border-bottom:1px solid currentColor;}
+p.body{font-size:16px; max-width:62ch; margin:0 0 18px; color:color-mix(in oklab, var(--v-ink), var(--t-ink) calc(var(--mood)*100%));}
+p.body b{color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+.fr{font-style:italic; opacity:.96;}
+
+/* gradient run — the five tiers as one movement, vous -> tu */
+.run{border:1px solid var(--line); display:grid; grid-template-columns:repeat(5,1fr); overflow:hidden;}
+.run .step{padding:22px 16px; border-right:1px solid var(--line); position:relative;}
+.run .step:last-child{border-right:0;}
+.run .step:nth-child(1){background:color-mix(in oklab, transparent, var(--v-accent) 6%);}
+.run .step:nth-child(2){background:color-mix(in oklab, transparent, var(--v-accent) 9%);}
+.run .step:nth-child(3){background:color-mix(in oklab, transparent, var(--t-accent) 8%);}
+.run .step:nth-child(4){background:color-mix(in oklab, transparent, var(--t-accent) 12%);}
+.run .step:nth-child(5){background:color-mix(in oklab, transparent, var(--t-accent) 17%);}
+.run .t{font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%)); margin-bottom:10px; font-weight:700;}
+.run .step p{font-size:12.5px; margin:0; color:color-mix(in oklab, var(--v-dim), var(--t-dim) calc(var(--mood)*100%));}
+@media(max-width:640px){.run{grid-template-columns:1fr;} .run .step{border-right:0; border-bottom:1px solid var(--line);} .run .step:last-child{border-bottom:0;}}
+
+/* tier & cluster ledger — straight off the pack manifest */
+.tiers{border:1px solid var(--line);}
+.tierrow{display:grid; grid-template-columns:max-content 1fr max-content; gap:0 22px; align-items:baseline; padding:18px 20px; border-bottom:1px solid var(--line);}
+.tierrow:last-child{border-bottom:0;}
+.tierrow .tno{font-size:12px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; white-space:nowrap;
+  color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+.tierrow .tcl{font-size:13px; color:color-mix(in oklab, var(--v-ink), var(--t-ink) calc(var(--mood)*100%));}
+.tierrow .tct{font-size:11.5px; letter-spacing:.04em; white-space:nowrap; color:color-mix(in oklab, var(--v-dim), var(--t-dim) calc(var(--mood)*100%));}
+.tierfoot{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:12px; letter-spacing:.06em; text-transform:uppercase; margin-top:14px; color:color-mix(in oklab, var(--v-dim), var(--t-dim) calc(var(--mood)*100%));}
+.tierfoot b{color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+@media(max-width:640px){.tierrow{grid-template-columns:1fr; gap:8px 0;}}
+
+/* sentence ladder */
+.ladder{list-style:none; margin:0; padding:0; counter-reset:tier;}
+.ladder li{counter-increment:tier; border-left:2px solid var(--line); padding:18px 0 18px 26px; margin-left:8px; position:relative;}
+.ladder li::before{content:"T" counter(tier); position:absolute; left:-15px; top:18px;
+  background:color-mix(in oklab, var(--v-bg), var(--t-bg) calc(var(--mood)*100%)); font-size:11px; font-weight:700; letter-spacing:.05em; padding:2px 0;
+  color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+.ladder .tgt{font-weight:500;}
+.ladder li:nth-child(1) .tgt{font-size:15px;} .ladder li:nth-child(2) .tgt{font-size:16px;}
+.ladder li:nth-child(3) .tgt{font-size:17px;} .ladder li:nth-child(4) .tgt{font-size:18px;}
+.ladder li:nth-child(5) .tgt{font-size:19px; font-weight:700;}
+.ladder .en{display:block; color:color-mix(in oklab, var(--v-dim), var(--t-dim) calc(var(--mood)*100%)); font-size:13px; margin-top:6px;}
+
+/* gender cards */
+.cards{display:grid; grid-template-columns:repeat(3,1fr); gap:16px;}
+@media(max-width:640px){.cards{grid-template-columns:1fr;}}
+.card{border:1px solid var(--line); padding:20px 18px; cursor:pointer; background:rgba(255,255,255,.015); transition:border-color .15s ease; min-height:150px;}
+.card:hover{border-color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+.card .art{font-size:13px; letter-spacing:.18em; text-transform:lowercase; font-weight:700;}
+.card.m .art{color:var(--masc);} .card.f .art{color:var(--fem);}
+.card .word{font-size:22px; font-weight:800; margin:2px 0 12px;}
+.card .ex{font-size:13px; color:var(--v-dim); font-style:italic;}
+.card .trans{font-size:12.5px; color:var(--v-dim); margin-top:10px; max-height:0; overflow:hidden; opacity:0; transition:max-height .3s ease, opacity .3s ease;}
+.card.flipped .trans{max-height:260px; opacity:1;}
+.card .hint{font-size:10px; letter-spacing:.2em; text-transform:uppercase; opacity:.45; margin-top:12px;}
+.card.idiom .art{font-style:italic; font-weight:500; font-size:12px; letter-spacing:.04em; color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+.card.idiom .word{font-size:18px;}
+.legend{display:flex; gap:20px; flex-wrap:wrap; font-size:12px; margin:0 0 22px; color:var(--v-dim);}
+.legend span{display:inline-flex; align-items:center; gap:7px;}
+.legend i{width:11px; height:11px; display:inline-block;}
+.legend .lm{background:var(--masc);} .legend .lf{background:var(--fem);}
+
+/* elision demo — l' keeps the gender colour underneath */
+.elide{display:grid; grid-template-columns:repeat(2,1fr); gap:16px; margin-top:22px;}
+@media(max-width:560px){.elide{grid-template-columns:1fr;}}
+.el{border:1px dashed var(--line); padding:18px; text-align:center;}
+.el .big{font-size:26px; font-weight:800; letter-spacing:.01em;}
+.el.m .big .a{color:var(--masc);} .el.f .big .a{color:var(--fem);}
+.el .from{font-size:11.5px; letter-spacing:.1em; text-transform:uppercase; opacity:.6; margin-bottom:8px;}
+.el .gloss{font-size:12.5px; margin-top:8px; color:color-mix(in oklab, var(--v-dim), var(--t-dim) calc(var(--mood)*100%));}
+.elide-note{font-size:13px; margin:16px 0 0; color:color-mix(in oklab, var(--v-dim), var(--t-dim) calc(var(--mood)*100%)); max-width:62ch;}
+
+/* lessons list */
+.lessons{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2,1fr); gap:0 26px;}
+@media(max-width:640px){.lessons{grid-template-columns:1fr;}}
+.lessons li{border-top:1px solid var(--line); padding:13px 0; font-size:13.5px;}
+.lessons li .no{font-size:11px; font-weight:700; letter-spacing:.12em; margin-right:10px;
+  color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+.lessons li span.d{display:block; font-size:12.5px; margin-top:3px; color:color-mix(in oklab, var(--v-dim), var(--t-dim) calc(var(--mood)*100%));}
+
+/* packs */
+.packs{display:grid; grid-template-columns:repeat(3,1fr); gap:0; border:1px solid var(--line);}
+@media(max-width:640px){.packs{grid-template-columns:1fr;}}
+.pack{padding:24px 20px; border-right:1px solid var(--line);}
+.pack:last-child{border-right:0;}
+.pack .n{font-size:18px; font-weight:800;}
+.pack .lvl{font-size:12px; letter-spacing:.06em; color:var(--v-dim); margin:4px 0 12px;}
+.pack p{font-size:13px; color:var(--v-dim); margin:0;}
+.pack .soon{display:inline-block; font-size:10px; letter-spacing:.2em; text-transform:uppercase; margin-top:12px; padding:3px 8px; border:1px solid var(--line);
+  color:color-mix(in oklab, var(--v-dim), var(--t-dim) calc(var(--mood)*100%));}
+a.pack{text-decoration:none; color:inherit; display:block; transition:background .15s ease, border-color .15s ease;}
+a.pack:hover{background:rgba(224,169,63,.07); border-color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+.pack.locked{opacity:.66;}
+@media(max-width:640px){.pack{border-right:0; border-bottom:1px solid var(--line);} .pack:last-child{border-bottom:0;}}
+
+.method dl{display:grid; grid-template-columns:max-content 1fr; gap:14px 22px; margin:0;}
+.method dt{font-weight:700; color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%)); white-space:nowrap;}
+@media (max-width:560px){.method dt{white-space:normal;}}  /* a long term (Интервальное повторение по Фибоначчи) pushed the phone page sideways */
+.method .frame > .tag{color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+.method dd{margin:0; font-size:14.5px; color:var(--v-dim);}
+@media(max-width:560px){.method dl{grid-template-columns:1fr; gap:4px 0;} .method dd{margin-bottom:14px;}}
+
+/* FAQ */
+.faq details{border-top:1px solid var(--line);}
+.faq details:last-of-type{border-bottom:1px solid var(--line);}
+.faq summary{list-style:none; cursor:pointer; padding:16px 30px 16px 0; font-size:15px; font-weight:700; position:relative;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+"; position:absolute; right:4px; top:14px; font-size:18px; font-weight:400;
+  color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+.faq details[open] summary::after{content:"\2212";}
+.faq summary:hover{color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+.faq .a{font-size:14px; margin:0 0 20px; max-width:64ch; color:color-mix(in oklab, var(--v-dim), var(--t-dim) calc(var(--mood)*100%));}
+.faq .a a{color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%)); text-decoration:none; border-bottom:1px solid currentColor;}
+
+.final{text-align:center; padding:90px 0 100px;}
+.final h2{font-size:clamp(28px,6vw,52px);}
+.final p{color:var(--t-dim); max-width:48ch; margin:14px auto 0; font-size:15px;}
+.final .also{margin-top:22px; font-size:13px;}
+.final .also a{color:var(--t-dim); text-decoration:none; border-bottom:1px solid currentColor;}
+.final .also a:hover{color:var(--t-ink);}
+
+footer{border-top:1px solid var(--line); padding:28px 24px; font-size:12px; color:var(--t-dim); text-align:center; letter-spacing:.04em;}
+footer .epi{font-style:italic; opacity:.78; max-width:54ch; margin:0 auto 12px; line-height:1.7;}
+footer .epi .tr{font-style:normal; opacity:.85; display:block; margin-top:8px; font-size:11.5px;}
+footer .epi-cite{font-style:normal; font-size:11px; letter-spacing:.12em; text-transform:uppercase; opacity:.75; display:inline-block; margin-top:8px;}
+footer .footer-links{display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap; margin-top:14px;}
+footer .footer-links a{color:inherit; text-decoration:none; opacity:.75; letter-spacing:.04em;}
+footer .footer-links a:hover{opacity:1; text-decoration:underline; text-underline-offset:4px;}
+footer .footer-links .div{opacity:.4;}
+
+/* bundle line in the closing call to action — one Steam bundle per course */
+.bundleline{font-size:14.5px; max-width:56ch; margin:0 auto 22px; opacity:.95;}
+.bundleline b{font-weight:800;}
+:where(a){color:inherit; text-decoration-color:currentColor;}  /* unstyled links inherit the text colour instead of browser blue (~2:1 on this background); zero specificity, so any page rule wins */
+</style>
+<!-- LEARNH1:start -->
+<style>
+.hero h1.learn{font-size:13px; line-height:1.45; letter-spacing:.22em; text-transform:uppercase; font-weight:700; margin:0 0 14px; opacity:.85;}
+.hero h1.learn::before,.hero h1.learn::after{content:none;}
+</style>
+<!-- LEARNH1:end -->
+<!-- FBNAV:start (scripts/stamp_nav.py — edit there, not here) -->
+<style>
+nav.fbnav{display:flex; align-items:center; gap:10px 22px; flex-wrap:wrap;}
+nav.fbnav .fb-logo{color:inherit; text-decoration:none; font-weight:800; letter-spacing:.18em;}
+nav.fbnav .fb-crumbs{display:flex; align-items:baseline; flex-wrap:wrap; gap:0; font-size:13px; letter-spacing:.04em;}
+nav.fbnav .fb-crumbs a:not(.fb-logo){color:inherit; text-decoration:none; opacity:.72;}
+nav.fbnav .fb-crumbs a:not(.fb-logo):hover{opacity:1;}
+nav.fbnav .fb-pipe{opacity:.4; margin:0 10px;}
+nav.fbnav .fb-sep{opacity:.45; margin:0 .5em;}
+nav.fbnav .fb-here{opacity:1;}
+nav.fbnav .fb-links{display:flex; align-items:center; gap:8px 20px; flex-wrap:wrap; margin-left:auto;}
+nav.fbnav .fb-links a{color:inherit; text-decoration:none; opacity:.72; font-size:13px; letter-spacing:.04em; white-space:nowrap;}
+nav.fbnav .fb-links a:hover{opacity:1;}
+nav.fbnav .fb-links a[aria-current]{opacity:1; text-decoration:underline; text-underline-offset:5px;}
+nav.fbnav a.fb-steam{opacity:1; text-decoration:none; font-size:13px; letter-spacing:.04em; color:#100d08; background:#e0a93f; padding:4px 11px; border-radius:3px; font-weight:700;}
+nav.fbnav a.fb-steam:hover{background:#ecbd5c;}
+nav.fbnav .fb-steam-m{display:none;}
+nav.fbnav .lang-switch{margin-left:0;}
+@media (max-width:700px){
+  nav.fbnav .fb-links{order:3; width:100%; margin-left:0; gap:6px 16px;}
+  nav.fbnav .fb-links .fb-steam{display:none;}
+  nav.fbnav .fb-crumbs .fb-pipe, nav.fbnav .fb-crumbs a:not(.fb-logo), nav.fbnav .fb-crumbs .fb-sep, nav.fbnav .fb-crumbs .fb-here{display:none;}
+  nav.fbnav .fb-steam-m{display:inline-block; margin-left:auto;}
+}
+</style>
+<!-- FBNAV:end -->
+</head>
+<body>
+<div class="overlay"></div>
+<div class="vignette"></div>
+
+<nav class="fbnav">
+  <span class="fb-crumbs"><a class="fb-logo" href="index.id.html">FLASHBOSS</a><span class="fb-pipe">|</span><a href="home.id.html">beranda</a><span class="fb-sep"> · </span><a href="packs.id.html">paket</a><span class="fb-sep"> · </span><span class="fb-here">Prancis</span></span>
+  <span class="fb-links">
+    <a href="home.id.html">beranda</a>
+    <a href="packs.id.html" aria-current="page">paket</a>
+    <a href="wordlists.id.html">daftar kata</a>
+    <a href="lessons.id.html">pelajaran</a>
+    <a href="manual/">panduan</a>
+    <a class="fb-extra" href="resources.id.html">sumber belajar</a>
+    <a class="fb-steam" href="https://store.steampowered.com/app/4475080/FlashBoss__French_Core/?utm_source=website-french&l=indonesian" target="_blank" rel="noopener">steam</a>
+  </span>
+  <a class="fb-steam fb-steam-m" href="https://store.steampowered.com/app/4475080/FlashBoss__French_Core/?utm_source=website-french&l=indonesian" target="_blank" rel="noopener">steam</a>
+  <div class="lang-switch">
+    <button class="lang-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Pilih bahasa">ID<span class="lang-caret">▾</span></button>
+    <ul class="lang-menu" hidden>
+      <li><a href="french.html">English</a></li>
+      <li><a href="french.de.html">Deutsch</a></li>
+      <li><a href="french.es.html">Español</a></li>
+      <li><a href="french.ja.html">日本語</a></li>
+      <li><a href="french.zh.html">简体中文</a></li>
+      <li><a href="french.ru.html">Русский</a></li>
+      <li><a href="french.pt.html">Português</a></li>
+      <li><a href="french.id.html" aria-current="true">Bahasa Indonesia</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <header class="hero">
+    <!-- background.png is the default hero for a language with no flag art of its
+         own (German/Spanish/Italian/Esperanto each have one). The onerror keeps
+         the hero on flat ink if the image ever goes missing. -->
+    <img class="hero-img" src="background.webp" alt="FlashBoss — sekolah di bawah cahaya bulan yang membuka setiap kursus FlashBoss" loading="eager" decoding="async" onerror="this.style.display='none'">
+    <div class="wrap">
+      <p class="kicker reveal">Ketiga paket sudah tersedia · <b>3.000 kata</b> · 120 kelompok · 37 pelajaran</p>
+      <h1 class="learn reveal">Belajar bahasa Prancis dengan FlashBoss</h1>
+      <p class="h1 reveal" aria-hidden="true">Français<span class="cursor"></span></p>
+      <p class="tagline reveal">Bahasa Prancis yang benar-benar akan kamu temui, sesuai urutan kamu menemuinya.</p>
+      <p class="sig reveal">Dengarkan · Baca · Ulangi · Nilai · Bertarung</p>
+      <p class="lede reveal">Kamu mulai dari sapaan dan orang-orang di hadapanmu. Seribu kata kemudian, kamu membaca tentang pekerjaan, uang, hukum, dan berita. <b>Bahasa Prancis di Prancis</b>, dipilih menurut seberapa sering kamu benar-benar akan menemuinya.</p>
+      <div class="actions reveal">
+        <a class="btn" href="wordlists.id.html?lang=French&amp;set=Core">Daftar kata</a>
+        <a class="btn" href="lessons.id.html?lang=French">Pelajaran</a>
+        <a class="btn" href="https://flashboss-demo.pages.dev/">Coba demonya</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- THE ARGUMENT -->
+  <section class="wrap">
+    <div class="frame">
+      <span class="tag">Rancangan French Core</span>
+      <h2>Dari halo sampai berita utama</h2>
+      <p class="sub fr">Bonne continuation — teruslah melangkah.</p>
+      <p class="body">French Core adalah satu jalan masuk yang ditempuh dalam lima tingkat. Kamu mulai dari tempat semua orang mulai: sapaan, orang-orang di hadapanmu, tubuh, verba pertama, makanan, angka, jam. Lalu harinya melebar — bangun pagi, kota, pasar, kalender, orang-orang terdekatmu. Pada tingkat kelima kamu sudah membaca tentang hukum dan administrasi, media, kehidupan digital, perayaan, dan nuansa halus adjektiva yang memisahkan <span class="fr">joli</span> dari <span class="fr">magnifique</span>.</p>
+      <p class="body">Setiap kata diambil dari data frekuensi korpus takarir — bahasa Prancis yang benar-benar sampai ke telingamu dalam film, televisi, dan percakapan, dengan bobot lebih pada yang paling penting untuk pemahaman. Tata bahasa datang tingkat demi tingkat, dan contoh kalimatnya tetap di dalam apa yang sudah diajarkan, jadi tidak ada isi kartu yang mendahuluimu. Selesaikan Core dan kamu sudah membaca <b>lebih dari 7.000 kata bahasa Prancis dalam konteks</b>.</p>
+
+      <div class="run reveal">
+        <div class="step"><div class="t">Tingkat 1</div><p>Kontak pertama, keluarga, tubuh, verba inti, makanan, berhitung, jam.</p></div>
+        <div class="step"><div class="t">Tingkat 2</div><p>Bangun pagi, keliling kota, pasar, kalender, ikatan erat, kehidupan sehari-hari.</p></div>
+        <div class="step"><div class="t">Tingkat 3</div><p>Bersiap-siap, rumah, cuaca, toko dan uang, suasana hati, dan kala lampau.</p></div>
+        <div class="step"><div class="t">Tingkat 4</div><p>Pekerjaan, perjalanan, sekolah, alam liar, pikiran dan pendapat, watak.</p></div>
+        <div class="step"><div class="t">Tingkat 5</div><p>Administrasi dan hukum, media dan seni, kehidupan digital, perayaan, gagasan besar, nuansa halus.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIER & CLUSTER LEDGER -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Peta selengkapnya</span>
+      <h2>Lima tingkat, empat puluh kelompok</h2>
+      <p class="sub">Setiap kelompok berisi 25 kartu dan berakhir dengan pertarungan bos. Tidak ada yang disembunyikan — daftar lengkapnya ada di <a href="wordlists.id.html?lang=French&amp;set=Core">halaman daftar kata</a>, bebas dibaca sebelum membeli.</p>
+      <div class="tiers">
+        <div class="tierrow">
+          <div class="tno">Tingkat 1</div>
+          <div class="tcl">Kontak pertama · Orang &amp; keluarga · Tubuh · Verba inti · Makanan &amp; waktu makan · Angka &amp; warna · Waktu &amp; kalender · Pendaratan pertama</div>
+          <div class="tct">8 kelompok · 200 kartu</div>
+        </div>
+        <div class="tierrow">
+          <div class="tno">Tingkat 2</div>
+          <div class="tcl">Bangun pagi · Keliling kota · Pasar &amp; hidangan · Bulan &amp; tanggal · Ikatan erat · Kehidupan sehari-hari · Beraktivitas · Mendarat dengan selamat</div>
+          <div class="tct">8 kelompok · 200 kartu</div>
+        </div>
+        <div class="tierrow">
+          <div class="tno">Tingkat 3</div>
+          <div class="tcl">Bersiap-siap · Di rumah · Angin &amp; hujan · Toko &amp; uang · Orang &amp; suasana hati · Dalam perjalanan · Yang sudah terjadi · Tetap tenang</div>
+          <div class="tct">8 kelompok · 200 kartu</div>
+        </div>
+        <div class="tierrow">
+          <div class="tno">Tingkat 4</div>
+          <div class="tcl">Dunia kerja · Bepergian jauh · Di sekolah · Alam liar · Satwa &amp; hiburan · Pikiran &amp; pendapat · Beragam sifat · Mengepakkan sayap</div>
+          <div class="tct">8 kelompok · 200 kartu</div>
+        </div>
+        <div class="tierrow">
+          <div class="tno">Tingkat 5</div>
+          <div class="tcl">Administrasi &amp; hukum · Media &amp; seni · Kehidupan digital · Perayaan · Gagasan besar · Nuansa halus · Verba pikiran · Puncak</div>
+          <div class="tct">8 kelompok · 200 kartu</div>
+        </div>
+      </div>
+      <p class="tierfoot"><span>Core: 5 tingkat · 40 kelompok · <b>1.000 kartu</b></span><span>20 pelajaran rujukan</span><span>dasar A1–A2</span></p>
+      <p class="sub" style="margin:16px 0 0;">Pareto 1 dan Pareto 2 meneruskan peta yang sama melalui tingkat 6–15 — 80 kelompok, 2.000 kata, dan 17 pelajaran rujukan lagi. Keduanya sudah tersedia.</p>
+    </div>
+  </section>
+
+  <!-- SENTENCE LADDER -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Lihat ia tumbuh</span>
+      <h2>Makin lama makin menantang</h2>
+      <p class="sub">Contoh kalimatnya makin rumit dari tingkat ke tingkat — dan tidak pernah memakai tata bahasa yang belum kamu temui.</p>
+      <ol class="ladder">
+        <li class="reveal"><span class="tgt fr">J'ai deux frères et une sœur.</span><span class="en">Aku punya dua saudara laki-laki dan satu saudara perempuan.</span></li>
+        <li class="reveal"><span class="tgt fr">Le week-end je cours, mais le matin je marche.</span><span class="en">Pada akhir pekan aku berlari, tetapi pada pagi hari aku berjalan kaki.</span></li>
+        <li class="reveal"><span class="tgt fr">Elle couche son fils chaque soir à huit heures.</span><span class="en">Dia menidurkan putranya setiap malam pukul delapan.</span></li>
+        <li class="reveal"><span class="tgt fr">Il pleuvait beaucoup&nbsp;; ainsi, nous sommes restés à la maison.</span><span class="en">Hujan turun deras; dengan demikian, kami tetap di rumah.</span></li>
+        <li class="reveal"><span class="tgt fr">Pourriez-vous m'expliquer pourquoi vous êtes encore en retard aujourd'hui&nbsp;?</span><span class="en">Bisakah Anda menjelaskan kepada saya kenapa Anda terlambat lagi hari ini? (formal)</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- GENDER COLOUR-CODING -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Baca sekilas pandang</span>
+      <h2>le · la, berwarna</h2>
+      <p class="sub">Setiap nomina membawa artikelnya dengan warna sesuai gender, jadi kamu mempelajari gendernya bersama kata itu, bukan sesudahnya. Ketuk kartu untuk membaliknya.</p>
+      <div class="legend">
+        <span><i class="lm"></i> le — maskulin</span>
+        <span><i class="lf"></i> la — feminin</span>
+      </div>
+      <div class="cards">
+        <div class="card m reveal">
+          <div class="art">le</div>
+          <div class="word">travail</div>
+          <div class="ex fr">Il va au travail à quelle heure&nbsp;?</div>
+          <div class="trans">kerja, pekerjaan — “Pukul berapa dia berangkat kerja?” Maskulin. Jamak tak beraturan: <i>travaux</i>. Dalam ragam santai, <i>le boulot</i>.</div>
+          <div class="hint">ketuk untuk membalik</div>
+        </div>
+        <div class="card f reveal">
+          <div class="art">la</div>
+          <div class="word">maison</div>
+          <div class="ex fr">Notre maison est blanche et nouvelle.</div>
+          <div class="trans">rumah — “Rumah kami putih dan baru.” Feminin. <i>À la maison</i> = di rumah, salah satu ungkapan paling umum dalam bahasa ini.</div>
+          <div class="hint">ketuk untuk membalik</div>
+        </div>
+        <div class="card f reveal">
+          <div class="art">la</div>
+          <div class="word">eau</div>
+          <div class="ex fr">Je bois de l'eau.</div>
+          <div class="trans">air — “Aku minum air.” Feminin, berlawanan dengan pola <i>-eau</i> yang membuat <i>le couteau</i> maskulin. Di kartu, artikelnya luluh menjadi <i>l'eau</i> — dan tetap magenta.</div>
+          <div class="hint">ketuk untuk membalik</div>
+        </div>
+      </div>
+
+      <div class="elide reveal">
+        <div class="el m">
+          <div class="from">le ami</div>
+          <div class="big"><span class="a">l'</span>ami</div>
+          <div class="gloss">teman — tetap <b>biru</b>, tetap maskulin.</div>
+        </div>
+        <div class="el f">
+          <div class="from">la eau</div>
+          <div class="big"><span class="a">l'</span>eau</div>
+          <div class="gloss">air — tetap <b>magenta</b>, tetap feminin.</div>
+        </div>
+      </div>
+      <p class="elide-note">Élision adalah tempat kebanyakan pelajar kehilangan gender: di depan bunyi vokal, <i>le</i> dan <i>la</i> sama-sama luluh menjadi <i>l'</i>, dan petunjuknya hilang. FlashBoss mempertahankan warnanya di bawah apostrof, jadi <i>l'ami</i> langsung terbaca maskulin dan <i>l'eau</i> feminin. Kata-kata h aspiré yang <i>menolak</i> luluh — <i>le héros</i>, <i>la honte</i> — mendapat pelajaran sendiri.</p>
+    </div>
+  </section>
+
+  <!-- REFERENCE LESSONS -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Lebih dari sekadar daftar kata</span>
+      <h2>Dua puluh pelajaran, muncul berurutan</h2>
+      <p class="sub">Pelajaran rujukan terbuka tepat pada kartu tempat kamu pertama kali membutuhkannya, dan tetap tersedia sesudahnya. Dua puluh milik Core — dan tujuh belas yang ikut dengan Pareto 1 dan Pareto 2 — semuanya gratis dibaca di <a href="lessons.id.html?lang=French">halaman pelajaran</a>.</p>
+      <ul class="lessons">
+        <li><span class="no">01</span>Pelafalan bahasa Prancis<span class="d">Vokal, bunyi sengau, akhiran bisu, dan konsonan CaReFuL yang bertahan di akhir kata.</span></li>
+        <li><span class="no">03</span>Tu atau vous<span class="d">Siapa disapa dengan apa, mengapa <i>vous</i> selalu pembuka yang aman, dan apa arti <i>on peut se tutoyer</i> ketika seseorang menawarkannya.</span></li>
+        <li><span class="no">06</span>Il y a &amp; menyebut waktu<span class="d">Dua struktur yang kamu perlukan sebelum bisa membuat janji apa pun dengan siapa pun.</span></li>
+        <li><span class="no">08</span>Liaison &amp; élision<span class="d">Mengapa <i>l'hôtel</i> kehilangan vokalnya dan <i>aux hôtels</i> mendapat bunyi [z].</span></li>
+        <li><span class="no">12</span>Kata-kata h aspiré<span class="d">Daftar pendek dan tertutup tempat h bisu tetap menghalangi élision: <i>la honte</i>, tidak pernah <i>l'honte</i>.</span></li>
+        <li><span class="no">13</span>Avoir atau être?<span class="d">Verba bantu mana yang dipakai passé composé, dan verba-verba yang bersikeras memakai <i>être</i>.</span></li>
+        <li><span class="no">14</span>Est — sebuah homograf<span class="d">Satu ejaan, dua kata, dua pelafalan: <i>il est</i> [ɛ] dan <i>l'est</i> [ɛst].</span></li>
+        <li><span class="no">17</span>Pengantar subjonctif<span class="d">Modus yang tidak ada dalam bahasa Indonesia, ditemui di titik kartu-kartunya mulai memerlukannya.</span></li>
+      </ul>
+      <p class="sub" style="margin:22px 0 0;">Juga di dalamnya: cara membaca kartu, kala kini, negasi, imperatif, futur proche, passé composé, verba refleksif, imparfait, conditionnel présent, futur simple, <i>héros</i> dan <i>héroïne</i>, serta pelajaran penutup tentang langkah berikutnya.</p>
+    </div>
+  </section>
+
+  <!-- FALSE FRIENDS -->
+  <section class="wrap">
+    <div class="reveal">
+      <h2>Kata-kata yang tampak akrab</h2>
+      <p class="sub">Bahasa Prancis berbagi ribuan kata dengan bahasa Inggris — dan segelintir di antaranya mengecohmu. Kartunya memberi tahu. Ketuk untuk membalik.</p>
+      <div class="cards reveal">
+        <div class="card idiom"><div class="art">kata pengecoh</div><div class="word">rester</div>
+          <div class="ex fr">Reste ici avec moi&nbsp;!</div>
+          <div class="trans">tetap (di tempat), tinggal — <b>bukan</b> “rest” dalam bahasa Inggris. “Tetaplah di sini bersamaku!” Beristirahat adalah <i>se reposer</i>.</div><div class="hint">ketuk untuk membalik</div></div>
+        <div class="card idiom"><div class="art">kata pengecoh</div><div class="word">la monnaie</div>
+          <div class="ex fr">Est-ce que vous avez de la monnaie, monsieur&nbsp;?</div>
+          <div class="trans">uang receh, uang kembalian; mata uang — <b>bukan</b> uang pada umumnya, yaitu <i>l'argent</i>. “Apakah Anda punya uang receh, Pak?”</div><div class="hint">ketuk untuk membalik</div></div>
+        <div class="card idiom"><div class="art">kata pengecoh</div><div class="word">le coin</div>
+          <div class="ex fr">Le café est juste au coin de la rue, à droite.</div>
+          <div class="trans">sudut, pojok — <b>bukan</b> koin, yaitu <i>une pièce</i>. “Kafenya persis di pojok jalan, di sebelah kanan.”</div><div class="hint">ketuk untuk membalik</div></div>
+        <div class="card idiom"><div class="art">ragam · kata pengecoh</div><div class="word">sympa</div>
+          <div class="ex fr">Ton nouveau collègue a l'air vraiment sympa.</div>
+          <div class="trans">ramah, menyenangkan — <b>bukan</b> “simpatik”. “Rekan kerja barumu kelihatannya benar-benar ramah.” Santai, dan kartunya menandai ragam <i>tu</i> supaya kamu tahu di mana kata ini dipakai.</div><div class="hint">ketuk untuk membalik</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PACKS -->
+  <section class="wrap">
+    <div class="reveal">
+      <h2>Prinsip Pareto</h2>
+      <p class="sub">3 paket. 10% kosakata bahasa Prancis untuk 90% pemakaian bahasa Prancis. Ketiganya sudah tersedia.</p>
+      <div class="packs">
+        <a class="pack" href="wordlists.id.html?lang=French&amp;set=Core">
+          <div class="n">Core</div>
+          <div class="lvl">A1–A2 · 1.000 kata</div>
+          <p>Dari kontak pertama sampai merasa menjadi bagian, dalam lima tingkat, dengan dua puluh pelajaran rujukan. Jalan masuknya.</p>
+          <span class="soon">sudah tersedia</span>
+        </a>
+        <a class="pack" href="wordlists.id.html?lang=French&amp;set=Pareto%201">
+          <div class="n">Pareto 1</div>
+          <div class="lvl">B1–B2 · 1.000 kata</div>
+          <p>Seribu berikutnya — bahasa Prancis sehari-hari dengan kecepatan penuh, dan ragam lisan santai. Memerlukan Core.</p>
+          <span class="soon">sudah tersedia</span>
+        </a>
+        <a class="pack" href="wordlists.id.html?lang=French&amp;set=Pareto%202">
+          <div class="n">Pareto 2</div>
+          <div class="lvl">B2–C1 · 1.000 kata</div>
+          <p>Ragam terpelajar: ragam formal, argumen yang tersusun, pers. Memerlukan Pareto 1.</p>
+          <span class="soon">sudah tersedia</span>
+        </a>
+      </div>
+        <p class="sub" style="margin:18px 0 0;">Di Steam: <a href="https://store.steampowered.com/app/4475080/FlashBoss__French_Core/?utm_source=website-french&l=indonesian" target="_blank" rel="noopener">French Core</a> · <a href="https://store.steampowered.com/app/4475090/FlashBoss__French_Pareto_1/?utm_source=website-french&l=indonesian" target="_blank" rel="noopener">French Pareto 1</a> · <a href="https://store.steampowered.com/app/4475100/FlashBoss__French_Pareto_2/?utm_source=website-french&l=indonesian" target="_blank" rel="noopener">French Pareto 2</a> — masing-masing memerlukan yang sebelumnya.</p>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="wrap method">
+    <div class="frame reveal">
+      <span class="tag">Cara kata itu melekat</span>
+      <h2>Kartu belajar sebagai satu sistem terpadu</h2>
+      <dl>
+        <dt>SRS Fibonacci</dt><dd>Nilai setiap kartu 0–5. Makin baik kamu mengenal sebuah kata, makin lama ia kembali — pengulangan berjarak dengan interval Fibonacci.</dd>
+        <dt>Pertarungan bos</dt><dd>Masing-masing dari 120 kelompok dijaga duel yang hanya bisa kamu menangkan dengan menghadapi dan menaklukkan kata-kata tersulitmu.</dd>
+        <dt>Kelulusan</dt><dd>Taklukkan satu kelompok dan kartunya meninggalkan dek harianmu untuk selamanya. Deknya mengecil seiring kamu belajar.</dd>
+        <dt>Audio</dt><dd>Teks-ke-suara Piper berbahasa Prancis yang jernih untuk setiap kata dan setiap contoh kalimat — suara <i>siwis</i> fr_FR, bahasa Prancis di Prancis. Ini sintesis, tanpa rekaman penutur.</dd>
+        <dt>Bahasamu</dt><dd>Ke-3.000 kartunya membawa terjemahan <i>dan</i> catatan dalam bahasa Indonesia, Portugis, Inggris, Jerman, Spanyol, Rusia, Arab, Jepang, dan Tionghoa Sederhana, dan setiap pelajaran rujukan ada dalam sembilan bahasa yang sama. Antarmukanya memakai semuanya. Kursus bahasa Prancis bisa dimainkan sepenuhnya tanpa sepatah kata pun bahasa Inggris.</dd>
+        <dt>Gender sekilas pandang</dt><dd>Biru untuk <i>le</i>, magenta untuk <i>la</i>, pada setiap nomina — dan warnanya bertahan ketika luluh menjadi <i>l'</i>.</dd>
+        <dt>Frekuensi</dt><dd>Daftar katanya disusun dari data frekuensi korpus takarir — bahasa Prancis yang benar-benar akan kamu dengar, lebih dulu.</dd>
+        <dt>Pelajaran</dt><dd>Tiga puluh tujuh pelajaran rujukan di ketiga paket muncul di titik urutan tempat ia membuka apa yang akan kamu baca.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="wrap faq">
+    <div class="reveal">
+      <h2>Pertanyaan</h2>
+      <p class="sub">Hal-hal yang ditanyakan orang sebelum membeli.</p>
+
+      <details>
+        <summary>Bahasa Prancis yang mana ini?</summary>
+        <p class="a">Bahasa Prancis sebagaimana dipakai di Prancis — dari kartu pertama sampai terakhir, dalam kosakata, contoh kalimat, dan suaranya.</p>
+      </details>
+
+      <details>
+        <summary>Apakah aku butuh hal lain untuk memainkannya?</summary>
+        <p class="a">Ya. French Core adalah DLC untuk game dasar FlashBoss, jadi kamu juga memerlukan game dasarnya. Pareto 1 memerlukan Core, dan Pareto 2 memerlukan Pareto 1 — paket-paketnya saling menyambung secara berurutan. Selebihnya — pelajaran, audio, pertarungan bos — ada di dalam paket. Di Windows 10 kamu juga memerlukan <a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows Terminal</a> — unduhan gratis dan aman dari Microsoft Store.</p>
+      </details>
+
+
+      <details>
+        <summary>Bisakah aku memainkannya dalam bahasa Indonesia?</summary>
+        <p class="a">Bisa, sepenuhnya. Ke-3.000 kartunya membawa terjemahan <i>dan</i> catatan dalam bahasa Indonesia, setiap pelajaran rujukan punya versi bahasa Indonesia, begitu pula antarmuka gamenya. Hal yang sama berlaku untuk bahasa Portugis, Inggris, Jerman, Spanyol, Rusia, Arab, Jepang, dan Tionghoa Sederhana.</p>
+      </details>
+
+      <details>
+        <summary>Sampai tingkat mana Core membawaku?</summary>
+        <p class="a">Dasar A1–A2: 1.000 kata berfrekuensi tinggi dan dua puluh pelajaran tata bahasa yang mencakup présent, passé composé, imparfait, conditionnel, dan futur, ditambah pengantar subjonctif. Di akhirnya kamu bisa membaca bahasa Prancis sederhana dan mengikuti kelas A2, dengan lebih dari 7.000 kata bahasa Prancis terbaca dalam konteks sepanjang jalan.</p>
+      </details>
+
+      <details>
+        <summary>Bagaimana dengan Pareto 1 dan Pareto 2?</summary>
+        <p class="a">Keduanya sudah tersedia — masing-masing 1.000 kata. Pareto 1 melanjutkan Core dengan seribu kata berfrekuensi tinggi berikutnya dan ragam lisan santai; Pareto 2 menuju ragam terpelajar: ragam formal, argumen yang tersusun, pers. Pareto 1 memerlukan Core, dan Pareto 2 memerlukan Pareto 1.</p>
+      </details>
+
+      <details>
+        <summary>Bisakah aku melihat kata-katanya sebelum membeli?</summary>
+        <p class="a">Semuanya. Daftar kata lengkap Core, Pareto 1, dan Pareto 2 ada di <a href="wordlists.id.html?lang=French&amp;set=Core">halaman daftar kata</a>, dan ketiga puluh tujuh pelajaran rujukan ada di <a href="lessons.id.html?lang=French">halaman pelajaran</a> — gratis, bisa dicetak, tanpa akun.</p>
+      </details>
+
+      <details>
+        <summary>Apakah ada demo?</summary>
+        <p class="a">Ada pertarungan bos yang bisa dimainkan di peramban, kalau kamu ingin tahu rasanya bertarung sebelum memutuskan: <a href="https://flashboss-demo.pages.dev/">coba demonya</a>.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final wrap reveal">
+    <h2>Mulailah dengan bonjour.</h2>
+    <p>Seribu kata, empat puluh pertarungan bos, dan dua puluh pelajaran antara kamu dan sebuah koran Prancis.</p>
+    <p style="margin-top:26px;"><a class="btn hot" href="https://store.steampowered.com/app/4475080/FlashBoss__French_Core/?utm_source=website-french&l=indonesian" target="_blank" rel="noopener">Dapatkan FlashBoss di Steam →</a></p>
+    <p class="also">atau baca dulu <a href="wordlists.id.html?lang=French&amp;set=Core">daftar kata</a> dan <a href="lessons.id.html?lang=French">pelajarannya</a> — gratis.</p>
+    <p class="bundleline">Semuanya dalam satu pembelian: <a href="https://store.steampowered.com/bundle/87215/?utm_source=website-bundle&l=indonesian" target="_blank" rel="noopener"><b>FlashBoss French — The Complete Course</b></a>. Sudah punya sebagian? Steam hanya menagih sisanya.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p class="epi">“Tout le monde est content de te voir.”<span class="tr">Semua orang senang bertemu denganmu.</span><span class="epi-cite">French Core · Tingkat 2</span></p>
+  <span class="footer-links">
+    <a href="home.id.html">beranda</a>
+    <span class="div">·</span>
+    <a href="packs.id.html">paket</a>
+    <span class="div">·</span>
+    <a href="manual/">panduan bermain (beta)</a>
+    <span class="div">·</span>
+    <a href="https://store.steampowered.com/app/4475080/FlashBoss__French_Core/?utm_source=website-french&l=indonesian" target="_blank" rel="noopener">steam</a>
+  </span>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e);});
+})();
+document.querySelectorAll('.card').forEach(function(c){c.addEventListener('click',function(){c.classList.toggle('flipped');});});
+(function(){
+  var root=document.documentElement,ticking=false;
+  function update(){var max=document.body.scrollHeight-window.innerHeight;var p=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;root.style.setProperty('--mood',(p*p*(3-2*p)).toFixed(3));ticking=false;}
+  window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(update);ticking=true;}},{passive:true});update();
+})();
+</script>
+<script>
+// language dropdown: button toggles the menu; click-away / Esc closes it
+(function(){
+  var sw=document.querySelector('.lang-switch'); if(!sw) return;
+  var btn=sw.querySelector('.lang-toggle'), menu=sw.querySelector('.lang-menu');
+  function close(){ menu.hidden=true; btn.setAttribute('aria-expanded','false'); }
+  btn.addEventListener('click', function(e){ e.stopPropagation(); var willOpen=menu.hidden; menu.hidden=!willOpen; btn.setAttribute('aria-expanded', String(willOpen)); });
+  document.addEventListener('click', function(e){ if(!sw.contains(e.target)) close(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
+</body>
+</html>

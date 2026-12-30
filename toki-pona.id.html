@@ -1,0 +1,633 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Belajar Toki Pona dengan Pertarungan Bos | FlashBoss</title>
+<meta name="description" content="Belajar toki pona, bahasa dengan sekitar 140 kata: 500 kartu belajar dengan pengulangan berjarak, pelajaran tata bahasa, dan pertarungan bos di akhir setiap kelompok.">
+<link rel="canonical" href="https://odiin2024.github.io/flashboss-site/toki-pona.id.html">
+<link rel="alternate" hreflang="en" href="https://odiin2024.github.io/flashboss-site/toki-pona.html">
+<link rel="alternate" hreflang="de" href="https://odiin2024.github.io/flashboss-site/toki-pona.de.html">
+<link rel="alternate" hreflang="es" href="https://odiin2024.github.io/flashboss-site/toki-pona.es.html">
+<link rel="alternate" hreflang="ja" href="https://odiin2024.github.io/flashboss-site/toki-pona.ja.html">
+<link rel="alternate" hreflang="zh" href="https://odiin2024.github.io/flashboss-site/toki-pona.zh.html">
+<link rel="alternate" hreflang="ru" href="https://odiin2024.github.io/flashboss-site/toki-pona.ru.html">
+<link rel="alternate" hreflang="pt" href="https://odiin2024.github.io/flashboss-site/toki-pona.pt.html">
+<link rel="alternate" hreflang="id" href="https://odiin2024.github.io/flashboss-site/toki-pona.id.html">
+<link rel="alternate" hreflang="x-default" href="https://odiin2024.github.io/flashboss-site/toki-pona.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   FlashBoss — Toki Pona page
+   Same phosphor-terminal chassis as spanish.html / esperanto.html:
+   one smooth scroll-driven arc, no hard turn.
+
+   Toki Pona's own soul: SMALL. The page runs suno -> telo,
+   sun to water — the pack's own two elemental words — and the
+   whole argument is subtraction: around 140 words, and you have
+   the lot. No gender section (there is none), no Pareto ladder
+   (there is one pack, and it is free).
+
+   TUNE THESE FIRST:
+   --head / --mod  -> compound colours; match the game's palette.
+   toki-pona-hero.png -> hero banner image (sits at site root).
+   ============================================================ */
+:root{
+  --mono:'JetBrains Mono', ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace;
+  --mono-cjk:'JetBrains Mono', 'Hiragino Sans', 'Noto Sans JP', 'Yu Gothic', 'Meiryo', ui-monospace, monospace;
+
+  /* compound colour-coding — the page's teaching legend.
+     RETUNE to the game's exact palette. */
+  --head:#e0a93f;    /* the head word — what the thing is */
+  --mod:#83b6dd;     /* the modifier — what kind of thing it is */
+
+  /* dawn palette (top — suno: sun, light, the first words) */
+  --d-bg:#100d08;
+  --d-ink:#ecdcb6;
+  --d-dim:#b3a075;
+  --d-accent:#e0a93f;
+
+  /* dusk palette (bottom — telo: water, the language settled and flowing) */
+  --u-bg:#171421;
+  --u-ink:#ecdcb6;
+  --u-dim:#b3a075;
+  --u-accent:#83b6dd;
+
+  /* mood: 0 = sun, 1 = water. Driven by scroll. ONE smooth ramp. */
+  --mood:0;
+
+  --line:color-mix(in oklab, #3a3120, #3a3120 calc(var(--mood) * 100%));
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0; font-family:var(--mono);
+  background:#100d08;
+  background:color-mix(in oklab, var(--d-bg), var(--u-bg) calc(var(--mood)*100%));
+  color:color-mix(in oklab, var(--d-ink), var(--u-ink) calc(var(--mood)*100%));
+  line-height:1.6; -webkit-font-smoothing:antialiased;
+  transition:background 120ms linear, color 120ms linear; overflow-x:hidden;
+}
+.overlay{position:fixed; inset:0; pointer-events:none; z-index:9999;
+  background:repeating-linear-gradient(to bottom,rgba(0,0,0,0) 0 2px,rgba(0,0,0,.045) 3px,rgba(0,0,0,0) 4px); mix-blend-mode:multiply;}
+.vignette{position:fixed; inset:0; pointer-events:none; z-index:9998;
+  background:radial-gradient(120% 90% at 50% 35%, transparent 55%, rgba(0,0,0,.5) 100%);}
+.wrap{max-width:880px; margin:0 auto; padding:0 24px;}
+
+nav{display:flex; align-items:center; padding:18px 24px; font-size:13px; letter-spacing:.04em; border-bottom:1px solid var(--line);}
+nav .brand{font-weight:500; letter-spacing:.1em; color:var(--d-dim); margin-right:auto;}
+nav .brand a, nav .brand .sep{color:var(--d-dim); text-decoration:none;}
+nav .brand a:hover{color:var(--d-ink);}
+nav .brand .here{font-weight:800; color:var(--d-ink);}
+nav .brand .logo{font-weight:800; letter-spacing:.18em; color:var(--d-ink);}
+nav .brand .logo:hover{color:var(--d-accent);}
+nav .brand .pipe{color:var(--d-dim); margin:0 11px;}
+.nav-mobile{display:none;}
+.nav-mobile a{color:inherit; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:.08em; opacity:.85;}
+.nav-mobile a:hover{opacity:1; color:var(--d-accent);}
+@media(max-width:640px){ nav .brand, nav .links{display:none;} .nav-mobile{display:flex; flex:1; justify-content:space-between; align-items:center;} .nav-mobile .r{display:flex; gap:18px;} }
+nav .links a{color:inherit; text-decoration:none; opacity:.7; margin-left:22px;}
+nav .links a:hover{opacity:1; text-decoration:underline; text-underline-offset:4px;}
+nav .links a.steam{font-weight:800; opacity:1; color:var(--d-ink);}
+nav .lang-switch{position:relative; margin-left:22px;}
+nav .lang-toggle{display:inline-flex; align-items:center; gap:5px; font-family:var(--mono); font-size:12px; font-weight:700; letter-spacing:.1em; color:var(--d-ink); background:var(--d-bg); border:1px solid var(--d-dim); padding:5px 8px; line-height:1; cursor:pointer;}
+nav .lang-toggle:hover, nav .lang-toggle[aria-expanded="true"]{background:var(--d-ink); color:var(--d-bg);}
+nav .lang-caret{font-size:8px; line-height:1; transition:transform .15s ease;}
+nav .lang-toggle[aria-expanded="true"] .lang-caret{transform:rotate(180deg);}
+nav .lang-menu{position:absolute; top:calc(100% + 5px); right:0; margin:0; padding:4px; list-style:none; background:var(--d-bg); border:1px solid var(--d-dim); min-width:120px; z-index:50;}
+nav .lang-menu[hidden]{display:none;}
+nav .lang-menu li{margin:0; padding-left:0; position:static;}
+nav .lang-menu li::before{content:none;}
+nav .lang-menu a{display:block; font-family:var(--mono); font-size:12px; letter-spacing:.06em; color:var(--d-ink); text-decoration:none; padding:7px 10px; white-space:nowrap; opacity:1; margin:0;}
+nav .lang-menu a:hover{background:var(--d-ink); color:var(--d-bg); text-decoration:none;}
+nav .lang-menu a[aria-current="true"]{color:var(--d-accent);}
+nav .lang-menu a[aria-current="true"]:hover{color:var(--d-bg);}
+
+.reveal{opacity:0; transform:translateY(14px); transition:opacity .7s ease, transform .7s ease;}
+.reveal.in{opacity:1; transform:none;}
+
+/* HERO — image band */
+.hero{position:relative; padding:84px 0 36px; overflow:hidden; background:#100d08;}
+.hero .hero-bg{position:absolute; inset:0; z-index:0; width:100%; height:100%; object-fit:cover; object-position:center 32%;}
+.hero::after{content:""; position:absolute; inset:0; z-index:1;
+  background:linear-gradient(180deg, rgba(20,17,10,.60) 0%, rgba(17,20,20,.84) 55%, #100d08 100%);}
+.hero .wrap{position:relative; z-index:2;}
+.kicker{font-size:12px; letter-spacing:.32em; text-transform:uppercase; color:var(--d-dim); opacity:.9; margin:0 0 26px;}
+.kicker b{color:var(--d-accent); font-weight:700;}.hero h1, .hero .h1{font-size:clamp(44px,11vw,104px); line-height:.92; margin:0; font-weight:800; letter-spacing:-.01em;}
+.cursor{display:inline-block; width:.6em; height:1em; vertical-align:-.08em; background:color-mix(in oklab, var(--d-accent), transparent 30%); margin-left:.12em; animation:blink 1.05s steps(1) infinite;}
+@keyframes blink{50%{opacity:0;}}
+.hero .tagline{font-size:clamp(17px,2.7vw,23px); max-width:44ch; margin:30px 0 0; color:var(--d-ink); font-weight:500;}
+.hero .sig{font-size:13px; letter-spacing:.24em; text-transform:uppercase; color:var(--d-accent); margin:14px 0 0; opacity:.9;}
+.hero .lede{font-size:clamp(15px,2.2vw,18px); max-width:48ch; margin:24px 0 0; color:var(--d-dim);}
+.hero .lede b{color:var(--d-ink); font-weight:700;}
+.btn{display:inline-block; font-family:var(--mono); font-size:14px; font-weight:700; letter-spacing:.08em; color:#100d08; background:color-mix(in oklab, var(--d-accent), transparent 30%);
+  padding:14px 26px; text-decoration:none; border:0; box-shadow:6px 6px 0 color-mix(in oklab, var(--d-accent), #000 60%); transition:transform .12s ease, box-shadow .12s ease;}
+.btn:hover{transform:translate(-2px,-2px); box-shadow:8px 8px 0 color-mix(in oklab, var(--d-accent), #000 60%);}
+.btn:active{transform:translate(3px,3px); box-shadow:2px 2px 0 color-mix(in oklab, var(--d-accent), #000 60%);}
+.hero .actions{display:grid; grid-template-columns:repeat(3,1fr); gap:9px; margin-top:40px; max-width:520px;}
+.hero .actions .btn{margin-top:0; width:100%; padding:13px 6px; text-align:center; font-size:clamp(11px,3.2vw,14px); letter-spacing:.01em; white-space:nowrap;}
+.btn.hot{color:#171421; background:var(--u-accent); box-shadow:6px 6px 0 color-mix(in oklab, var(--u-accent), #000 60%);}
+.btn.hot:hover{box-shadow:8px 8px 0 color-mix(in oklab, var(--u-accent), #000 60%);}
+
+section{padding:64px 0;}
+section.wrap{padding-top:64px; padding-bottom:64px;}  /* .wrap's padding:0 24px outranks section{}; without this every wrapped section lost its spacing and the frame tags sat on the text above */
+.hero + section{padding-top:48px;}
+.frame{border:1px solid var(--line); position:relative; padding:34px 30px 32px;}
+.frame > .tag{position:absolute; top:-12px; left:22px;
+  background:color-mix(in oklab, var(--d-bg), var(--u-bg) calc(var(--mood)*100%));
+  padding:4px 12px; line-height:1; font-size:11px; letter-spacing:.3em; text-transform:uppercase;
+  color:color-mix(in oklab, var(--d-accent), var(--u-accent) calc(var(--mood)*100%));}
+h2{font-size:clamp(26px,5vw,40px); margin:0 0 8px; font-weight:800; letter-spacing:-.01em;}
+section > .reveal:not(.frame) > h2{margin-top:24px;}  /* breathing room for bare (non-framed) section headers */
+.sub{color:var(--d-dim); font-size:14px; letter-spacing:.04em; margin:0 0 26px;}
+.sub.tp{font-style:italic; font-size:16px; opacity:.92;}
+p.body{font-size:16px; max-width:62ch; margin:0 0 18px; color:color-mix(in oklab, var(--d-ink), var(--u-ink) calc(var(--mood)*100%));}
+p.body b{color:color-mix(in oklab, var(--d-accent), var(--u-accent) calc(var(--mood)*100%));}
+.tp{font-style:italic; opacity:.96;}
+
+/* gradient run */
+.run{border:1px solid var(--line); display:grid; grid-template-columns:repeat(5,1fr); overflow:hidden;}
+.run .step{padding:22px 16px; border-right:1px solid var(--line); position:relative;}
+.run .step:last-child{border-right:0;}
+.run .step:nth-child(1){background:color-mix(in oklab, transparent, var(--d-accent) 7%);}
+.run .step:nth-child(2){background:color-mix(in oklab, transparent, var(--d-accent) 10%);}
+.run .step:nth-child(3){background:color-mix(in oklab, transparent, var(--u-accent) 8%);}
+.run .step:nth-child(4){background:color-mix(in oklab, transparent, var(--u-accent) 12%);}
+.run .step:nth-child(5){background:color-mix(in oklab, transparent, var(--u-accent) 17%);}
+.run .t{font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:color-mix(in oklab, var(--d-accent), var(--u-accent) calc(var(--mood)*100%)); margin-bottom:10px; font-weight:700;}
+.run .step p{font-size:12.5px; margin:0; color:color-mix(in oklab, var(--d-dim), var(--u-dim) calc(var(--mood)*100%));}
+@media(max-width:640px){.run{grid-template-columns:1fr;} .run .step{border-right:0; border-bottom:1px solid var(--line);} .run .step:last-child{border-bottom:0;}}
+
+/* tier table */
+.table-scroll{overflow-x:auto; -webkit-overflow-scrolling:touch;}
+table.tiers{width:100%; min-width:560px; border-collapse:collapse; border:1px solid var(--line); font-size:13.5px;}
+table.tiers th, table.tiers td{border-bottom:1px solid var(--line); padding:12px 14px; text-align:left; vertical-align:top;}
+table.tiers thead th{font-size:11px; letter-spacing:.16em; text-transform:uppercase; font-weight:700;
+  color:color-mix(in oklab, var(--d-accent), var(--u-accent) calc(var(--mood)*100%));}
+table.tiers td.t{font-weight:700; white-space:nowrap;}
+table.tiers td.n{font-variant-numeric:tabular-nums; white-space:nowrap; text-align:right;
+  color:color-mix(in oklab, var(--d-ink), var(--u-ink) calc(var(--mood)*100%));}
+table.tiers th.n{text-align:right;}
+table.tiers td.w{color:color-mix(in oklab, var(--d-dim), var(--u-dim) calc(var(--mood)*100%));}
+table.tiers tfoot td{border-bottom:0; font-weight:800;
+  background:color-mix(in oklab, transparent, var(--u-accent) 8%);}
+
+/* sentence ladder */
+.ladder{list-style:none; margin:0; padding:0; counter-reset:tier;}
+.ladder li{counter-increment:tier; border-left:2px solid var(--line); padding:18px 0 18px 26px; margin-left:8px; position:relative;}
+.ladder li::before{content:"T" counter(tier); position:absolute; left:-15px; top:18px;
+  background:color-mix(in oklab, var(--d-bg), var(--u-bg) calc(var(--mood)*100%)); font-size:11px; font-weight:700; letter-spacing:.05em; padding:2px 0;
+  color:color-mix(in oklab, var(--d-accent), var(--u-accent) calc(var(--mood)*100%));}
+.ladder .ger{font-weight:500;}
+.ladder li:nth-child(1) .ger{font-size:15px;} .ladder li:nth-child(2) .ger{font-size:16px;}
+.ladder li:nth-child(3) .ger{font-size:17px;} .ladder li:nth-child(4) .ger{font-size:18px;}
+.ladder li:nth-child(5) .ger{font-size:19px; font-weight:700;}
+.ladder .en{display:block; color:color-mix(in oklab, var(--d-dim), var(--u-dim) calc(var(--mood)*100%)); font-size:13px; margin-top:6px;}
+
+/* compounding demo (this language's replacement for a gender section) */
+.build{border:1px solid var(--line); padding:6px 0;}
+.build .row{display:grid; grid-template-columns:1.1fr 1.4fr; gap:0; border-bottom:1px dashed var(--line); align-items:center;}
+.build .row:last-child{border-bottom:0;}
+.build .row > div{padding:15px 20px;}
+.build .k{border-right:1px dashed var(--line);}
+.build .build-word{font-size:18px; font-weight:700;}
+.build .build-word .h{color:var(--head);}
+.build .build-word .m{color:var(--mod);}
+.build .gloss{font-size:13.5px; color:color-mix(in oklab, var(--d-dim), var(--u-dim) calc(var(--mood)*100%));}
+.build .gloss b{color:color-mix(in oklab, var(--d-ink), var(--u-ink) calc(var(--mood)*100%));}
+@media(max-width:560px){.build .row{grid-template-columns:1fr;} .build .k{border-right:0; border-bottom:1px dashed var(--line);}}
+.legend{display:flex; gap:20px; flex-wrap:wrap; font-size:12px; margin:0 0 22px; color:var(--d-dim);}
+.legend span{display:inline-flex; align-items:center; gap:7px;}
+.legend i{width:11px; height:11px; display:inline-block;}
+.legend .lh{background:var(--head);} .legend .lm{background:var(--mod);}
+
+/* concept cards */
+.cards{display:grid; grid-template-columns:repeat(2,1fr); gap:16px;}
+@media(max-width:640px){.cards{grid-template-columns:1fr;}}
+.card{border:1px solid var(--line); padding:20px 18px; cursor:pointer; background:rgba(255,255,255,.015); transition:border-color .15s ease; min-height:150px;}
+.card:hover{border-color:color-mix(in oklab, var(--d-accent), var(--u-accent) calc(var(--mood)*100%));}
+.card .art{font-style:italic; font-weight:500; font-size:12px; letter-spacing:.04em; color:color-mix(in oklab, var(--d-accent), var(--u-accent) calc(var(--mood)*100%));}
+.card .word{font-size:21px; font-weight:800; margin:2px 0 12px;}
+.card .ex{font-size:13px; color:var(--d-dim); font-style:italic;}
+.card .trans{font-size:12.5px; color:var(--d-dim); margin-top:10px; max-height:0; overflow:hidden; opacity:0; transition:max-height .3s ease, opacity .3s ease;}
+.card.flipped .trans{max-height:260px; opacity:1;}
+.card .hint{font-size:10px; letter-spacing:.2em; text-transform:uppercase; opacity:.45; margin-top:12px;}
+
+/* lesson roster */
+.lessons{display:grid; grid-template-columns:repeat(2,1fr); gap:0 0; border:1px solid var(--line); list-style:none; margin:0; padding:0;}
+@media(max-width:640px){.lessons{grid-template-columns:1fr;}}
+.lessons li{padding:13px 18px; border-bottom:1px dashed var(--line); font-size:13px;}
+.lessons li:nth-child(odd){border-right:1px dashed var(--line);}
+@media(max-width:640px){.lessons li:nth-child(odd){border-right:0;}}
+.lessons .no{color:color-mix(in oklab, var(--d-accent), var(--u-accent) calc(var(--mood)*100%)); font-weight:700; margin-right:9px; font-variant-numeric:tabular-nums;}
+.lessons .fire{display:block; font-size:11.5px; opacity:.72; margin-top:3px; color:color-mix(in oklab, var(--d-dim), var(--u-dim) calc(var(--mood)*100%));}
+
+/* quadrilingual demo */
+.quad{border:1px solid var(--line);}
+.quad .head{padding:18px 20px; border-bottom:1px solid var(--line);}
+.quad .head .w{font-size:26px; font-weight:800;}
+.quad .head .ex{font-size:13.5px; font-style:italic; color:var(--d-dim); margin-top:4px;}
+.quad .row{display:grid; grid-template-columns:120px 1fr; border-bottom:1px dashed var(--line);}
+.quad .row:last-child{border-bottom:0;}
+.quad .row > div{padding:12px 20px;}
+.quad .lab{font-size:11px; letter-spacing:.14em; text-transform:uppercase; border-right:1px dashed var(--line);
+  color:color-mix(in oklab, var(--d-accent), var(--u-accent) calc(var(--mood)*100%));}
+.quad .val{font-size:14px; color:color-mix(in oklab, var(--d-ink), var(--u-ink) calc(var(--mood)*100%));}
+.quad .val.cjk{font-family:var(--mono-cjk);}
+@media(max-width:560px){.quad .row{grid-template-columns:1fr;} .quad .lab{border-right:0; padding-bottom:0;}}
+
+/* free pack banner */
+.free-band{border:1px solid var(--line); padding:26px 24px; display:flex; gap:22px; align-items:center; flex-wrap:wrap;
+  background:color-mix(in oklab, transparent, var(--u-accent) 6%);}
+.free-band .badge{font-size:11px; letter-spacing:.2em; text-transform:uppercase; font-weight:700; padding:7px 12px; white-space:nowrap;
+  color:color-mix(in oklab, var(--d-accent), var(--u-accent) calc(var(--mood)*100%));
+  border:1px solid color-mix(in oklab, var(--d-accent), var(--u-accent) calc(var(--mood)*100%));}
+.free-band p{margin:0; font-size:14.5px; flex:1 1 320px; color:color-mix(in oklab, var(--d-dim), var(--u-dim) calc(var(--mood)*100%));}
+.free-band p b{color:color-mix(in oklab, var(--d-ink), var(--u-ink) calc(var(--mood)*100%));}
+
+.method dl{display:grid; grid-template-columns:max-content 1fr; gap:14px 22px; margin:0;}
+.method dt{font-weight:700; color:color-mix(in oklab, var(--d-accent), var(--u-accent) calc(var(--mood)*100%)); white-space:nowrap;}
+@media (max-width:560px){.method dt{white-space:normal;}}  /* a long term (Интервальное повторение по Фибоначчи) pushed the phone page sideways */
+.method .frame > .tag{color:color-mix(in oklab, var(--d-accent), var(--u-accent) calc(var(--mood)*100%));}
+.method dd{margin:0; font-size:14.5px; color:var(--d-dim);}
+@media(max-width:560px){.method dl{grid-template-columns:1fr; gap:4px 0;} .method dd{margin-bottom:14px;}}
+
+/* FAQ */
+.faq{margin:0;}
+.faq .qa{border-top:1px solid var(--line); padding:20px 0;}
+.faq .qa:first-child{border-top:0; padding-top:4px;}
+.faq .q{font-size:16px; font-weight:700; margin:0 0 8px;
+  color:color-mix(in oklab, var(--d-ink), var(--u-ink) calc(var(--mood)*100%));}
+.faq .a{font-size:14.5px; margin:0; max-width:64ch;
+  color:color-mix(in oklab, var(--d-dim), var(--u-dim) calc(var(--mood)*100%));}
+.faq .a a{color:color-mix(in oklab, var(--d-accent), var(--u-accent) calc(var(--mood)*100%)); text-decoration:none; border-bottom:1px solid currentColor;}
+.faq .a a:hover{color:color-mix(in oklab, var(--d-ink), var(--u-ink) calc(var(--mood)*100%));}
+
+.final{text-align:center; padding:90px 0 100px;}
+.final h2{font-size:clamp(28px,6vw,52px);}
+.final p{color:var(--u-dim); max-width:46ch; margin:14px auto 26px; font-size:15px;}
+
+footer{border-top:1px solid var(--line); padding:28px 24px; font-size:12px; color:var(--u-dim); text-align:center; letter-spacing:.04em;}
+footer .epi{font-style:italic; opacity:.78; max-width:54ch; margin:0 auto 12px; line-height:1.7;}
+footer .epi .tr{font-style:normal; opacity:.85; display:block; margin-top:8px; font-size:11.5px;}
+footer .footer-links{display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap; margin-top:14px;}
+footer .footer-links a{color:inherit; text-decoration:none; opacity:.75; letter-spacing:.04em;}
+footer .footer-links a:hover{opacity:1; text-decoration:underline; text-underline-offset:4px;}
+footer .footer-links .div{opacity:.4;}
+:where(a){color:inherit; text-decoration-color:currentColor;}  /* unstyled links inherit the text colour instead of browser blue (~2:1 on this background); zero specificity, so any page rule wins */
+</style>
+<!-- LEARNH1:start -->
+<style>
+.hero h1.learn{font-size:13px; line-height:1.45; letter-spacing:.22em; text-transform:uppercase; font-weight:700; margin:0 0 14px; opacity:.85;}
+.hero h1.learn::before,.hero h1.learn::after{content:none;}
+</style>
+<!-- LEARNH1:end -->
+<!-- FBNAV:start (scripts/stamp_nav.py — edit there, not here) -->
+<style>
+nav.fbnav{display:flex; align-items:center; gap:10px 22px; flex-wrap:wrap;}
+nav.fbnav .fb-logo{color:inherit; text-decoration:none; font-weight:800; letter-spacing:.18em;}
+nav.fbnav .fb-crumbs{display:flex; align-items:baseline; flex-wrap:wrap; gap:0; font-size:13px; letter-spacing:.04em;}
+nav.fbnav .fb-crumbs a:not(.fb-logo){color:inherit; text-decoration:none; opacity:.72;}
+nav.fbnav .fb-crumbs a:not(.fb-logo):hover{opacity:1;}
+nav.fbnav .fb-pipe{opacity:.4; margin:0 10px;}
+nav.fbnav .fb-sep{opacity:.45; margin:0 .5em;}
+nav.fbnav .fb-here{opacity:1;}
+nav.fbnav .fb-links{display:flex; align-items:center; gap:8px 20px; flex-wrap:wrap; margin-left:auto;}
+nav.fbnav .fb-links a{color:inherit; text-decoration:none; opacity:.72; font-size:13px; letter-spacing:.04em; white-space:nowrap;}
+nav.fbnav .fb-links a:hover{opacity:1;}
+nav.fbnav .fb-links a[aria-current]{opacity:1; text-decoration:underline; text-underline-offset:5px;}
+nav.fbnav a.fb-steam{opacity:1; text-decoration:none; font-size:13px; letter-spacing:.04em; color:#100d08; background:#e0a93f; padding:4px 11px; border-radius:3px; font-weight:700;}
+nav.fbnav a.fb-steam:hover{background:#ecbd5c;}
+nav.fbnav .fb-steam-m{display:none;}
+nav.fbnav .lang-switch{margin-left:0;}
+@media (max-width:700px){
+  nav.fbnav .fb-links{order:3; width:100%; margin-left:0; gap:6px 16px;}
+  nav.fbnav .fb-links .fb-steam{display:none;}
+  nav.fbnav .fb-crumbs .fb-pipe, nav.fbnav .fb-crumbs a:not(.fb-logo), nav.fbnav .fb-crumbs .fb-sep, nav.fbnav .fb-crumbs .fb-here{display:none;}
+  nav.fbnav .fb-steam-m{display:inline-block; margin-left:auto;}
+}
+</style>
+<!-- FBNAV:end -->
+</head>
+<body>
+<div class="overlay"></div>
+<div class="vignette"></div>
+
+<nav class="fbnav">
+  <span class="fb-crumbs"><a class="fb-logo" href="index.id.html">FLASHBOSS</a><span class="fb-pipe">|</span><a href="home.id.html">beranda</a><span class="fb-sep"> · </span><a href="packs.id.html">paket</a><span class="fb-sep"> · </span><span class="fb-here">Toki Pona</span></span>
+  <span class="fb-links">
+    <a href="home.id.html">beranda</a>
+    <a href="packs.id.html" aria-current="page">paket</a>
+    <a href="wordlists.id.html">daftar kata</a>
+    <a href="lessons.id.html">pelajaran</a>
+    <a href="manual/">panduan</a>
+    <a class="fb-extra" href="resources.id.html">sumber belajar</a>
+    <a class="fb-steam" href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-toki-pona&l=indonesian" target="_blank" rel="noopener">steam</a>
+  </span>
+  <a class="fb-steam fb-steam-m" href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-toki-pona&l=indonesian" target="_blank" rel="noopener">steam</a>
+  <div class="lang-switch">
+    <button class="lang-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Pilih bahasa">ID<span class="lang-caret">▾</span></button>
+    <ul class="lang-menu" hidden>
+      <li><a href="toki-pona.html">English</a></li>
+      <li><a href="toki-pona.de.html">Deutsch</a></li>
+      <li><a href="toki-pona.es.html">Español</a></li>
+      <li><a href="toki-pona.ja.html">日本語</a></li>
+      <li><a href="toki-pona.zh.html">简体中文</a></li>
+      <li><a href="toki-pona.ru.html">Русский</a></li>
+      <li><a href="toki-pona.pt.html">Português</a></li>
+      <li><a href="toki-pona.id.html" aria-current="true">Bahasa Indonesia</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <header class="hero">
+    <img class="hero-bg" src="toki-pona-hero.webp" alt="Kartu belajar Toki Pona FlashBoss di layar terminal: kata target, contoh kalimat dengan terjemahannya, dan catatan di bawahnya.">
+    <div class="wrap">
+      <p class="kicker reveal">Game dasar · <b>termasuk gratis</b></p>
+      <h1 class="learn reveal">Belajar toki pona dengan FlashBoss</h1>
+      <p class="h1 reveal" aria-hidden="true">toki pona<span class="cursor"></span></p>
+      <p class="tagline reveal">Satu bahasa utuh. Sekitar 140 kata.</p>
+      <p class="sig reveal">Dengarkan · Baca · Ulangi · Nilai · Bertarung</p>
+      <p class="lede reveal">Kamu mulai dengan <b class="tp" lang="tok">toki!</b> — halo. Lima ratus kartu kemudian, tidak ada lagi bagian bahasa ini yang belum kamu temui. <b>Gratis</b>, di dalam game dasar.</p>
+      <div class="actions reveal">
+        <a class="btn" href="wordlists.id.html?lang=Toki%20Pona">Daftar kata</a>
+        <a class="btn" href="lessons.id.html?lang=Toki%20Pona">Pelajaran</a>
+        <a class="btn" href="https://flashboss-demo.pages.dev/">Coba demonya</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- THE ARGUMENT -->
+  <section class="wrap">
+    <div class="frame">
+      <span class="tag">Rancangan Toki Pona Core</span>
+      <h2>Bahasanya, seutuhnya</h2>
+      <p class="sub tp" lang="tok">toki pona — bahasa kebaikan.</p>
+      <p class="body">Toki Pona adalah bahasa buatan yang dirancang sebagai percobaan minimalisme: sekitar 140 kata, dan satu pertanyaan di baliknya — seberapa banyak yang bisa dikatakan dengan nyaris tanpa apa-apa? Tidak ada kala untuk dikonjugasikan, tidak ada gender untuk dihafal, tidak ada apa pun yang tak beraturan. Ejaannya fonetis: ucapkan yang kamu lihat, dan ucapanmu sudah benar.</p>
+      <p class="body">Yang tersisa adalah penggabungan. <b class="tp" lang="tok">tomo tawa</b>, bangunan yang bergerak, adalah mobil. <b class="tp" lang="tok">ilo toki</b>, alat yang berbicara, adalah telepon. Dan karena kosakatanya begitu kecil, setiap kata harus melar: <b class="tp" lang="tok">pona</b> berarti baik, sederhana, berguna, dan ramah sekaligus. Kamu berhenti mencari kata yang persis dan mulai memutuskan apa yang sebenarnya kamu maksud — dan itulah inti seluruh latihannya.</p>
+      <p class="body">Kebanyakan bahasa terlalu besar untuk diselesaikan. Yang ini bisa tamat. FlashBoss mengajarkan semuanya dalam <b>500 kartu</b>, <b>22 kelompok</b>, dan <b>5 tingkat</b>: 178 entri satu kata — setiap kata isi dan setiap partikel tata bahasa yang diajarkan kursus ini, kosakata bukunya ditambah kata-kata komunitas yang layak mendampinginya — 250 frasa majemuk, dan 72 kalimat yang disusun darinya.</p>
+
+      <div class="run reveal">
+        <div class="step"><div class="t">Tingkat 1</div><p>Kata-kata pertama, orang dan pronomina, baik dan buruk, ingin dan datang.</p></div>
+        <div class="step"><div class="t">Tingkat 2</div><p>Kerja dan asal-usul, perasaan dan makanan, rumah dan alat, memberi dan bermain.</p></div>
+        <div class="step"><div class="t">Tingkat 3</div><p>Tidur dan sinar matahari, jalan dan buku, angka dan uang, bunyi dan komunitas.</p></div>
+        <div class="step"><div class="t">Tingkat 4</div><p>Kematian dan siklus, langit dan udara, tubuh dan kegelapan, panas dan tumbuhan, buah dan keluarga.</p></div>
+        <div class="step"><div class="t">Tingkat 5</div><p>Bulan dan pakaian, warna dan makhluk, burung dan binatang buas — dan kata-kata bonus.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TIER TABLE -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Seluruh paket, dihitung</span>
+      <h2>Lima tingkat, dua puluh dua kelompok</h2>
+      <p class="sub">Setiap kelompok berakhir dengan pertarungan bos. Menangkan, dan kartu-kartu itu meninggalkan dek harianmu untuk selamanya.</p>
+      <div class="table-scroll">
+        <table class="tiers">
+          <thead>
+            <tr><th scope="col">Tingkat</th><th scope="col" class="n">Kelompok</th><th scope="col" class="n">Kartu</th><th scope="col">Yang kamu temui</th></tr>
+          </thead>
+          <tbody>
+            <tr><td class="t">Tingkat 1</td><td class="n">4</td><td class="n">86</td><td class="w">Kata-kata pertama, orang dan pronomina, baik dan buruk, ingin dan datang. Tujuh pelajaran tata bahasa ada di sini — kamu sudah membuat kalimat di hari pertama.</td></tr>
+            <tr><td class="t">Tingkat 2</td><td class="n">4</td><td class="n">91</td><td class="w">Kerja dan asal-usul, perasaan dan makanan, rumah dan alat, memberi dan bermain.</td></tr>
+            <tr><td class="t">Tingkat 3</td><td class="n">4</td><td class="n">91</td><td class="w">Tidur dan sinar matahari, jalan dan buku, angka dan uang, bunyi dan komunitas.</td></tr>
+            <tr><td class="t">Tingkat 4</td><td class="n">5</td><td class="n">114</td><td class="w">Kematian dan siklus, langit dan udara, tubuh dan kegelapan, panas dan tumbuhan, buah dan keluarga.</td></tr>
+            <tr><td class="t">Tingkat 5</td><td class="n">5</td><td class="n">118</td><td class="w">Bulan dan pakaian, warna dan makhluk, burung dan binatang buas, serta dua kelompok kata bonus dari luar bukunya.</td></tr>
+          </tbody>
+          <tfoot>
+            <tr><td class="t">Total</td><td class="n">22</td><td class="n">500</td><td class="w">Satu paket, bahasa yang lengkap — dan lebih dari 2.800 kata Toki Pona terbaca dalam konteks.</td></tr>
+          </tfoot>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- SENTENCE LADDER -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Lihat ia tumbuh</span>
+      <h2>Makin lama makin menantang</h2>
+      <p class="sub">Contoh kalimatnya makin rumit dari tingkat ke tingkat.</p>
+      <ol class="ladder">
+        <li class="reveal"><span class="ger tp" lang="tok">mi jan pona sina.</span><span class="en">Aku temanmu.</span></li>
+        <li class="reveal"><span class="ger tp" lang="tok">sina wile e pona la, sina o pali.</span><span class="en">Kalau ingin hal-hal baik, kamu harus bekerja untuk itu.</span></li>
+        <li class="reveal"><span class="ger tp" lang="tok">jan pi sona pona li toki e nasin pona tawa jan lili.</span><span class="en">Orang bijak itu mengajarkan jalan yang baik kepada anak-anak.</span></li>
+        <li class="reveal"><span class="ger tp" lang="tok">jan sona li sona e ni: ona li sona ala e ale.</span><span class="en">Orang bijak tahu ini: dia tidak tahu segalanya.</span></li>
+        <li class="reveal"><span class="ger tp" lang="tok">telo li tawa anpa lon nasin ale.</span><span class="en">Air selalu mengalir ke bawah, lewat jalan mana pun.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- COMPOUNDING -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Rakit dari bagian-bagiannya</span>
+      <h2>Dua kata kecil, satu kata baru</h2>
+      <p class="sub">Di sini tidak ada gender untuk diwarnai — jadi FlashBoss menunjukkan hal yang benar-benar penting. Pewatas selalu mengikuti kata yang diterangkannya, dan pasangannya berarti sesuatu yang tidak dimiliki masing-masing bagiannya. Dua ratus lima puluh kartu dalam paket ini persis seperti itu.</p>
+      <div class="legend">
+        <span><i class="lh"></i> inti — benda apa itu</span>
+        <span><i class="lm"></i> pewatas — jenis benda apa itu</span>
+      </div>
+      <div class="build">
+        <div class="row"><div class="k"><span class="build-word" lang="tok"><span class="h">tomo</span> <span class="m">tawa</span></span></div><div class="gloss"><b>mobil</b> — <i>tomo</i> (rumah, bangunan, ruang dalam) + <i>tawa</i> (bergerak): ruangan yang bergerak</div></div>
+        <div class="row"><div class="k"><span class="build-word" lang="tok"><span class="h">ilo</span> <span class="m">toki</span></span></div><div class="gloss"><b>telepon</b> — <i>ilo</i> (alat, perangkat) + <i>toki</i> (berbicara): alat yang berbicara</div></div>
+        <div class="row"><div class="k"><span class="build-word" lang="tok"><span class="h">ilo</span> <span class="m">nanpa</span></span></div><div class="gloss"><b>komputer</b> — <i>ilo</i> (alat) + <i>nanpa</i> (angka): alat angka</div></div>
+        <div class="row"><div class="k"><span class="build-word" lang="tok"><span class="h">tomo</span> <span class="m">lipu</span></span></div><div class="gloss"><b>perpustakaan</b> — <i>tomo</i> (bangunan) + <i>lipu</i> (kertas, buku, dokumen): bangunan dokumen</div></div>
+        <div class="row"><div class="k"><span class="build-word" lang="tok"><span class="h">telo</span> <span class="m">nasa</span></span></div><div class="gloss"><b>alkohol</b> — <i>telo</i> (air, cairan) + <i>nasa</i> (aneh, mabuk): cairan yang membuatmu aneh</div></div>
+        <div class="row"><div class="k"><span class="build-word" lang="tok"><span class="h">kasi</span> <span class="m">suli</span></span></div><div class="gloss"><b>pohon</b> — <i>kasi</i> (tumbuhan, daun) + <i>suli</i> (besar, tinggi): tumbuhan besar</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONCEPT CARDS -->
+  <section class="wrap">
+    <div class="reveal">
+      <h2>Segelintir kata yang menopang sisanya</h2>
+      <p class="sub">Empat kartu dari paket ini. Ketuk untuk membalik.</p>
+      <div class="cards reveal">
+        <div class="card"><div class="art">seluruh pandangan dunianya</div><div class="word" lang="tok">pona</div>
+          <div class="ex tp" lang="tok">pona!</div>
+          <div class="trans">baik, bagus, sederhana, berguna, baik hati, ramah; kebaikan, kesederhanaan. Berdiri sendiri, artinya “bagus!” atau “terima kasih!” Salah satu kata yang paling sering dipakai dalam bahasa ini, dan separuh dari namanya.</div><div class="hint">ketuk untuk membalik</div></div>
+        <div class="card"><div class="art">partikel</div><div class="word" lang="tok">pi</div>
+          <div class="ex tp" lang="tok">ni li jan pi toki pona.</div>
+          <div class="trans">Mengelompokkan kata-kata sesudahnya, sehingga seluruh kelompok itu bersama-sama menerangkan kata sebelumnya — <i>jan pi toki pona</i> adalah orang <i>dari</i> Toki Pona. “Ini penutur Toki Pona.”</div><div class="hint">ketuk untuk membalik</div></div>
+        <div class="card"><div class="art">partikel</div><div class="word" lang="tok">la</div>
+          <div class="ex tp" lang="tok">mi la, mi pona.</div>
+          <div class="trans">Memberi konteks dulu: bagian sebelum <i>la</i> menjadi “ketika”, “jika”, atau “kalau soal” bagi kelanjutannya. Penanda konteks serbaguna bahasa ini. “Kalau aku, aku baik-baik saja.”</div><div class="hint">ketuk untuk membalik</div></div>
+        <div class="card"><div class="art">komunitas</div><div class="word" lang="tok">kijetesantakalu</div>
+          <div class="ex tp" lang="tok">kijetesantakalu li moku e kala.</div>
+          <div class="trans">Rakun, atau hewan serupa dari keluarga rakun/cerpelai. Diciptakan sebagai lelucon April Mop pada 2009 — kata terpanjang dalam bahasa yang dibangun dari keringkasan. Kata itu bertahan, dan kini menjadi salah satu kata kesayangan komunitasnya.</div><div class="hint">ketuk untuk membalik</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- LESSONS -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Tata bahasa, tepat waktu</span>
+      <h2>Tiga belas pelajaran, masing-masing di pintunya sendiri</h2>
+      <p class="sub">Tidak ada bab tata bahasa yang harus diarungi lebih dulu. Setiap partikel mendapat satu pelajaran, dan pelajaran itu muncul tepat pada kartu tempat partikelnya pertama kali hadir — jadi kamu membaca aturannya pada saat kamu membutuhkannya, tidak pernah sebelumnya.</p>
+      <ul class="lessons">
+        <li><span class="no">00</span>Selamat datang di Toki Pona<span class="fire">muncul pada <i lang="tok">toki</i> — kartu pertama</span></li>
+        <li><span class="no">01</span><i lang="tok">mi</i> / <i lang="tok">sina</i> tidak perlu “adalah”<span class="fire">muncul pada <i lang="tok">mi pona</i></span></li>
+        <li><span class="no">02</span><i lang="tok">li</i> — penghubung subjek dan predikat<span class="fire">muncul pada <i lang="tok">jan</i></span></li>
+        <li><span class="no">03</span><i lang="tok">o</i> — perintah dan panggilan<span class="fire">muncul pada <i lang="tok">o</i></span></li>
+        <li><span class="no">04</span><i lang="tok">pi</i> — mengelompokkan pewatas<span class="fire">muncul pada <i lang="tok">pi</i></span></li>
+        <li><span class="no">05</span>Pewatas datang sesudahnya<span class="fire">muncul pada <i lang="tok">jan pona</i></span></li>
+        <li><span class="no">06</span>Mengajukan pertanyaan<span class="fire">muncul pada <i lang="tok">seme</i></span></li>
+        <li><span class="no">07</span>Praverba mewarnai verba<span class="fire">muncul pada <i lang="tok">wile</i></span></li>
+        <li><span class="no">08</span><i lang="tok">la</i> — memberi konteks<span class="fire">muncul pada <i lang="tok">ken la</i></span></li>
+        <li><span class="no">09</span><i lang="tok">e</i> — menandai objek<span class="fire">muncul di tingkat 2</span></li>
+        <li><span class="no">10</span>Angka, sedikit warna<span class="fire">muncul pada <i lang="tok">wan</i></span></li>
+        <li><span class="no">11</span>Enam preposisi kecil<span class="fire">muncul pada <i lang="tok">poka</i></span></li>
+        <li><span class="no">12</span><i lang="tok">nasin</i>, <i lang="tok">pu</i>, dan <i lang="tok">ku</i><span class="fire">muncul pada <i lang="tok">ku</i></span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- QUADRILINGUAL -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Sembilan bahasa untuk dipilih</span>
+      <h2>Kamu bisa langsung masuk lewat bahasa Indonesia</h2>
+      <p class="sub">Setiap kartu membawa terjemahan, terjemahan contoh, dan catatannya dalam kesembilan bahasa — begitu pula setiap halaman dari 13 pelajarannya, dan antarmuka di sekelilingnya. Atur bahasamu sekali, dan seluruh paket mengikutinya.</p>
+      <div class="quad">
+        <div class="head">
+          <div class="w" lang="tok">toki</div>
+          <div class="ex" lang="tok">toki!</div>
+        </div>
+        <div class="row"><div class="lab">Bahasa Indonesia</div><div class="val">berbicara, mengobrol, berkomunikasi, berpikir; bahasa, percakapan</div></div>
+        <div class="row"><div class="lab">Deutsch</div><div class="val" lang="de">sprechen, reden, denken; Sprache, Gespräch</div></div>
+        <div class="row"><div class="lab">日本語</div><div class="val cjk" lang="ja">話す、語る、考える；言語、会話</div></div>
+        <div class="row"><div class="lab">Español</div><div class="val" lang="es">hablar, conversar, comunicar, pensar; lengua, una conversación</div></div>
+        <div class="row"><div class="lab">简体中文</div><div class="val cjk" lang="zh-Hans">说、讲、交流、思考；语言、对话</div></div>
+        <div class="row"><div class="lab">Русский</div><div class="val" lang="ru">говорить, язык</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FREE -->
+  <section class="wrap">
+    <div class="reveal">
+      <h2>Tidak ada biayanya</h2>
+      <p class="sub">Tidak ada DLC Toki Pona. Tidak ada yang perlu dimasukkan ke keranjang.</p>
+      <div class="free-band">
+        <span class="badge">Termasuk gratis</span>
+        <p>Toki Pona disertakan <b>di dalam game dasar</b>, bersama paket gratis lainnya. Pasang FlashBoss, pilih dari daftar kursus, dan mulailah. Tidak ada paket prasyarat juga — jalankan di samping bahasa utamamu, atau sendirian.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="wrap method">
+    <div class="frame reveal">
+      <span class="tag">Cara kata itu melekat</span>
+      <h2>Kartu belajar sebagai satu sistem terpadu</h2>
+      <dl>
+        <dt>SRS Fibonacci</dt><dd>Nilai setiap kartu 0–5. Makin baik kamu mengenal sebuah kata, makin lama ia kembali — pengulangan berjarak dengan interval Fibonacci.</dd>
+        <dt>Pertarungan bos</dt><dd>Masing-masing dari 22 kelompok dijaga duel yang hanya bisa kamu menangkan dengan menghadapi dan menaklukkan kata-kata tersulitmu.</dd>
+        <dt>Kelulusan</dt><dd>Taklukkan satu kelompok dan kartunya meninggalkan dek harianmu untuk selamanya. Deknya mengecil seiring kamu belajar.</dd>
+        <dt>Penggabungan</dt><dd>Separuh paket ini adalah kata majemuk. Setiap kata isi yang kamu pelajari berlipat ganda, karena 250 kartu berikutnya disusun dari kata-kata yang sudah kamu miliki.</dd>
+        <dt>Pelajaran</dt><dd>Tiga belas pelajaran rujukan, masing-masing muncul pada kartu tempat partikelnya pertama kali hadir.</dd>
+        <dt>Teks-ke-suara</dt><dd>Kartunya bisa didengarkan. Toki Pona diucapkan oleh mesin teks-ke-suara neural game ini, piper1-gpl, dengan suara asli Esperanto milik paketnya — dipilih karena suara itu dilatih tepat pada fonem yang dipakai Toki Pona, jadi keempat belas bunyinya keluar sebagaimana mestinya, dengan tekanan pada suku kata kedua dari belakang seperti yang diharapkan bahasa ini. Ini ucapan sintesis, tanpa rekaman penutur.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Pertanyaan</span>
+      <h2>Sebelum mulai</h2>
+      <div class="faq">
+        <div class="qa">
+          <p class="q">Apakah Toki Pona benar-benar gratis?</p>
+          <p class="a">Ya. Ini salah satu paket di dalam game dasar — tidak ada DLC Toki Pona untuk dibeli, dan tidak ada peningkatan berbayar di balik tingkat-tingkat akhir. Ke-500 kartu dan ke-13 pelajarannya sudah ada sejak pertama kali dijalankan.</p>
+        </div>
+        <div class="qa">
+          <p class="q">Apa persisnya isi paket ini?</p>
+          <p class="a">500 kartu dalam 22 kelompok dan 5 tingkat: 178 entri satu kata — setiap kata isi dan setiap partikel tata bahasa yang diajarkan kursus ini — ditambah 250 frasa majemuk dan 72 kalimat utuh. Kamu bisa membaca seluruh daftar katanya sebelum mulai, di <a href="wordlists.id.html?lang=Toki%20Pona">halaman daftar kata</a>.</p>
+        </div>
+        <div class="qa">
+          <p class="q">Apakah kosakata komunitas juga tercakup, selain bukunya?</p>
+          <p class="a">Tercakup. Tulang punggungnya adalah kosakata buku, dan tingkat 5 memuat kata-kata yang datang belakangan dan bertahan — <i lang="tok">kijetesantakalu</i>, <i lang="tok">tonsi</i>, <i lang="tok">misikeke</i> — sebelum ditutup dengan dua kelompok kosakata bonus dari tempat yang lebih jauh lagi: <i lang="tok">majuna</i> (tua), <i lang="tok">linluwi</i> (jaringan), <i lang="tok">isipin</i> (merenung), <i lang="tok">nimisin</i> (kata baru atau kata lelucon). Pelajaran terakhir menjelaskan perbedaan antara <i lang="tok">pu</i> dan <i lang="tok">ku</i>, jadi kamu selalu tahu sedang berdiri di ruangan mana.</p>
+        </div>
+        <div class="qa">
+          <p class="q">Apakah aku perlu bisa bahasa Inggris untuk memakainya?</p>
+          <p class="a">Tidak. Kartu, pelajaran, dan antarmukanya tersedia dalam bahasa Indonesia, Portugis, Inggris, Jerman, Spanyol, Rusia, Arab, Jepang, dan Tionghoa Sederhana. Setiap kartu dari 500 kartu membawa terjemahan, terjemahan contoh, dan catatannya dalam kesembilan bahasa, dan ke-13 pelajarannya ada dalam semuanya.</p>
+        </div>
+        <div class="qa">
+          <p class="q">Di mana tata bahasanya masuk?</p>
+          <p class="a">Di pintunya. Ada 13 pelajaran dan masing-masing muncul tepat pada kartu tempat partikelnya pertama kali hadir — <i lang="tok">li</i> datang bersama <i lang="tok">jan</i>, <i lang="tok">pi</i> bersama <i lang="tok">pi</i>, <i lang="tok">la</i> bersama <i lang="tok">ken la</i>. Delapan di antaranya ada di tingkat 1. Kamu juga bisa membaca semuanya lebih dulu di <a href="lessons.id.html?lang=Toki%20Pona">halaman pelajaran</a>.</p>
+        </div>
+        <div class="qa">
+          <p class="q">Bisakah aku mendengarnya?</p>
+          <p class="a">Bisa — lewat teks-ke-suara. Toki Pona punya empat belas bunyi, dan paketnya mengucapkannya dengan suara asli Esperanto milik FlashBoss, yang kumpulan fonemnya mencakup keempat belasnya dengan tepat, dengan tekanan pada suku kata kedua dari belakang seperti yang diharapkan bahasa ini.</p>
+        </div>
+        <div class="qa">
+          <p class="q">Apakah aku harus menyelesaikan paket lain dulu?</p>
+          <p class="a">Tidak. Toki Pona tidak punya prasyarat. Ini kursus yang berdiri sendiri, dan cukup kecil untuk berdampingan dengan apa pun yang sedang kamu pelajari tanpa memenuhi seluruh ruangan.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final wrap reveal">
+    <h2>Bawa pulang seluruh bahasanya</h2>
+    <p>Toki Pona termasuk dalam game dasar. Tidak ada yang perlu dibeli, tidak ada yang perlu dibuka.</p>
+    <a class="btn hot" href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-toki-pona&l=indonesian">Dapatkan FlashBoss di Steam →</a>
+  </section>
+
+</main>
+
+<footer>
+  <p class="epi" lang="tok">“jan sona li sona e ni: ona li sona ala e ale.”<span class="tr" lang="en">Orang bijak tahu ini: dia tidak tahu segalanya.</span></p>
+  <span class="footer-links">
+    <a href="home.id.html">beranda</a>
+    <span class="div">·</span>
+    <a href="manual/">panduan bermain (beta)</a>
+    <span class="div">·</span>
+    <a href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-toki-pona&l=indonesian">steam</a>
+  </span>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e);});
+})();
+document.querySelectorAll('.card').forEach(function(c){c.addEventListener('click',function(){c.classList.toggle('flipped');});});
+(function(){
+  var root=document.documentElement,ticking=false;
+  function update(){var max=document.body.scrollHeight-window.innerHeight;var p=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;root.style.setProperty('--mood',(p*p*(3-2*p)).toFixed(3));ticking=false;}
+  window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(update);ticking=true;}},{passive:true});update();
+})();
+// hero banner: if the image isn't in place yet, fall back to the flat hero ground
+(function(){
+  var img=document.querySelector('.hero-bg'); if(!img) return;
+  img.addEventListener('error', function(){ img.style.display='none'; });
+  if(img.complete && img.naturalWidth===0) img.style.display='none';
+})();
+</script>
+<script>
+// language dropdown: button toggles the menu; click-away / Esc closes it
+(function(){
+  var sw=document.querySelector('.lang-switch'); if(!sw) return;
+  var btn=sw.querySelector('.lang-toggle'), menu=sw.querySelector('.lang-menu');
+  function close(){ menu.hidden=true; btn.setAttribute('aria-expanded','false'); }
+  btn.addEventListener('click', function(e){ e.stopPropagation(); var willOpen=menu.hidden; menu.hidden=!willOpen; btn.setAttribute('aria-expanded', String(willOpen)); });
+  document.addEventListener('click', function(e){ if(!sw.contains(e.target)) close(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
+</body>
+</html>

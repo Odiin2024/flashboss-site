@@ -1,0 +1,758 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aprenda latim: um curso de leitura com lutas contra chefes | FlashBoss</title>
+<meta name="description" content="Aprenda latim lendo: um curso de 2.000 palavras em flashcards com repetição espaçada, cujas frases de exemplo terminam em César, Cícero e Lívio de verdade.">
+<link rel="canonical" href="https://odiin2024.github.io/flashboss-site/latin.pt.html">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<!-- The Latin course page. Promoted 2026-09-19: Latin Core (Steam 5063240) and
+     Latin Pareto (5063250) are both on sale, so by site rule the page carries no
+     release date at all — dates are for things not yet out.
+     Counted from knight/flashcard_sets/Latin on 2026-09-19, not from copy:
+     Core 1,000 cards / 40 clusters / 26 lessons, Pareto 1,000 / 40 / 18 —
+     80 clusters, 2,000 cards, 44 reference lessons, ten tiers.
+     Card text carries de/es/ja/ru/zh (five, verified by reading the cluster
+     JSON keys: Translation_*, ExampleTranslation_*, Notes_*) plus the _gb
+     British layer. An earlier draft of this page said three; it was wrong.
+     STORE NAME: Steam sells the second pack as "Latin Pareto", with no 1 —
+     there is no Latin Pareto 2, the course forks instead. The page follows the
+     store so a reader can find it.
+     English only for now: when the siblings ship, the hreflang block, the
+     switcher <ul> and lang-redirect.js AVAIL gain them together. -->
+<link rel="alternate" hreflang="en" href="https://odiin2024.github.io/flashboss-site/latin.html">
+<link rel="alternate" hreflang="de" href="https://odiin2024.github.io/flashboss-site/latin.de.html">
+<link rel="alternate" hreflang="es" href="https://odiin2024.github.io/flashboss-site/latin.es.html">
+<link rel="alternate" hreflang="ja" href="https://odiin2024.github.io/flashboss-site/latin.ja.html">
+<link rel="alternate" hreflang="zh" href="https://odiin2024.github.io/flashboss-site/latin.zh.html">
+<link rel="alternate" hreflang="ru" href="https://odiin2024.github.io/flashboss-site/latin.ru.html">
+<link rel="alternate" hreflang="pt" href="https://odiin2024.github.io/flashboss-site/latin.pt.html">
+<link rel="alternate" hreflang="id" href="https://odiin2024.github.io/flashboss-site/latin.id.html">
+<link rel="alternate" hreflang="x-default" href="https://odiin2024.github.io/flashboss-site/latin.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   FlashBoss — Latin page
+   Aesthetic: phosphor terminal. The through-line is the pack's own
+   arc, LAPIS -> LVCERNA: stone to lamplight. The page opens cold and
+   lapidary — the alphabet, the drill, sentences built for you — and
+   warms as you scroll until it is a lamp over a real page of Cicero.
+   ONE smooth ramp, no hard turn. Same mechanism as french.html.
+
+   TUNE THESE FIRST:
+   background.png   -> hero banner image (site default; no Latin art yet).
+   ============================================================ */
+:root{
+  --mono:'JetBrains Mono', ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace;
+
+  /* STONE palette (top — cold, cut, inscriptional) */
+  --s-bg:#100d08;
+  --s-ink:#ecdcb6;
+  --s-dim:#b3a075;
+  --s-accent:#83b6dd;   /* marble silver — the chisel, not the pen */
+
+  /* LAMP palette (bottom — warm, close, the flame over the roll) */
+  --l-bg:#171421;
+  --l-ink:#ecdcb6;
+  --l-dim:#b3a075;
+  --l-accent:#e0a93f;   /* lamp amber — Latin gone readable */
+
+  /* mood: 0 = stone, 1 = lamp. Driven by scroll. ONE smooth ramp. */
+  --mood:0;
+
+  --line:color-mix(in oklab, #3a3120, #3a3120 calc(var(--mood) * 100%));
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0; font-family:var(--mono);
+  background:#100d08;
+  background:color-mix(in oklab, var(--s-bg), var(--l-bg) calc(var(--mood)*100%));
+  color:color-mix(in oklab, var(--s-ink), var(--l-ink) calc(var(--mood)*100%));
+  line-height:1.6; -webkit-font-smoothing:antialiased;
+  transition:background 120ms linear, color 120ms linear; overflow-x:hidden;
+}
+.overlay{position:fixed; inset:0; pointer-events:none; z-index:9999;
+  background:repeating-linear-gradient(to bottom,rgba(0,0,0,0) 0 2px,rgba(0,0,0,.045) 3px,rgba(0,0,0,0) 4px); mix-blend-mode:multiply;}
+.vignette{position:fixed; inset:0; pointer-events:none; z-index:9998;
+  background:radial-gradient(120% 90% at 50% 35%, transparent 55%, rgba(0,0,0,.5) 100%);}
+.wrap{max-width:880px; margin:0 auto; padding:0 24px;}
+
+nav{display:flex; align-items:center; padding:18px 24px; font-size:13px; letter-spacing:.04em; border-bottom:1px solid var(--line);}
+nav .brand{font-weight:500; letter-spacing:.1em; color:var(--s-dim); margin-right:auto;}
+nav .brand a, nav .brand .sep{color:var(--s-dim); text-decoration:none;}
+nav .brand a:hover{color:var(--s-ink);}
+nav .brand .here{font-weight:800; color:var(--s-ink);}
+nav .brand .logo{font-weight:800; letter-spacing:.18em; color:var(--s-ink);}
+nav .brand .logo:hover{color:var(--s-accent);}
+nav .brand .pipe{color:var(--s-dim); margin:0 11px;}
+.nav-mobile{display:none;}
+.nav-mobile a{color:inherit; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:.08em; opacity:.85;}
+.nav-mobile a:hover{opacity:1; color:var(--s-accent);}
+@media(max-width:640px){ nav .brand, nav .links{display:none;} .nav-mobile{display:flex; flex:1; justify-content:space-between; align-items:center;} .nav-mobile .r{display:flex; gap:18px;} }
+nav .links a{color:inherit; text-decoration:none; opacity:.7; margin-left:22px;}
+nav .links a:hover{opacity:1; text-decoration:underline; text-underline-offset:4px;}
+nav .links a.steam{font-weight:800; opacity:1; color:var(--s-ink);}
+nav .lang-switch{position:relative; margin-left:22px;}
+nav .lang-toggle{display:inline-flex; align-items:center; gap:5px; font-family:var(--mono); font-size:12px; font-weight:700; letter-spacing:.1em; color:var(--s-ink); background:var(--s-bg); border:1px solid var(--s-dim); padding:5px 8px; line-height:1; cursor:pointer;}
+nav .lang-toggle:hover, nav .lang-toggle[aria-expanded="true"]{background:var(--s-ink); color:var(--s-bg);}
+nav .lang-caret{font-size:8px; line-height:1; transition:transform .15s ease;}
+nav .lang-toggle[aria-expanded="true"] .lang-caret{transform:rotate(180deg);}
+nav .lang-menu{position:absolute; top:calc(100% + 5px); right:0; margin:0; padding:4px; list-style:none; background:var(--s-bg); border:1px solid var(--s-dim); min-width:120px; z-index:50;}
+nav .lang-menu[hidden]{display:none;}
+nav .lang-menu li{margin:0; padding-left:0; position:static;}
+nav .lang-menu li::before{content:none;}
+nav .lang-menu a{display:block; font-family:var(--mono); font-size:12px; letter-spacing:.06em; color:var(--s-ink); text-decoration:none; padding:7px 10px; white-space:nowrap; opacity:1; margin:0;}
+nav .lang-menu a:hover{background:var(--s-ink); color:var(--s-bg); text-decoration:none;}
+nav .lang-menu a[aria-current="true"]{color:var(--s-accent);}
+nav .lang-menu a[aria-current="true"]:hover{color:var(--s-bg);}
+
+.reveal{opacity:0; transform:translateY(14px); transition:opacity .7s ease, transform .7s ease;}
+.reveal.in{opacity:1; transform:none;}
+
+/* HERO — image band. The <img> carries the alt text; the gradient
+   sits over it so the type stays legible whatever the art is. */
+.hero{position:relative; padding:84px 0 36px; overflow:hidden; background:#100d08;}
+.hero .hero-img{position:absolute; inset:0; z-index:0; width:100%; height:100%; object-fit:cover; object-position:center 30%;}
+.hero::after{content:""; position:absolute; inset:0; z-index:1;
+  background:linear-gradient(180deg, rgba(13,17,22,.60) 0%, rgba(13,17,22,.84) 55%, #100d08 100%);}
+.hero .wrap{position:relative; z-index:2;}
+.kicker{font-size:12px; letter-spacing:.32em; text-transform:uppercase; color:var(--s-dim); opacity:.9; margin-bottom:26px;}
+.kicker b{color:var(--s-accent); font-weight:700;}.hero h1, .hero .h1{font-size:clamp(44px,11vw,104px); line-height:.92; margin:0; font-weight:800; letter-spacing:-.01em;}
+.cursor{display:inline-block; width:.6em; height:1em; vertical-align:-.08em; background:color-mix(in oklab, var(--s-accent), transparent 30%); margin-left:.12em; animation:blink 1.05s steps(1) infinite;}
+@keyframes blink{50%{opacity:0;}}
+.hero .tagline{font-size:clamp(17px,2.7vw,23px); max-width:44ch; margin:30px 0 0; color:var(--s-ink); font-weight:500;}
+.hero .sig{font-size:13px; letter-spacing:.24em; text-transform:uppercase; color:var(--s-accent); margin:14px 0 0; opacity:.9;}
+.hero .lede{font-size:clamp(15px,2.2vw,18px); max-width:50ch; margin:24px 0 0; color:var(--s-dim);}
+.hero .lede b{color:var(--s-ink); font-weight:700;}
+.btn{display:inline-block; font-family:var(--mono); font-size:14px; font-weight:700; letter-spacing:.08em; color:#100d08; background:color-mix(in oklab, var(--s-accent), transparent 22%);
+  padding:14px 26px; text-decoration:none; border:0; box-shadow:6px 6px 0 color-mix(in oklab, var(--s-accent), #000 62%); transition:transform .12s ease, box-shadow .12s ease;}
+.btn:hover{transform:translate(-2px,-2px); box-shadow:8px 8px 0 color-mix(in oklab, var(--s-accent), #000 62%);}
+.btn:active{transform:translate(3px,3px); box-shadow:2px 2px 0 color-mix(in oklab, var(--s-accent), #000 62%);}
+.btn.hot{color:#171421; background:var(--l-accent); box-shadow:6px 6px 0 color-mix(in oklab, var(--l-accent), #000 60%);}
+.btn.hot:hover{box-shadow:8px 8px 0 color-mix(in oklab, var(--l-accent), #000 60%);}
+.hero .actions{display:grid; grid-template-columns:repeat(3,1fr); gap:9px; margin-top:40px; max-width:520px;}
+.hero .actions .btn{margin-top:0; width:100%; padding:13px 6px; text-align:center; font-size:clamp(11px,3.2vw,14px); letter-spacing:.01em; white-space:nowrap;}
+
+section{padding:64px 0;}
+section.wrap{padding-top:64px; padding-bottom:64px;}  /* .wrap's padding:0 24px outranks section{}; without this every wrapped section lost its spacing and the frame tags sat on the text above */
+.hero + section{padding-top:48px;}
+.frame{border:1px solid var(--line); position:relative; padding:34px 30px 32px;}
+.frame > .tag{position:absolute; top:-12px; left:22px;
+  background:color-mix(in oklab, var(--s-bg), var(--l-bg) calc(var(--mood)*100%));
+  padding:4px 12px; line-height:1; font-size:11px; letter-spacing:.3em; text-transform:uppercase;
+  color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+h2{font-size:clamp(26px,5vw,40px); margin:0 0 8px; font-weight:800; letter-spacing:-.01em;}
+.sub{color:var(--s-dim); font-size:14px; letter-spacing:.04em; margin:0 0 26px;}
+.sub.la{font-style:italic; font-size:16px; opacity:.92;}
+.sub a{color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%)); text-decoration:none; border-bottom:1px solid currentColor;}
+p.body{font-size:16px; max-width:62ch; margin:0 0 18px; color:color-mix(in oklab, var(--s-ink), var(--l-ink) calc(var(--mood)*100%));}
+p.body b{color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+.la{font-style:italic; opacity:.96;}
+
+/* the two five-tier runs — Core cold, Pareto warming */
+.run{border:1px solid var(--line); display:grid; grid-template-columns:repeat(5,1fr); overflow:hidden; margin-bottom:18px;}
+.run .step{padding:22px 16px; border-right:1px solid var(--line); position:relative;}
+.run .step:last-child{border-right:0;}
+.run.core .step:nth-child(1){background:color-mix(in oklab, transparent, var(--s-accent) 5%);}
+.run.core .step:nth-child(2){background:color-mix(in oklab, transparent, var(--s-accent) 7%);}
+.run.core .step:nth-child(3){background:color-mix(in oklab, transparent, var(--s-accent) 9%);}
+.run.core .step:nth-child(4){background:color-mix(in oklab, transparent, var(--s-accent) 11%);}
+.run.core .step:nth-child(5){background:color-mix(in oklab, transparent, var(--s-accent) 13%);}
+.run.par .step:nth-child(1){background:color-mix(in oklab, transparent, var(--l-accent) 7%);}
+.run.par .step:nth-child(2){background:color-mix(in oklab, transparent, var(--l-accent) 10%);}
+.run.par .step:nth-child(3){background:color-mix(in oklab, transparent, var(--l-accent) 13%);}
+.run.par .step:nth-child(4){background:color-mix(in oklab, transparent, var(--l-accent) 16%);}
+.run.par .step:nth-child(5){background:color-mix(in oklab, transparent, var(--l-accent) 19%);}
+.run .t{font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%)); margin-bottom:10px; font-weight:700;}
+.run .step p{font-size:12.5px; margin:0; color:color-mix(in oklab, var(--s-dim), var(--l-dim) calc(var(--mood)*100%));}
+.runlabel{font-size:11px; letter-spacing:.24em; text-transform:uppercase; margin:0 0 10px; color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+@media(max-width:640px){.run{grid-template-columns:1fr;} .run .step{border-right:0; border-bottom:1px solid var(--line);} .run .step:last-child{border-bottom:0;}}
+
+/* tier & cluster ledger — straight off the pack manifest */
+.tiers{border:1px solid var(--line); margin-bottom:20px;}
+.tierrow{display:grid; grid-template-columns:max-content 1fr max-content; gap:0 22px; align-items:baseline; padding:18px 20px; border-bottom:1px solid var(--line);}
+.tierrow:last-child{border-bottom:0;}
+.tierrow .tno{font-size:12px; font-weight:800; letter-spacing:.16em; text-transform:uppercase; white-space:nowrap;
+  color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+.tierrow .tcl{font-size:13px; color:color-mix(in oklab, var(--s-ink), var(--l-ink) calc(var(--mood)*100%));}
+.tierrow .tct{font-size:11.5px; letter-spacing:.04em; white-space:nowrap; color:color-mix(in oklab, var(--s-dim), var(--l-dim) calc(var(--mood)*100%));}
+.tierfoot{display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; font-size:12px; letter-spacing:.06em; text-transform:uppercase; margin:0 0 26px; color:color-mix(in oklab, var(--s-dim), var(--l-dim) calc(var(--mood)*100%));}
+.tierfoot b{color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+@media(max-width:640px){.tierrow{grid-template-columns:1fr; gap:8px 0;}}
+
+/* sentence ladder — ten rungs, T1 to T10 */
+.ladder{list-style:none; margin:0; padding:0; counter-reset:tier;}
+.ladder li{counter-increment:tier; border-left:2px solid var(--line); padding:16px 0 16px 30px; margin-left:10px; position:relative;}
+.ladder li::before{content:"T" counter(tier); position:absolute; left:-17px; top:17px;
+  background:color-mix(in oklab, var(--s-bg), var(--l-bg) calc(var(--mood)*100%)); font-size:11px; font-weight:700; letter-spacing:.05em; padding:2px 0;
+  color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+.ladder .tgt{font-weight:500; display:block;}
+.ladder li:nth-child(1) .tgt{font-size:15px;} .ladder li:nth-child(2) .tgt{font-size:15.4px;}
+.ladder li:nth-child(3) .tgt{font-size:15.8px;} .ladder li:nth-child(4) .tgt{font-size:16.2px;}
+.ladder li:nth-child(5) .tgt{font-size:16.6px;} .ladder li:nth-child(6) .tgt{font-size:17px;}
+.ladder li:nth-child(7) .tgt{font-size:17.4px;} .ladder li:nth-child(8) .tgt{font-size:17.8px;}
+.ladder li:nth-child(9) .tgt{font-size:18.2px;} .ladder li:nth-child(10) .tgt{font-size:18.6px; font-weight:700;}
+.ladder .en{display:block; color:color-mix(in oklab, var(--s-dim), var(--l-dim) calc(var(--mood)*100%)); font-size:13px; margin-top:6px;}
+.ladder .cite{display:inline-block; font-style:normal; font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; margin-top:8px; padding:2px 7px; border:1px solid var(--line);
+  color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+.ladder .cite.made{opacity:.55; border-style:dashed;}
+
+/* source arc */
+.arc{border:1px solid var(--line);}
+.arcrow{display:grid; grid-template-columns:max-content 1fr max-content; gap:0 22px; align-items:baseline; padding:15px 20px; border-bottom:1px solid var(--line);}
+.arcrow:last-child{border-bottom:0;}
+.arcrow .an{font-size:12px; font-weight:800; letter-spacing:.14em; text-transform:uppercase; white-space:nowrap;
+  color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+.arcrow .aw{font-size:13px; color:color-mix(in oklab, var(--s-ink), var(--l-ink) calc(var(--mood)*100%));}
+.arcrow .ac{font-size:11.5px; white-space:nowrap; color:color-mix(in oklab, var(--s-dim), var(--l-dim) calc(var(--mood)*100%));}
+@media(max-width:640px){.arcrow{grid-template-columns:1fr; gap:6px 0;}}
+
+/* cards */
+.cards{display:grid; grid-template-columns:repeat(3,1fr); gap:16px;}
+@media(max-width:640px){.cards{grid-template-columns:1fr;}}
+.card{border:1px solid var(--line); padding:20px 18px; cursor:pointer; background:rgba(255,255,255,.015); transition:border-color .15s ease; min-height:160px;}
+.card:hover{border-color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+.card .art{font-size:12px; letter-spacing:.14em; font-weight:700; color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+.card .word{font-size:24px; font-weight:800; margin:2px 0 12px;}
+.card .ex{font-size:13px; color:var(--s-dim); font-style:italic;}
+.card .trans{font-size:12.5px; color:var(--s-dim); margin-top:10px; max-height:0; overflow:hidden; opacity:0; transition:max-height .3s ease, opacity .3s ease;}
+.card.flipped .trans{max-height:340px; opacity:1;}
+.card .trans .nb{display:block; margin-top:8px; white-space:pre-line; font-size:12px; opacity:.9;}
+.card .hint{font-size:10px; letter-spacing:.2em; text-transform:uppercase; opacity:.45; margin-top:12px;}
+
+/* macron minimal pairs */
+.pairs{display:grid; grid-template-columns:repeat(2,1fr); gap:16px; margin-top:24px;}
+@media(max-width:560px){.pairs{grid-template-columns:1fr;}}
+.pr{border:1px dashed var(--line); padding:18px; text-align:center;}
+.pr .big{font-size:26px; font-weight:800; letter-spacing:.01em;}
+.pr .big .mk{color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+.pr .from{font-size:11.5px; letter-spacing:.1em; text-transform:uppercase; opacity:.6; margin-bottom:8px;}
+.pr .gloss{font-size:12.5px; margin-top:8px; color:color-mix(in oklab, var(--s-dim), var(--l-dim) calc(var(--mood)*100%));}
+.pair-note{font-size:13px; margin:16px 0 0; color:color-mix(in oklab, var(--s-dim), var(--l-dim) calc(var(--mood)*100%)); max-width:62ch;}
+
+/* lessons list */
+.lessons{list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(2,1fr); gap:0 26px;}
+@media(max-width:640px){.lessons{grid-template-columns:1fr;}}
+.lessons li{border-top:1px solid var(--line); padding:13px 0; font-size:13.5px;}
+.lessons li .no{font-size:11px; font-weight:700; letter-spacing:.12em; margin-right:10px;
+  color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+.lessons li span.d{display:block; font-size:12.5px; margin-top:3px; color:color-mix(in oklab, var(--s-dim), var(--l-dim) calc(var(--mood)*100%));}
+
+/* packs */
+.packs{display:grid; grid-template-columns:repeat(2,1fr); gap:0; border:1px solid var(--line);}
+@media(max-width:640px){.packs{grid-template-columns:1fr;}}
+.pack{padding:24px 20px; border-right:1px solid var(--line);}
+.pack:last-child{border-right:0;}
+.pack .n{font-size:18px; font-weight:800;}
+.pack .lvl{font-size:12px; letter-spacing:.06em; color:var(--s-dim); margin:4px 0 12px;}
+.pack p{font-size:13px; color:var(--s-dim); margin:0;}
+.pack .soon{display:inline-block; font-size:10px; letter-spacing:.2em; text-transform:uppercase; margin-top:12px; padding:3px 8px; border:1px solid var(--line);
+  color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+a.pack{text-decoration:none; color:inherit; display:block; transition:background .15s ease, border-color .15s ease;}
+a.pack:hover{background:rgba(224,169,63,.07); border-color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+@media(max-width:640px){.pack{border-right:0; border-bottom:1px solid var(--line);} .pack:last-child{border-bottom:0;}}
+
+/* the fork — the third thousand */
+.fork{display:grid; grid-template-columns:repeat(2,1fr); gap:16px; margin-top:22px;}
+@media(max-width:640px){.fork{grid-template-columns:1fr;}}
+.path{border:1px solid var(--line); padding:22px 20px; opacity:.8;}
+.path .pn{font-size:17px; font-weight:800;}
+.path .pl{font-size:11.5px; letter-spacing:.1em; text-transform:uppercase; margin:5px 0 12px; color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+.path p{font-size:13px; margin:0; color:color-mix(in oklab, var(--s-dim), var(--l-dim) calc(var(--mood)*100%));}
+.path .tbd{display:inline-block; font-size:10px; letter-spacing:.2em; text-transform:uppercase; margin-top:14px; padding:3px 8px; border:1px dashed var(--line); opacity:.75;}
+
+.method dl{display:grid; grid-template-columns:max-content 1fr; gap:14px 22px; margin:0;}
+.method dt{font-weight:700; color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%)); white-space:nowrap;}
+@media (max-width:560px){.method dt{white-space:normal;}}  /* a long term (Интервальное повторение по Фибоначчи) pushed the phone page sideways */
+.method .frame > .tag{color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+.method dd{margin:0; font-size:14.5px; color:var(--s-dim);}
+@media(max-width:560px){.method dl{grid-template-columns:1fr; gap:4px 0;} .method dd{margin-bottom:14px;}}
+
+/* FAQ */
+.faq details{border-top:1px solid var(--line);}
+.faq details:last-of-type{border-bottom:1px solid var(--line);}
+.faq summary{list-style:none; cursor:pointer; padding:16px 30px 16px 0; font-size:15px; font-weight:700; position:relative;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+"; position:absolute; right:4px; top:14px; font-size:18px; font-weight:400;
+  color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+.faq details[open] summary::after{content:"\2212";}
+.faq summary:hover{color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%));}
+.faq .a{font-size:14px; margin:0 0 20px; max-width:64ch; color:color-mix(in oklab, var(--s-dim), var(--l-dim) calc(var(--mood)*100%));}
+.faq .a a{color:color-mix(in oklab, var(--s-accent), var(--l-accent) calc(var(--mood)*100%)); text-decoration:none; border-bottom:1px solid currentColor;}
+
+.final{text-align:center; padding:90px 0 100px;}
+.final h2{font-size:clamp(28px,6vw,52px);}
+.final p{color:var(--l-dim); max-width:48ch; margin:14px auto 0; font-size:15px;}
+.final .dates{margin-top:26px; font-size:13px; line-height:2; letter-spacing:.1em; text-transform:uppercase; color:var(--l-accent);}
+.final .also{margin-top:22px; font-size:13px;}
+.final .also a{color:var(--l-dim); text-decoration:none; border-bottom:1px solid currentColor;}
+.final .also a:hover{color:var(--l-ink);}
+
+footer{border-top:1px solid var(--line); padding:28px 24px; font-size:12px; color:var(--l-dim); text-align:center; letter-spacing:.04em;}
+footer .epi{font-style:italic; opacity:.78; max-width:54ch; margin:0 auto 12px; line-height:1.7;}
+footer .epi .tr{font-style:normal; opacity:.85; display:block; margin-top:8px; font-size:11.5px;}
+footer .epi-cite{font-style:normal; font-size:11px; letter-spacing:.12em; text-transform:uppercase; opacity:.75; display:inline-block; margin-top:8px;}
+footer .footer-links{display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap; margin-top:14px;}
+footer .footer-links a{color:inherit; text-decoration:none; opacity:.75; letter-spacing:.04em;}
+footer .footer-links a:hover{opacity:1; text-decoration:underline; text-underline-offset:4px;}
+footer .footer-links .div{opacity:.4;}
+
+/* bundle line in the closing call to action — one Steam bundle per course */
+.bundleline{font-size:14.5px; max-width:56ch; margin:0 auto 22px; opacity:.95;}
+.bundleline b{font-weight:800;}
+:where(a){color:inherit; text-decoration-color:currentColor;}  /* unstyled links inherit the text colour instead of browser blue (~2:1 on this background); zero specificity, so any page rule wins */
+</style>
+<!-- LEARNH1:start -->
+<style>
+.hero h1.learn{font-size:13px; line-height:1.45; letter-spacing:.22em; text-transform:uppercase; font-weight:700; margin:0 0 14px; opacity:.85;}
+.hero h1.learn::before,.hero h1.learn::after{content:none;}
+</style>
+<!-- LEARNH1:end -->
+<!-- FBNAV:start (scripts/stamp_nav.py — edit there, not here) -->
+<style>
+nav.fbnav{display:flex; align-items:center; gap:10px 22px; flex-wrap:wrap;}
+nav.fbnav .fb-logo{color:inherit; text-decoration:none; font-weight:800; letter-spacing:.18em;}
+nav.fbnav .fb-crumbs{display:flex; align-items:baseline; flex-wrap:wrap; gap:0; font-size:13px; letter-spacing:.04em;}
+nav.fbnav .fb-crumbs a:not(.fb-logo){color:inherit; text-decoration:none; opacity:.72;}
+nav.fbnav .fb-crumbs a:not(.fb-logo):hover{opacity:1;}
+nav.fbnav .fb-pipe{opacity:.4; margin:0 10px;}
+nav.fbnav .fb-sep{opacity:.45; margin:0 .5em;}
+nav.fbnav .fb-here{opacity:1;}
+nav.fbnav .fb-links{display:flex; align-items:center; gap:8px 20px; flex-wrap:wrap; margin-left:auto;}
+nav.fbnav .fb-links a{color:inherit; text-decoration:none; opacity:.72; font-size:13px; letter-spacing:.04em; white-space:nowrap;}
+nav.fbnav .fb-links a:hover{opacity:1;}
+nav.fbnav .fb-links a[aria-current]{opacity:1; text-decoration:underline; text-underline-offset:5px;}
+nav.fbnav a.fb-steam{opacity:1; text-decoration:none; font-size:13px; letter-spacing:.04em; color:#100d08; background:#e0a93f; padding:4px 11px; border-radius:3px; font-weight:700;}
+nav.fbnav a.fb-steam:hover{background:#ecbd5c;}
+nav.fbnav .fb-steam-m{display:none;}
+nav.fbnav .lang-switch{margin-left:0;}
+@media (max-width:700px){
+  nav.fbnav .fb-links{order:3; width:100%; margin-left:0; gap:6px 16px;}
+  nav.fbnav .fb-links .fb-steam{display:none;}
+  nav.fbnav .fb-crumbs .fb-pipe, nav.fbnav .fb-crumbs a:not(.fb-logo), nav.fbnav .fb-crumbs .fb-sep, nav.fbnav .fb-crumbs .fb-here{display:none;}
+  nav.fbnav .fb-steam-m{display:inline-block; margin-left:auto;}
+}
+</style>
+<!-- FBNAV:end -->
+</head>
+<body>
+<div class="overlay"></div>
+<div class="vignette"></div>
+
+<nav class="fbnav">
+  <span class="fb-crumbs"><a class="fb-logo" href="index.pt.html">FLASHBOSS</a><span class="fb-pipe">|</span><a href="home.pt.html">início</a><span class="fb-sep"> · </span><a href="packs.pt.html">pacotes</a><span class="fb-sep"> · </span><span class="fb-here">Latim</span></span>
+  <span class="fb-links">
+    <a href="home.pt.html">início</a>
+    <a href="packs.pt.html" aria-current="page">pacotes</a>
+    <a href="wordlists.pt.html">listas de palavras</a>
+    <a href="lessons.pt.html">lições</a>
+    <a href="manual/">manual</a>
+    <a class="fb-extra" href="resources.pt.html">recursos</a>
+    <a class="fb-steam" href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-latin&l=brazilian" target="_blank" rel="noopener">steam</a>
+  </span>
+  <a class="fb-steam fb-steam-m" href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-latin&l=brazilian" target="_blank" rel="noopener">steam</a>
+  <div class="lang-switch">
+    <button class="lang-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Escolher idioma">PT<span class="lang-caret">▾</span></button>
+    <ul class="lang-menu" hidden>
+      <li><a href="latin.html">English</a></li>
+      <li><a href="latin.de.html">Deutsch</a></li>
+      <li><a href="latin.es.html">Español</a></li>
+      <li><a href="latin.ja.html">日本語</a></li>
+      <li><a href="latin.zh.html">简体中文</a></li>
+      <li><a href="latin.ru.html">Русский</a></li>
+      <li><a href="latin.pt.html" aria-current="true">Português</a></li>
+      <li><a href="latin.id.html">Bahasa Indonesia</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <header class="hero">
+    <!-- background.png is the default hero for a language with no art of its
+         own (German/Spanish/Italian/Esperanto each have one). The onerror keeps
+         the hero on flat ink if the image ever goes missing. -->
+    <img class="hero-img" src="background.webp" alt="FlashBoss — a escola ao luar que abre todos os cursos do FlashBoss" loading="eager" decoding="async" onerror="this.style.display='none'">
+    <div class="wrap">
+      <p class="kicker reveal">Dois pacotes · <b>2.000 palavras</b> · dez níveis · 44 lições · já disponível na Steam</p>
+      <h1 class="learn reveal">Aprenda latim com o FlashBoss</h1>
+      <p class="h1 reveal" aria-hidden="true">Latīna<span class="cursor"></span></p>
+      <p class="tagline reveal">Leia latim de verdade, direto na fonte.</p>
+      <p class="sig reveal">Ouça · Leia · Repita · Avalie · Lute</p>
+      <p class="lede reveal">Duas mil palavras, dez níveis, uma habilidade. As frases começam construídas para você e terminam como <b>César, Cícero, Salústio, Nepos e Lívio de fato as escreveram</b> — nada cortado além da extensão, nada inventado.</p>
+      <div class="actions reveal">
+        <a class="btn" href="wordlists.pt.html?lang=Latin&amp;set=Core">Listas de palavras</a>
+        <a class="btn" href="lessons.pt.html?lang=Latin">Lições</a>
+        <a class="btn" href="https://flashboss-demo.pages.dev/">Jogar a demo</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- THE ARGUMENT -->
+  <section class="wrap">
+    <div class="frame">
+      <span class="tag">O desenho do curso de latim</span>
+      <h2>Uma habilidade: ler</h2>
+      <p class="sub la">Legendō discitur — aprende-se lendo.</p>
+      <p class="body">Nada aqui pede que você componha latim próprio. O curso inteiro é feito para que você olhe para uma linha impressa e saiba o que ela diz — e chega lá pondo você diante de frases desde o primeiro nível, sem fazer você esperar a gramática acabar.</p>
+      <p class="body">A ordem é o argumento. Dois mil lemas estão dispostos em dez níveis, cada nível com oito grupos de vinte e cinco cartões, e a gramática chega uma lição por vez, no cartão exato que precisa dela primeiro. Nenhuma frase de exemplo usa gramática que você ainda não viu. No nível 10 a escada já não tem nada a ensinar e você está lendo Cícero sem adaptação — com <b>17.007 palavras de latim lidas em contexto</b> pelo caminho.</p>
+
+      <p class="runlabel">Latin Core — níveis 1 a 5</p>
+      <div class="run core reveal">
+        <div class="step"><div class="t">Nível 1</div><p>O alfabeto como Roma o pronunciava, as palavras que apontam, os conectivos, as forças motrizes, os primeiros substantivos do senado e da espada.</p></div>
+        <div class="step"><div class="t">Nível 2</div><p>O acusativo, o presente, o imperativo. A lida diária, o fórum, o corpo, contar e avaliar.</p></div>
+        <div class="step"><div class="t">Nível 3</div><p>Genitivo e dativo, o plural completo, mais duas conjugações, o imperfeito. A estrada, a casa, a roda do ano.</p></div>
+        <div class="step"><div class="t">Nível 4</div><p>O ablativo, a terceira declinação, preposições e casos — e o primeiro César de verdade, levemente adaptado.</p></div>
+        <div class="step"><div class="t">Nível 5</div><p>O perfeito e sua família, as partes principais, as orações relativas. César agora está em 86 dos 200 cartões, e sem adaptação em 26 deles.</p></div>
+      </div>
+
+      <p class="runlabel">Latin Pareto — níveis 6 a 10</p>
+      <div class="run par reveal">
+        <div class="step"><div class="t">Nível 6</div><p>Os particípios, todos os três, e a voz passiva. César continua, e Nepos ganha seu espaço.</p></div>
+        <div class="step"><div class="t">Nível 7</div><p>O ablativo absoluto, a passiva completa, os depoentes. As cartas de Cícero abrem o registro informal.</p></div>
+        <div class="step"><div class="t">Nível 8</div><p>A família do infinitivo e o discurso indireto. Chega Salústio; 192 dos 200 cartões agora estão sem adaptação.</p></div>
+        <div class="step"><div class="t">Nível 9</div><p>O subjuntivo, as orações com cum, finalidade e consequência, interrogativas indiretas. Lívio entra na lista.</p></div>
+        <div class="step"><div class="t">Nível 10</div><p>Gerúndio e gerundivo, e como ler uma citação. Os discursos e a filosofia de Cícero fecham o tronco.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SENTENCE LADDER -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Veja como cresce</span>
+      <h2>De feito para você a escrito por Cícero</h2>
+      <p class="sub">A frase de exemplo de um cartão de cada um dos dez níveis, em ordem. Nada abaixo é paráfrase: a partir do nível 4 as citações são reais, e as que não trazem marca são palavras do próprio autor.</p>
+      <ol class="ladder">
+        <li class="reveal"><span class="tgt la">Ut vides, Caesar noster est.</span><span class="en">Como você vê, César é um dos nossos.</span><span class="cite made">construída para o nível</span></li>
+        <li class="reveal"><span class="tgt la">Dum Caesar in Gallia est, senatus legem probat.</span><span class="en">Enquanto César está na Gália, o senado aprova a lei.</span><span class="cite made">construída para o nível</span></li>
+        <li class="reveal"><span class="tgt la">Copiae nostrae iam discedebant et castra relinquebant.</span><span class="en">Nossas tropas já partiam e abandonavam o acampamento.</span><span class="cite made">construída para o nível</span></li>
+        <li class="reveal"><span class="tgt la">Tempestates et nostros in castris continebant et hostem a pugna prohibebant.</span><span class="en">As tempestades retinham os nossos no acampamento e também afastavam o inimigo do combate.</span><span class="cite">adaptado de Caes. BG 4.34.4</span></li>
+        <li class="reveal"><span class="tgt la">Ibi ad ultimum iugum pervenit aciemque eo loco constituit.</span><span class="en">Ali chegou à crista mais distante e formou sua linha de batalha naquele lugar.</span><span class="cite">Caes. BG 8.14.5</span></li>
+        <li class="reveal"><span class="tgt la">Ne Vorenus quidem tum sese vallo continet, sed omnium veritus existimationem subsequitur.</span><span class="en">Nem mesmo Voreno se mantém então atrás da paliçada: temendo a opinião de todos, ele vai logo atrás.</span><span class="cite">Caes. BG 5.44.5</span></li>
+        <li class="reveal"><span class="tgt la">Omnia mihi cum eo intercedunt iura summae necessitudinis.</span><span class="en">Entre mim e ele existem todos os laços da mais estreita amizade.</span><span class="cite">Cic. Fam. 13.14</span></li>
+        <li class="reveal"><span class="tgt la">Nobis est domi inopia, foris aes alienum, mala res, spes multo asperior.</span><span class="en">Em casa temos penúria; fora, dívidas, uma situação ruim e uma perspectiva ainda muito mais dura.</span><span class="cite">Sall. Cat. 20.13</span></li>
+        <li class="reveal"><span class="tgt la">Catilina postquam fusas copias seque cum paucis relictum videt, memor generis atque pristinae suae dignitatis in confertissumos hostis incurrit ibique pugnans confoditur.</span><span class="en">Catilina, ao ver as tropas desbaratadas e a si mesmo com poucos, lembrando sua linhagem e antiga dignidade, investe onde o inimigo é mais denso e ali, lutando, é trespassado.</span><span class="cite">Sall. Cat. 60.7</span></li>
+        <li class="reveal"><span class="tgt la">Videtis illum subcrispo capillo, nigrum, qui eo vultu nos intuetur ut sibi ipse peracutus esse videatur.</span><span class="en">Vocês estão vendo aquele homem de cabelo meio crespo, o de pele escura, que nos olha com um ar de quem se acha espertíssimo.</span><span class="cite">Cic. Verr. 2.2.108</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- WHO YOU READ -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">O latim de quem</span>
+      <h2>Os autores chegam em ordem</h2>
+      <p class="sub">Os níveis 1 a 3 não têm citação nenhuma, e dizem isso: essas frases são construídas dentro de um teto gramatical, porque o latim real não tem registro tão simples. César entra no nível 4, e no nível 8 os andaimes já sumiram.</p>
+      <div class="arc">
+        <div class="arcrow"><div class="an">Níveis 1–3</div><div class="aw">Frases construídas com a gramática do nível — nenhum autor alegado, nenhum sugerido</div><div class="ac">0 de 600 com citação</div></div>
+        <div class="arcrow"><div class="an">Nível 4</div><div class="aw">César, <i>Guerra das Gálias</i> — em geral com orações cortadas por causa da extensão</div><div class="ac">62 com citação · 13 sem adaptação</div></div>
+        <div class="arcrow"><div class="an">Nível 5</div><div class="aw">César do começo ao fim, Nepos começando</div><div class="ac">86 com citação · 26 sem adaptação</div></div>
+        <div class="arcrow"><div class="an">Nível 6</div><div class="aw">César e Nepos, <i>Vidas</i></div><div class="ac">145 com citação · 84 sem adaptação</div></div>
+        <div class="arcrow"><div class="an">Nível 7</div><div class="aw">As cartas de Cícero — <i>ad Atticum</i>, <i>ad Familiares</i> — ao lado de César e Nepos</div><div class="ac">170 com citação · 109 sem adaptação</div></div>
+        <div class="arcrow"><div class="an">Nível 8</div><div class="aw">Salústio se junta; a adaptação praticamente acaba</div><div class="ac">196 com citação · 192 sem adaptação</div></div>
+        <div class="arcrow"><div class="an">Nível 9</div><div class="aw">O livro 1 de Lívio se junta a Salústio, Cícero e César</div><div class="ac">197 com citação · 195 sem adaptação</div></div>
+        <div class="arcrow"><div class="an">Nível 10</div><div class="aw">Os discursos e a filosofia de Cícero — a faixa mais difícil que o tronco alcança</div><div class="ac">196 com citação · 194 sem adaptação</div></div>
+      </div>
+      <p class="sub" style="margin:20px 0 0;">Nos dois pacotes, <b>1.052 das 2.000 frases de exemplo trazem citação</b>, e 813 delas são as palavras do próprio autor, sem alteração. Cada citação em cada cartão indica livro, capítulo e seção, e a lição 41 ensina a ler uma.</p>
+    </div>
+  </section>
+
+  <!-- TIER & CLUSTER LEDGER -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">O mapa inteiro</span>
+      <h2>Dez níveis, oitenta grupos</h2>
+      <p class="sub">Cada grupo tem 25 cartões e termina em uma luta contra o chefe. Nada fica escondido — a lista completa está na <a href="wordlists.pt.html?lang=Latin&amp;set=Core">página de listas de palavras</a>, livre para ler antes de comprar.</p>
+      <div class="tiers">
+        <div class="tierrow">
+          <div class="tno">Nível 1</div>
+          <div class="tcl">As palavras que apontam · As articulações · Os elos · As forças motrizes · Senado e espada · Muitos e poderosos · O estado das coisas · As tropas em formação</div>
+          <div class="tct">8 grupos · 200 cartões</div>
+        </div>
+        <div class="tierrow">
+          <div class="tno">Nível 2</div>
+          <div class="tcl">A lida diária · As armas e o varão · O Fórum · Carne e sopro · Conta e medida · Valor e honra · O tempo e a maré · O toque de reunir</div>
+          <div class="tct">8 grupos · 200 cartões</div>
+        </div>
+        <div class="tierrow">
+          <div class="tno">Nível 3</div>
+          <div class="tcl">Para lá e para cá · A longa estrada · Carne e osso · Os pais de Roma · Casa e lar · Esperanças e medos · A roda do ano · A parada na estrada</div>
+          <div class="tct">8 grupos · 200 cartões</div>
+        </div>
+        <div class="tierrow">
+          <div class="tno">Nível 4</div>
+          <div class="tcl">Ânimos e momentos · A mão que transforma · O corpo vivo · A Cúria · Por terra e por mar · Do mais ao máximo · O acampamento de inverno · A chamada das tropas</div>
+          <div class="tct">8 grupos · 200 cartões</div>
+        </div>
+        <div class="tierrow">
+          <div class="tno">Nível 5</div>
+          <div class="tcl">O que foi feito · Os radicais do perfeito · A batalha campal · Mãos à obra · Corpo e vida · Louvor e censura · A hora marcada · O relato completo</div>
+          <div class="tct">8 grupos · 200 cartões</div>
+        </div>
+      </div>
+      <p class="tierfoot"><span>Core: 5 níveis · 40 grupos · <b>1.000 cartões</b></span><span>26 lições de referência</span><span>a base de leitura</span></p>
+      <div class="tiers">
+        <div class="tierrow">
+          <div class="tno">Nível 6</div>
+          <div class="tcl">A vida do espírito · Horas e dias · Vida de soldado · A conta completa · A propriedade da família · O corpo mortal · Tratados e potências · As pontas soltas</div>
+          <div class="tct">8 grupos · 200 cartões</div>
+        </div>
+        <div class="tierrow">
+          <div class="tno">Nível 7</div>
+          <div class="tcl">Chegadas e partidas · A mão pronta · A contagem de cabeças · Feridas e fadigas · Parentes e vizinhos · Postos e cargos · A rota do mar · O caminho do meio</div>
+          <div class="tct">8 grupos · 200 cartões</div>
+        </div>
+        <div class="tierrow">
+          <div class="tno">Nível 8</div>
+          <div class="tcl">Verdadeiro e falso · A voz de comando · Saúde e doença · Peso e valor · A hora presente · Os rumos da batalha · A despensa da casa · A última trincheira</div>
+          <div class="tct">8 grupos · 200 cartões</div>
+        </div>
+        <div class="tierrow">
+          <div class="tno">Nível 9</div>
+          <div class="tcl">Esperanças e votos · Em números · O certo e o errado · A linha rompida · Pó e cinzas · Os ritos sagrados · Fraude e força · O que resta</div>
+          <div class="tct">8 grupos · 200 cartões</div>
+        </div>
+        <div class="tierrow">
+          <div class="tno">Nível 10</div>
+          <div class="tcl">O livro aberto · A batalha final · Sangue e ossos · Honra e vergonha · Enviados e tratados · O lar e os herdeiros · A última medida · A página final</div>
+          <div class="tct">8 grupos · 200 cartões</div>
+        </div>
+      </div>
+      <p class="tierfoot"><span>Pareto: 5 níveis · 40 grupos · <b>1.000 cartões</b></span><span>18 lições de referência</span><span>o tronco completo</span></p>
+    </div>
+  </section>
+
+  <!-- THE CARD -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Leia de relance</span>
+      <h2>O mácron é informação</h2>
+      <p class="sub">Cada palavra de entrada é impressa como em um dicionário — vogais longas marcadas, gênero e radical do genitivo nos substantivos, conjugação nos verbos. 1.320 das 2.000 entradas trazem mácron. Toque em um cartão para virá-lo.</p>
+      <div class="cards">
+        <div class="card reveal">
+          <div class="art">f., -is</div>
+          <div class="word">virtūs</div>
+          <div class="ex la">Virtus Romana magna est.</div>
+          <div class="trans">coragem, hombridade; virtude — “A coragem romana é grande.”<span class="nb">substantivo | gen. sg. virtūtis — o radical é virtūt- ū longo: vir-tūs De vir, ‘homem’: a qualidade de um homem.</span></div>
+          <div class="hint">toque para virar</div>
+        </div>
+        <div class="card reveal">
+          <div class="art">-iō, -ere</div>
+          <div class="word">faciō</div>
+          <div class="ex la">Nos idem facimus.</div>
+          <div class="trans">fazer, realizar — “Nós estamos fazendo o mesmo.”<span class="nb">verbo | 1ª pl. facimus = ‘fazemos’ ō longo: fa-ci-ō; a e i ficam breves idem = ‘o mesmo’ (papel de objeto)</span></div>
+          <div class="hint">toque para virar</div>
+        </div>
+        <div class="card reveal">
+          <div class="art">n., -ī</div>
+          <div class="word">malum</div>
+          <div class="ex la">Civitas commune malum videt.</div>
+          <div class="trans">mal, infortúnio — “O Estado vê o mal comum.”<span class="nb">substantivo | ac. sg. malum = nom. sg. na forma sem mácron: ma-lum, as duas vogais breves mālum, com ā longo, é uma maçã.</span></div>
+          <div class="hint">toque para virar</div>
+        </div>
+      </div>
+
+      <div class="pairs reveal">
+        <div class="pr">
+          <div class="from">Nível 1 · Nível 3</div>
+          <div class="big">hic &nbsp;·&nbsp; h<span class="mk">ī</span>c</div>
+          <div class="gloss"><b>este</b> e <b>aqui</b>. Na página só uma letra muda, e o traço sobre a vogal é a única coisa que separa as duas palavras.</div>
+        </div>
+        <div class="pr">
+          <div class="from">Nível 10 · Nível 4</div>
+          <div class="big">os &nbsp;·&nbsp; <span class="mk">ō</span>s</div>
+          <div class="gloss"><b>osso</b> e <b>boca</b>. As mesmas letras, a mesma terceira declinação neutra, seis níveis de distância — e o cartão que ensina a segunda avisa isso.</div>
+        </div>
+      </div>
+      <p class="pair-note">Os mácrons param na palavra de entrada. As frases de exemplo são impressas sem marcas, como todo texto latino real que você vai abrir na vida — então o que você treina ler é o texto como ele é. O cartão diz a duração da vogal; a frase faz você carregá-la.</p>
+    </div>
+  </section>
+
+  <!-- REFERENCE LESSONS -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Muito além de uma lista de palavras</span>
+      <h2>Quarenta e quatro lições, disparadas em sequência</h2>
+      <p class="sub">Uma lição de referência se abre exatamente no cartão em que você precisa dela pela primeira vez, e continua disponível depois. As vinte e seis do Core e as dezoito do Pareto podem ser lidas de graça na <a href="lessons.pt.html?lang=Latin">página de lições</a>.</p>
+      <ul class="lessons">
+        <li><span class="no">01</span>Boas-vindas ao latim<span class="d">As quatro grafias que enganam o leitor de hoje — c, g, v, qu — nos sons restaurados, e para que serve um mácron.</span></li>
+        <li><span class="no">10</span>O acusativo<span class="d">O primeiro caso que muda o sentido de uma frase, apresentado no cartão que precisa dele primeiro.</span></li>
+        <li><span class="no">14</span>Genitivo e dativo<span class="d">“De” e “para”, e por que o genitivo singular vem impresso em cada cartão de substantivo.</span></li>
+        <li><span class="no">18</span>O ablativo<span class="d">O caso que o português resolve com preposições, e os seis trabalhos que ele faz.</span></li>
+        <li><span class="no">23</span>Partes principais<span class="d">Por que um verbo latino é citado de quatro formas, e como chegar de qualquer uma às outras.</span></li>
+        <li><span class="no">30</span>O ablativo absoluto<span class="d">A construção que torna César legível em velocidade.</span></li>
+        <li><span class="no">34</span>Discurso indireto<span class="d">Acusativo com infinitivo: como um romano escreve ‘ele disse que…’.</span></li>
+        <li><span class="no">41</span>Como ler a citação<span class="d">O que significa <i>Caes. BG 5.44.5</i>, e como encontrar o resto da página.</span></li>
+      </ul>
+      <p class="sub" style="margin:22px 0 0;">E também: i com som de semivogal, ch e ae/oe, os conectivos, as forças motrizes, o presente, o imperativo, o sistema de sons, o plural completo, mais duas conjugações, o imperfeito, a terceira declinação, preposições e casos, o perfeito e sua família, orações relativas, conectivos em velocidade, os três particípios e seus dois trabalhos, a passiva em duas partes, depoentes, a família do infinitivo, o modo subjuntivo, orações com cum, finalidade e consequência, interrogativas indiretas, o gerúndio, o gerundivo — e uma lição final sobre para onde ir depois.</p>
+    </div>
+  </section>
+
+  <!-- PACKS -->
+  <section class="wrap">
+    <div class="reveal">
+      <h2>Dois pacotes até saber ler</h2>
+      <p class="sub">O latim é um tronco que depois se divide. Core e Pareto juntos são o curso de leitura inteiro, 2.000 palavras, com a gramática completa no final.</p>
+      <div class="packs">
+        <a class="pack" href="https://store.steampowered.com/app/5063240/?utm_source=website-latin&l=brazilian" target="_blank" rel="noopener">
+          <div class="n">Latin Core</div>
+          <div class="lvl">Níveis 1–5 · 1.000 palavras · 26 lições</div>
+          <p>A base de leitura. Frases construídas para o nível no começo, César de verdade no fim. Requer o jogo base.</p>
+          <span class="here">Na Steam</span>
+        </a>
+        <a class="pack" href="https://store.steampowered.com/app/5063250/?utm_source=website-latin&l=brazilian" target="_blank" rel="noopener">
+          <div class="n">Latin Pareto</div>
+          <div class="lvl">Níveis 6–10 · 1.000 palavras · 18 lições</div>
+          <p>As segundas mil, e o fim dos andaimes: Nepos, as cartas de Cícero, Salústio, Lívio, os discursos de Cícero. Requer o Core.</p>
+          <span class="here">Na Steam</span>
+        </a>
+      </div>
+
+      <h2 style="margin-top:54px;">Depois, escolha suas terceiras mil</h2>
+      <p class="sub">A leitura básica é a bifurcação do caminho. O tronco para em 2.000 palavras de propósito: dali em diante o latim realmente se divide, e quais 1.000 palavras vêm depois depende do que você quer ler. Nenhum dos dois ramos foi construído ainda.</p>
+      <div class="fork">
+        <div class="path">
+          <div class="pn">Poesia clássica</div>
+          <div class="pl">Virgílio · Ovídio · Catulo · Horácio</div>
+          <p>A ordem das palavras no verso, a métrica e o vocabulário que só aparece nos poetas. A escada de prosa do tronco é o pré-requisito.</p>
+          <span class="tbd">planejado · ainda não construído</span>
+        </div>
+        <div class="path">
+          <div class="pn">Latim eclesiástico</div>
+          <div class="pl">a Vulgata · os hinos · a liturgia</div>
+          <p>O latim da Igreja é um registro próprio — outra sintaxe, outro vocabulário e uma pronúncia só dele — e por isso merece um ramo inteiro.</p>
+          <span class="tbd">planejado · ainda não construído</span>
+        </div>
+      </div>
+      <p class="sub" style="margin:18px 0 0;">Os dois ramos exigem Core e Pareto como entrada. Nenhum tem data; os dois estão inventariados e reservados, sem promessa.</p>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="wrap method">
+    <div class="frame reveal">
+      <span class="tag">Como fica na memória</span>
+      <h2>Flashcards como um sistema integrado</h2>
+      <dl>
+        <dt>SRS de Fibonacci</dt><dd>Avalie cada cartão de 0 a 5. Quanto melhor você conhece uma palavra, mais ela demora a voltar — repetição espaçada em intervalos de Fibonacci.</dd>
+        <dt>Lutas contra chefes</dt><dd>Cada um dos 80 grupos é guardado por um duelo que você só vence encarando e superando suas palavras mais difíceis.</dd>
+        <dt>Formatura</dt><dd>Vença um grupo e os cartões dele saem de vez do seu baralho diário. O baralho diminui conforme você aprende.</dd>
+        <dt>Áudio</dt><dd>Uma voz neural latina para cada palavra e cada frase de exemplo — <i>la_LA-flashboss_m</i>, ajustada para o FlashBoss e publicada em CC0, que lê na pronúncia clássica (restaurada) e respeita os mácrons como duração real da vogal. É síntese, sem gravação de locutor.</dd>
+        <dt>Seu idioma</dt><dd>Todos os 2.000 cartões trazem tradução, tradução do exemplo <i>e</i> notas em <b>português, indonésio, inglês, alemão, espanhol, russo, árabe, japonês e chinês simplificado</b> — 48.000 campos, sem lacunas. As 44 lições de referência existem nos mesmos nove idiomas, e a interface do jogo também. O curso de latim pode ser jogado inteiro em português, sem uma palavra de inglês.</dd>
+        <dt>Mácrons</dt><dd>Vogais longas marcadas em 1.320 das 2.000 entradas e deixadas de fora das frases — convenção de dicionário onde se ensina, convenção de impressão onde se lê.</dd>
+        <dt>Fontes reais</dt><dd>1.052 frases de exemplo citam o livro, o capítulo e a seção de onde vieram; 813 estão sem alteração. Tudo vem de edições em domínio público.</dd>
+        <dt>Lições</dt><dd>Quarenta e quatro lições de referência nos dois pacotes aparecem no ponto da sequência em que abrem caminho para o que você está prestes a ler.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="wrap faq">
+    <div class="reveal">
+      <h2>Perguntas</h2>
+      <p class="sub">O que as pessoas perguntam antes de comprar.</p>
+
+      <details>
+        <summary>Onde eu compro?</summary>
+        <p class="a">Os dois pacotes já estão na Steam: <a href="https://store.steampowered.com/app/5063240/?utm_source=website-latin-faq&l=brazilian" target="_blank" rel="noopener">Latin Core</a> e <a href="https://store.steampowered.com/app/5063250/?utm_source=website-latin-faq&l=brazilian" target="_blank" rel="noopener">Latin Pareto</a>. As duas listas de palavras e as quarenta e quatro lições podem ser lidas aqui, de graça, se você quiser avaliar o curso antes de comprar.</p>
+      </details>
+
+      <details>
+        <summary>Que pronúncia é esta?</summary>
+        <p class="a">A clássica — a pronúncia restaurada da Roma de César, tanto nas lições quanto na voz: c e g sempre duros, v como o u de “quatro”, <i>Caesar</i> dito como o alemão <i>Kaiser</i>. Uma voz eclesiástica está planejada à parte, e o latim da Igreja propriamente dito é um ramo separado deste curso.</p>
+      </details>
+
+      <details>
+        <summary>Preciso de mais alguma coisa para jogar?</summary>
+        <p class="a">Sim. O Latin Core é um DLC do jogo base FlashBoss, então você precisa também do jogo base. O Latin Pareto requer o Core — os pacotes se apoiam um no outro, em ordem. Todo o resto — as lições, o áudio, as lutas contra chefes — está dentro do pacote. No Windows 10 você também precisa do <a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows Terminal</a>, um download gratuito e seguro da Microsoft Store.</p>
+      </details>
+
+      <details>
+        <summary>O latim é real ou foi escrito para o curso?</summary>
+        <p class="a">As duas coisas, em uma ordem declarada. Os níveis 1 a 3 são construídos com a gramática já ensinada — nenhum autor real escreve sob esse teto, e os cartões não alegam nenhum. César entra no nível 4, levemente cortado. Do nível 8 em diante, quase todas as frases são palavras do próprio autor, sem alteração. Nos dois pacotes, 1.052 das 2.000 frases trazem citação, e 813 delas estão sem adaptação.</p>
+      </details>
+
+      <details>
+        <summary>Posso jogar no meu idioma?</summary>
+        <p class="a">Sim, por completo. Cada um dos 2.000 cartões traz tradução, tradução do exemplo e notas de estudo em <b>português, indonésio, inglês, alemão, espanhol, russo, árabe, japonês e chinês simplificado</b>, sem lacuna nenhuma. As quarenta e quatro lições de referência existem nos mesmos nove idiomas, e a interface do jogo fala todos eles.</p>
+      </details>
+
+      <details>
+        <summary>Até onde o curso me leva?</summary>
+        <p class="a">A ler prosa clássica sem adaptação com um dicionário ao lado. Dois mil dos lemas mais frequentes, a gramática inteira do indicativo e do subjuntivo, os particípios, as construções de infinitivo, o gerúndio e o gerundivo — e 17.007 palavras de latim lidas em contexto no caminho. Falar e escrever latim ficam de fora: o curso diz com franqueza que ensina uma habilidade só.</p>
+      </details>
+
+      <details>
+        <summary>Por que não existe um Pareto 2?</summary>
+        <p class="a">Porque o latim se bifurca. Core mais Pareto formam um tronco completo de 2.000 palavras, com a gramática fechada no nível 10. As terceiras mil dependem de para onde você vai — poesia clássica ou latim eclesiástico — e por isso estão planejadas como dois ramos. Nenhum foi construído ainda.</p>
+      </details>
+
+      <details>
+        <summary>Posso ver as palavras antes de comprar?</summary>
+        <p class="a">Todas. As listas completas do Core e do Pareto estão na <a href="wordlists.pt.html?lang=Latin&amp;set=Core">página de listas de palavras</a>, e as quarenta e quatro lições de referência estão na <a href="lessons.pt.html?lang=Latin">página de lições</a> — gratuitas, imprimíveis, sem conta.</p>
+      </details>
+
+      <details>
+        <summary>Existe uma demo?</summary>
+        <p class="a">Há uma luta contra o chefe jogável no navegador, se você quiser saber como é a luta antes de se decidir: <a href="https://flashboss-demo.pages.dev/">experimente a demo</a>.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final wrap reveal">
+    <h2>Comece com <i>Roma est.</i></h2>
+    <p>Duas palavras no primeiro cartão do primeiro grupo. Duas mil palavras depois, Cícero.</p>
+    <p class="dates"><a href="https://store.steampowered.com/app/5063240/?utm_source=website-latin&l=brazilian" target="_blank" rel="noopener">Latin Core</a> · <a href="https://store.steampowered.com/app/5063250/?utm_source=website-latin&l=brazilian" target="_blank" rel="noopener">Latin Pareto</a> — os dois na Steam</p>
+    <p class="also">Ou leia antes a <a href="wordlists.pt.html?lang=Latin&amp;set=Core">lista de palavras</a> e as <a href="lessons.pt.html?lang=Latin">lições</a> — são gratuitas, e são o curso inteiro.</p>
+    <p class="bundleline">Tudo isto em uma só compra: <a href="https://store.steampowered.com/bundle/87746/?utm_source=website-bundle&l=brazilian" target="_blank" rel="noopener"><b>FlashBoss Latin — The Complete Course</b></a>. Já tem uma parte? A Steam cobra só o que falta.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p class="epi">“Multum cum in omnibus rebus tum in re militari potest fortuna.”<span class="tr">A sorte pode muito em todas as coisas e, mais ainda, nos assuntos militares.</span><span class="epi-cite">Latin Core · Nível 4 · Caes. BG 6.30.2</span></p>
+  <span class="footer-links">
+    <a href="home.pt.html">início</a>
+    <span class="div">·</span>
+    <a href="packs.pt.html">pacotes</a>
+    <span class="div">·</span>
+    <a href="manual/">passo a passo (beta)</a>
+    <span class="div">·</span>
+    <a href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-latin&l=brazilian" target="_blank" rel="noopener">steam</a>
+  </span>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e);});
+})();
+document.querySelectorAll('.card').forEach(function(c){c.addEventListener('click',function(){c.classList.toggle('flipped');});});
+(function(){
+  var root=document.documentElement,ticking=false;
+  function update(){var max=document.body.scrollHeight-window.innerHeight;var p=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;root.style.setProperty('--mood',(p*p*(3-2*p)).toFixed(3));ticking=false;}
+  window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(update);ticking=true;}},{passive:true});update();
+})();
+</script>
+<script>
+// language dropdown: button toggles the menu; click-away / Esc closes it
+(function(){
+  var sw=document.querySelector('.lang-switch'); if(!sw) return;
+  var btn=sw.querySelector('.lang-toggle'), menu=sw.querySelector('.lang-menu');
+  function close(){ menu.hidden=true; btn.setAttribute('aria-expanded','false'); }
+  btn.addEventListener('click', function(e){ e.stopPropagation(); var willOpen=menu.hidden; menu.hidden=!willOpen; btn.setAttribute('aria-expanded', String(willOpen)); });
+  document.addEventListener('click', function(e){ if(!sw.contains(e.target)) close(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
+</body>
+</html>
