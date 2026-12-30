@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- FlashBoss — The Guide. Written 2026-09-19 from the approved Steam copy
+     (flashboss-admin/store_page_descriptions/1143255_the_guide.json) and checked
+     against knight/flashcard_sets/The_Guide/core: 1,205 cards in 62 clusters,
+     five tiers, 62 reference lessons. Cards carry TargetWord, Translation,
+     ExampleSentence, Notes and their _de/_es/_ja/_ru/_zh twins; the sample card
+     on this page (Dim Light) is a real card from cluster 1.10, quoted verbatim.
+     LIVE on Steam as 4564340.
+     PART II IS NOT LIVE. It is written (927 cards, three tiers) and has a store
+     draft at item 1318030, but it is not released and is deliberately NOT listed
+     here. Add it at PARTII-TBD when knight-e6 says the depot is live.
+     IP CARE: the licence framing is the store page's own and must not drift —
+     "5E compatible", "System Reference Document 5.2", "the 2024 revision".
+     The trademarked game name appears nowhere, and must not.
+     English only for now: the hreflang block, the switcher <ul> and
+     lang-redirect.js AVAIL gain the siblings together when they ship. -->
+<title>Aprenda as regras do 5e — flashcards para mestres de jogo | FlashBoss</title>
+<meta name="description" content="Aprenda as regras que um mestre de jogo precisa ter na cabeça: 1.205 flashcards em 62 grupos, compatíveis com 5e, feitos a partir do System Reference Document 5.2.">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://odiin2024.github.io/flashboss-site/the-guide.pt.html">
+<link rel="alternate" hreflang="en" href="https://odiin2024.github.io/flashboss-site/the-guide.html">
+<link rel="alternate" hreflang="de" href="https://odiin2024.github.io/flashboss-site/the-guide.de.html">
+<link rel="alternate" hreflang="es" href="https://odiin2024.github.io/flashboss-site/the-guide.es.html">
+<link rel="alternate" hreflang="ja" href="https://odiin2024.github.io/flashboss-site/the-guide.ja.html">
+<link rel="alternate" hreflang="zh" href="https://odiin2024.github.io/flashboss-site/the-guide.zh.html">
+<link rel="alternate" hreflang="ru" href="https://odiin2024.github.io/flashboss-site/the-guide.ru.html">
+<link rel="alternate" hreflang="pt" href="https://odiin2024.github.io/flashboss-site/the-guide.pt.html">
+<link rel="alternate" hreflang="id" href="https://odiin2024.github.io/flashboss-site/the-guide.id.html">
+<link rel="alternate" hreflang="x-default" href="https://odiin2024.github.io/flashboss-site/the-guide.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   FlashBoss — The Guide. Phosphor terminal, lamplit-table palette.
+   The argument: a game master's job is adjudication at speed, and
+   the thing that slows it down is page-flipping. The card shows the
+   rule happening at a table, then the numbers underneath.
+   ============================================================ */
+:root{
+  --mono:'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --bg:#100d08; --ink:#ecdcb6; --dim:#b3a075; --faint:#7a6c4d;
+  --accent:#e0a93f; --gold:#e0a93f; --cool:#83b6dd; --line:#3a3120; --rule:#2a2417;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--mono); background:linear-gradient(180deg, var(--bg) 0%, #171421 100%); background-color:var(--bg); color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased; overflow-x:hidden;}
+.overlay{position:fixed; inset:0; pointer-events:none; z-index:9999;
+  background:repeating-linear-gradient(to bottom,rgba(0,0,0,0) 0 2px,rgba(0,0,0,.045) 3px,rgba(0,0,0,0) 4px); mix-blend-mode:multiply;}
+.vignette{position:fixed; inset:0; pointer-events:none; z-index:9998;
+  background:radial-gradient(120% 90% at 50% 35%, transparent 58%, rgba(0,0,0,.52) 100%);}
+.wrap{max-width:900px; margin:0 auto; padding:0 24px;}
+a{color:var(--accent);}
+
+nav{display:flex; align-items:center; padding:18px 24px; font-size:13px; letter-spacing:.04em; border-bottom:1px solid var(--line); position:relative; z-index:5; background:var(--bg);}
+nav .brand{font-weight:500; letter-spacing:.1em; color:var(--dim); margin-right:auto;}
+nav .brand a{color:var(--dim); text-decoration:none;}
+nav .brand a:hover{color:var(--ink);}
+nav .brand .here{font-weight:800; color:var(--ink);}
+nav .brand .logo{font-weight:800; letter-spacing:.18em; color:var(--ink);}
+nav .brand .pipe{color:var(--dim); margin:0 11px;}
+nav .links a{color:var(--ink); text-decoration:none; opacity:.7; margin-left:22px;}
+nav .links a:hover{opacity:1; text-decoration:underline; text-underline-offset:4px;}
+nav .links a.steam{font-weight:800; opacity:1;}
+.nav-mobile{display:none;}
+.nav-mobile a{color:inherit; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:.08em; opacity:.85;}
+@media(max-width:640px){ nav .links{display:none;} nav .brand .pipe, nav .brand .here{display:none;} nav .brand a:not(.logo){display:none;} .nav-mobile{display:flex; align-items:center; gap:18px;} }
+nav .lang-switch{flex:none; margin-left:22px; position:relative;}
+nav .lang-toggle{display:inline-flex; align-items:center; gap:5px; font-family:var(--mono); font-size:12px; font-weight:700; letter-spacing:.1em; color:var(--ink); background:var(--bg); border:1px solid var(--dim); padding:5px 8px; line-height:1; cursor:pointer;}
+nav .lang-toggle:hover, nav .lang-toggle[aria-expanded="true"]{background:var(--ink); color:var(--bg);}
+nav .lang-caret{font-size:8px; line-height:1;}
+nav .lang-menu{position:absolute; top:calc(100% + 5px); right:0; margin:0; padding:4px; list-style:none; background:var(--bg); border:1px solid var(--dim); min-width:120px; z-index:50;}
+nav .lang-menu[hidden]{display:none;}
+nav .lang-menu a{display:block; font-size:12px; color:var(--ink); text-decoration:none; padding:7px 10px; white-space:nowrap;}
+nav .lang-menu a[aria-current="true"]{color:var(--accent);}
+
+.reveal{opacity:0; transform:translateY(14px); transition:opacity .7s ease, transform .7s ease;}
+.reveal.in{opacity:1; transform:none;}
+
+.hero{position:relative; padding:84px 0 44px; overflow:hidden;}
+.hero::before{content:""; position:absolute; inset:0; z-index:0; background:#100d08 url('background.webp') center 30% / cover no-repeat;}
+.hero::after{content:""; position:absolute; inset:0; z-index:1; background:linear-gradient(180deg, rgba(18,13,9,.58) 0%, rgba(18,13,9,.84) 56%, var(--bg) 100%);}
+.hero .wrap{position:relative; z-index:2;}
+.kicker{font-size:12px; letter-spacing:.32em; text-transform:uppercase; color:var(--dim); margin-bottom:24px;}
+.kicker b{color:var(--accent); font-weight:700;}.hero h1, .hero .h1{font-size:clamp(40px,10vw,90px); line-height:.95; margin:0; font-weight:800; letter-spacing:-.015em;}.hero h1 .small, .hero .h1 .small{display:block; font-size:.24em; letter-spacing:.34em; font-weight:500; opacity:.62; margin-top:18px;}
+.cursor{display:inline-block; width:.55em; height:.92em; vertical-align:-.06em; background:color-mix(in oklab, var(--accent), transparent 28%); margin-left:.1em; animation:blink 1.05s steps(1) infinite;}
+@keyframes blink{50%{opacity:0;}}
+.hero .tagline{font-size:clamp(17px,2.7vw,23px); max-width:46ch; margin:28px 0 0; font-weight:500;}
+.hero .sig{font-size:13px; letter-spacing:.24em; text-transform:uppercase; color:var(--accent); margin:14px 0 0; opacity:.9;}
+.hero .lede{font-size:clamp(15px,2.2vw,18px); max-width:56ch; margin:22px 0 0; color:var(--dim);}
+.hero .lede b{color:var(--ink); font-weight:700;}
+.btn{display:inline-block; font-family:var(--mono); font-size:14px; font-weight:700; letter-spacing:.08em; color:#100d08; background:color-mix(in oklab, var(--accent), transparent 18%); padding:14px 26px; text-decoration:none; box-shadow:6px 6px 0 color-mix(in oklab, var(--accent), #000 62%); transition:transform .12s ease, box-shadow .12s ease;}
+.btn:hover{transform:translate(-2px,-2px); box-shadow:8px 8px 0 color-mix(in oklab, var(--accent), #000 62%);}
+.btn.warm{color:#171421; background:var(--gold); box-shadow:6px 6px 0 color-mix(in oklab, var(--gold), #000 62%);}
+.btn.warm:hover{box-shadow:8px 8px 0 color-mix(in oklab, var(--gold), #000 62%);}
+.hero .actions{display:grid; grid-template-columns:repeat(3,1fr); gap:9px; margin-top:38px; max-width:520px;}
+.hero .actions .btn{width:100%; padding:13px 6px; text-align:center; font-size:clamp(11px,3.2vw,14px); letter-spacing:.01em; white-space:nowrap;}
+
+section{padding:60px 0;}
+section.wrap{padding-top:60px; padding-bottom:60px;}  /* .wrap's padding:0 24px outranks section{}; without this every wrapped section lost its spacing and the frame tags sat on the text above */
+.hero + section{padding-top:44px;}
+.frame{border:1px solid var(--line); position:relative; padding:34px 30px 30px;}
+.frame > .tag{position:absolute; top:-12px; left:22px; background:var(--bg); padding:4px 12px; line-height:1; font-size:11px; letter-spacing:.3em; text-transform:uppercase; color:var(--accent);}
+h2{font-size:clamp(25px,4.8vw,38px); margin:0 0 8px; font-weight:800; letter-spacing:-.01em;}
+.sub{color:var(--dim); font-size:14px; letter-spacing:.03em; margin:0 0 24px; max-width:66ch;}
+p.body{font-size:15.5px; max-width:64ch; margin:0 0 16px;}
+p.body b{color:var(--accent);}
+p.body i{color:var(--gold); font-style:italic;}
+p.quiet{font-size:13px; color:var(--dim); max-width:66ch; margin:18px 0 0; border-top:1px solid var(--rule); padding-top:12px;}
+
+/* the card, taken apart */
+.cardshow{display:grid; grid-template-columns:1fr 1fr; gap:0; border:1px solid var(--line);}
+@media(max-width:700px){.cardshow{grid-template-columns:1fr;}}
+.cardface{padding:24px 22px; border-right:1px solid var(--line); background:rgba(0,0,0,.25);}
+.cardface:last-child{border-right:0; background:transparent;}
+@media(max-width:700px){.cardface{border-right:0; border-bottom:1px solid var(--line);} .cardface:last-child{border-bottom:0;}}
+.cardface .lab{font-size:10.5px; letter-spacing:.24em; text-transform:uppercase; color:var(--faint); margin-bottom:14px;}
+.cardface .hw{font-size:26px; font-weight:800; color:var(--accent); line-height:1.15;}
+.cardface .scene{font-style:italic; color:var(--dim); font-size:13.5px; margin-top:14px;}
+.cardface .def{margin-top:14px; font-size:14.5px;}
+.cardface .rule{margin-top:14px; font-size:13.5px; color:var(--gold);}
+.cardface .nums{margin-top:14px; font-size:12.5px; color:var(--dim); border-top:1px solid var(--rule); padding-top:12px;}
+.anat{list-style:none; margin:0; padding:0; font-size:14px;}
+.anat li{padding:10px 0; border-bottom:1px dashed var(--rule);}
+.anat li:last-child{border-bottom:0;}
+.anat b{color:var(--ink); font-weight:800;}
+.anat span{color:var(--dim); display:block; font-size:13px; margin-top:3px;}
+
+/* editions */
+.eds{display:flex; flex-direction:column; gap:0; border:1px solid var(--line);}
+.ed{padding:20px 20px; border-bottom:1px solid var(--line);}
+.ed:last-child{border-bottom:0;}
+.ed .h{font-size:16px; font-weight:800;}
+.ed .h .badge{font-size:10px; letter-spacing:.16em; text-transform:uppercase; border:1px solid currentColor; padding:3px 8px; margin-left:12px; vertical-align:middle;}
+.ed.full .h{color:var(--accent);}
+.ed.mixed .h{color:var(--gold);}
+.ed.bonus .h{color:var(--cool);}
+.ed p{font-size:13.5px; color:var(--dim); margin-top:8px; max-width:70ch;}
+.ed p b{color:var(--ink); font-weight:700;}
+
+/* tiers */
+.tiers{list-style:none; margin:0; padding:0; counter-reset:t;}
+.tiers li{counter-increment:t; border-left:2px solid var(--line); padding:14px 0 14px 26px; margin-left:8px; position:relative;}
+.tiers li::before{content:"T" counter(t); position:absolute; left:-15px; top:14px; background:var(--bg); font-size:11px; font-weight:700; padding:2px 0; color:var(--accent);}
+.tiers .w{font-weight:700; font-size:15px;}
+.tiers .d{display:block; color:var(--dim); font-size:13px; margin-top:4px;}
+
+.method dl{display:grid; grid-template-columns:max-content 1fr; gap:14px 22px; margin:0;}
+.method dt{font-weight:700; color:var(--gold); white-space:nowrap;}
+@media (max-width:560px){.method dt{white-space:normal;}}  /* a long term (Интервальное повторение по Фибоначчи) pushed the phone page sideways */
+.method dd{margin:0; font-size:14.5px; color:var(--dim);}
+.method dd b{color:var(--ink); font-weight:700;}
+@media(max-width:560px){.method dl{grid-template-columns:1fr; gap:4px 0;} .method dd{margin-bottom:14px;}}
+
+details{border-top:1px solid var(--rule); padding:14px 0;}
+details summary{cursor:pointer; font-weight:700; font-size:15px; list-style:none;}
+details summary::-webkit-details-marker{display:none;}
+details summary::before{content:"+ "; color:var(--accent); font-weight:800;}
+details[open] summary::before{content:"− ";}
+details .a{font-size:14px; color:var(--dim); margin-top:10px; max-width:66ch;}
+details .a b{color:var(--ink);}
+
+.final{text-align:center; padding:80px 0 96px;}
+.final h2{font-size:clamp(26px,5.6vw,48px);}
+.final p{color:var(--dim); max-width:54ch; margin:14px auto 30px; font-size:15px;}
+footer{border-top:1px solid var(--line); padding:28px 24px; font-size:12px; color:var(--dim); text-align:center; letter-spacing:.04em;}
+footer .legal{font-size:11px; color:var(--faint); max-width:64ch; margin:0 auto 14px; line-height:1.6;}
+footer .footer-links{display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap;}
+footer .footer-links a{color:inherit; text-decoration:none; opacity:.75;}
+footer .footer-links a:hover{opacity:1; text-decoration:underline; text-underline-offset:4px;}
+footer .footer-links .div{opacity:.4;}
+:where(a){color:inherit; text-decoration-color:currentColor;}  /* unstyled links inherit the text colour instead of browser blue (~2:1 on this background); zero specificity, so any page rule wins */
+</style>
+<!-- LEARNH1:start -->
+<style>
+.hero h1.learn{font-size:13px; line-height:1.45; letter-spacing:.22em; text-transform:uppercase; font-weight:700; margin:0 0 14px; opacity:.85;}
+.hero h1.learn::before,.hero h1.learn::after{content:none;}
+</style>
+<!-- LEARNH1:end -->
+<!-- FBNAV:start (scripts/stamp_nav.py — edit there, not here) -->
+<style>
+nav.fbnav{display:flex; align-items:center; gap:10px 22px; flex-wrap:wrap;}
+nav.fbnav .fb-logo{color:inherit; text-decoration:none; font-weight:800; letter-spacing:.18em;}
+nav.fbnav .fb-crumbs{display:flex; align-items:baseline; flex-wrap:wrap; gap:0; font-size:13px; letter-spacing:.04em;}
+nav.fbnav .fb-crumbs a:not(.fb-logo){color:inherit; text-decoration:none; opacity:.72;}
+nav.fbnav .fb-crumbs a:not(.fb-logo):hover{opacity:1;}
+nav.fbnav .fb-pipe{opacity:.4; margin:0 10px;}
+nav.fbnav .fb-sep{opacity:.45; margin:0 .5em;}
+nav.fbnav .fb-here{opacity:1;}
+nav.fbnav .fb-links{display:flex; align-items:center; gap:8px 20px; flex-wrap:wrap; margin-left:auto;}
+nav.fbnav .fb-links a{color:inherit; text-decoration:none; opacity:.72; font-size:13px; letter-spacing:.04em; white-space:nowrap;}
+nav.fbnav .fb-links a:hover{opacity:1;}
+nav.fbnav .fb-links a[aria-current]{opacity:1; text-decoration:underline; text-underline-offset:5px;}
+nav.fbnav a.fb-steam{opacity:1; text-decoration:none; font-size:13px; letter-spacing:.04em; color:#100d08; background:#e0a93f; padding:4px 11px; border-radius:3px; font-weight:700;}
+nav.fbnav a.fb-steam:hover{background:#ecbd5c;}
+nav.fbnav .fb-steam-m{display:none;}
+nav.fbnav .lang-switch{margin-left:0;}
+@media (max-width:700px){
+  nav.fbnav .fb-links{order:3; width:100%; margin-left:0; gap:6px 16px;}
+  nav.fbnav .fb-links .fb-steam{display:none;}
+  nav.fbnav .fb-crumbs .fb-pipe, nav.fbnav .fb-crumbs a:not(.fb-logo), nav.fbnav .fb-crumbs .fb-sep, nav.fbnav .fb-crumbs .fb-here{display:none;}
+  nav.fbnav .fb-steam-m{display:inline-block; margin-left:auto;}
+}
+</style>
+<!-- FBNAV:end -->
+</head>
+<body>
+<div class="overlay"></div>
+<div class="vignette"></div>
+
+<nav class="fbnav">
+  <span class="fb-crumbs"><a class="fb-logo" href="index.pt.html">FLASHBOSS</a><span class="fb-pipe">|</span><a href="home.pt.html">início</a><span class="fb-sep"> · </span><a href="packs.pt.html">pacotes</a><span class="fb-sep"> · </span><span class="fb-here">The Guide</span></span>
+  <span class="fb-links">
+    <a href="home.pt.html">início</a>
+    <a href="packs.pt.html" aria-current="page">pacotes</a>
+    <a href="wordlists.pt.html">listas de palavras</a>
+    <a href="lessons.pt.html">lições</a>
+    <a href="manual/">manual</a>
+    <a class="fb-extra" href="voices.pt.html">vozes</a>
+    <a class="fb-steam" href="https://store.steampowered.com/app/4564340/?utm_source=website-guide&l=brazilian" target="_blank" rel="noopener">steam</a>
+  </span>
+  <a class="fb-steam fb-steam-m" href="https://store.steampowered.com/app/4564340/?utm_source=website-guide&l=brazilian" target="_blank" rel="noopener">steam</a>
+  <div class="lang-switch">
+    <button class="lang-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Escolher idioma">PT<span class="lang-caret">▾</span></button>
+    <ul class="lang-menu" hidden>
+      <li><a href="the-guide.html">English</a></li>
+      <li><a href="the-guide.de.html">Deutsch</a></li>
+      <li><a href="the-guide.es.html">Español</a></li>
+      <li><a href="the-guide.ja.html">日本語</a></li>
+      <li><a href="the-guide.zh.html">简体中文</a></li>
+      <li><a href="the-guide.ru.html">Русский</a></li>
+      <li><a href="the-guide.pt.html" aria-current="true">Português</a></li>
+      <li><a href="the-guide.id.html">Bahasa Indonesia</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+
+  <header class="hero">
+    <div class="wrap">
+      <p class="kicker reveal">Para quem conduz a mesa · <b>já disponível</b></p>
+      <h1 class="learn reveal">Aprenda as regras do 5e com o FlashBoss</h1>
+      <p class="h1 reveal" aria-hidden="true">The Guide<span class="cursor"></span><span class="small">1.205 cartões · 62 grupos</span></p>
+      <p class="tagline reveal">As regras que um mestre de jogo precisa ter na cabeça, sem parar para folhear.</p>
+      <p class="sig reveal">Ouça · leia · repita · avalie · lute</p>
+      <p class="lede reveal">Cada cartão é uma coisa que você deveria saber de cor em vez de parar para procurar: o que uma condição faz, que dado um teste pede, o que uma CD de 15 quer dizer, o que um bloco de estatísticas está contando, do que um grupo é de fato capaz no nível 5. <b>Compatível com 5E, feito a partir do System Reference Document 5.2.</b></p>
+      <div class="actions reveal">
+        <a class="btn" href="#card">o que um cartão contém</a>
+        <a class="btn" href="#editions">idiomas</a>
+        <a class="btn warm" href="https://store.steampowered.com/app/4564340/?utm_source=website-guide&l=brazilian" target="_blank" rel="noopener">steam</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- THE ARGUMENT -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Por que treinar as regras</span>
+      <h2>Parar para procurar é o que quebra a mesa</h2>
+      <p class="body">A verdadeira habilidade de um mestre de jogo é decidir em velocidade. Todo mundo na mesa sente a diferença entre uma decisão que chega em dois segundos e uma que chega depois de noventa segundos de páginas viradas — e a segunda custa a cena inteira.</p>
+      <p class="body">A solução é <b>saber a coisa</b>: as quinze condições, os treze tipos de dano, as tabelas de atributo e proficiência, o nível de desafio e a experiência que ele vale. Os números pelos quais você hoje folheia páginas.</p>
+      <p class="body">Então este é um curso de vocabulário cujo vocabulário é um conjunto de regras. A mesma máquina de todos os pacotes do FlashBoss — repetição espaçada, uma luta contra o chefe no fim de cada grupo — apontada para o que esperam que você saiba quando alguém pergunta se pode empurrar o ogro da ponte.</p>
+    </div>
+  </section>
+
+  <!-- A CARD -->
+  <section class="wrap" id="card">
+    <div class="reveal">
+      <h2>O que um cartão contém</h2>
+      <p class="sub">Um cartão real do nível 1, citado como está no jogo, em inglês. A cena é o ponto: a regra chega como algo que você poderia narrar.</p>
+      <div class="cardshow">
+        <div class="cardface">
+          <div class="lab">o cartão</div>
+          <div class="hw">Dim Light</div>
+          <div class="scene">“Past the torch's ring the corridor goes grey rather than black, and the ranger squints into it and is not sure what she saw.”</div>
+          <div class="def">Dusk and shadow: sight-based Perception suffers, and Darkvision sees the dark as this.</div>
+          <div class="rule">Shadow: creates a Lightly Obscured area</div>
+          <div class="nums">term | the border between bright and dark<br>usually the outer band of a light source · SRD p. 11</div>
+        </div>
+        <div class="cardface">
+          <div class="lab">para que serve cada parte</div>
+          <ul class="anat">
+            <li><b>O termo</b><span>O que a mesa vai dizer de fato em voz alta. É a resposta que você treina para dar.</span></li>
+            <li><b>A cena</b><span>Essa regra acontecendo em uma mesa. Você se lembra de uma imagem, e a imagem traz a regra junto.</span></li>
+            <li><b>A definição</b><span>O sentido em que você é testado — curto o bastante para guardar, completo o bastante para decidir.</span></li>
+            <li><b>A linha da regra</b><span>A regra como você a diria a um jogador, de um fôlego só.</span></li>
+            <li><b>Os números</b><span>A categoria, os valores por baixo e a página do documento de referência de onde vem.</span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="quiet">Uma tecla transforma essa linha de notas em um mapa das 24 categorias de cartões, e outra converte todas as distâncias e pesos dos cartões. As duas vêm dentro do jogo, assim como os documentos de referência em inglês e alemão.</p>
+    </div>
+  </section>
+
+  <!-- THE EDITIONS -->
+  <section class="wrap" id="editions">
+    <div class="frame reveal">
+      <span class="tag">Idiomas</span>
+      <h2>Que edição você recebe</h2>
+      <p class="sub">Com a interface em português, os cartões e as lições do The Guide aparecem em inglês; os menus ficam em português. Existem ainda três tipos de edição em outros idiomas:</p>
+      <div class="eds">
+        <div class="ed full">
+          <div class="h">Alemão<span class="badge">Completa</span></div>
+          <p><b>Uma edição alemã inteira.</b> Tudo em alemão — termo, definição, linha da regra, cena e notas nos 1.205 cartões, e as 62 lições de referência. Usa o vocabulário alemão de regras já estabelecido, <i>Rüstungsklasse</i>, <i>Trefferpunkte</i>, <i>Rettungswurf</i>, e cita a edição alemã das regras página por página, de modo que um cartão leva você à página certa do livro que você tem.</p>
+        </div>
+        <div class="ed mixed">
+          <div class="h">Japonês · chinês simplificado · russo · espanhol<span class="badge">Jogue no idioma, responda em inglês</span></div>
+          <p>A pergunta e a cena vêm no idioma escolhido; o termo com que você responde, e a palavra que você ouve, são em <b>inglês</b>. Uma tecla no cartão mostra a tradução quando você quiser, e as 62 lições de referência também estão escritas nesse idioma.</p>
+          <p><b>É de propósito.</b> Cada regra chega em palavras em que o jogador já pensa, e ele sai com o termo que a mesa vai usar de verdade. É o passo que falta antes de se sentar a uma mesa em inglês.</p>
+        </div>
+        <div class="ed bonus">
+          <div class="h">O bônus todo no idioma<span class="badge">Beta</span></div>
+          <p>Quem preferir o cartão inteiro em japonês, chinês simplificado, russo ou espanhol também tem essa edição. Ela vem com concessões, ditas com franqueza: <b>a palavra falada continua em inglês</b>, não há outro áudio, e ela <b>não tem exercícios de revisão</b>. É um bônus.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE TIERS -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">A subida</span>
+      <h2>Cinco níveis, cada um terminando em algo que você sabe fazer</h2>
+      <ul class="tiers">
+        <li><span class="w">Julgar um teste</span><span class="d">O dado, a CD, o que o número quer dizer e as condições que o mudam.</span></li>
+        <li><span class="w">Conduzir um combate</span><span class="d">O turno, as ações dentro dele, os tipos de dano e o que uma condição faz com quem a carrega.</span></li>
+        <li><span class="w">Conduzir um conjurador e ler um bloco de estatísticas</span><span class="d">Espaços de magia, concentração, alcances — e um bloco de números que você olha e sabe o que vai fazer.</span></li>
+        <li><span class="w">Saber o que as opções trazem</span><span class="d">As doze classes, as nove espécies e o que os talentos realmente dão a um personagem.</span></li>
+        <li><span class="w">Montar encontros, perigos e tesouros</span><span class="d">Nível de desafio e experiência, a que um grupo sobrevive e o que distribuir depois.</span></li>
+      </ul>
+      <p class="quiet">62 lições de referência, 82 páginas, uma à espera na entrada de cada grupo. Em inglês.</p>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="wrap method">
+    <div class="frame reveal">
+      <span class="tag">Como fica na memória</span>
+      <h2>Flashcards como um sistema integrado</h2>
+      <dl>
+        <dt>Cartões</dt><dd><b>1.205 cartões em 62 grupos temáticos</b> em cinco níveis, cada um com seu termo, sua cena, sua definição, sua linha de regra e seus números.</dd>
+        <dt>Lutas contra chefes</dt><dd>De três tipos: <b>nomeie a criatura, a magia ou o termo</b> a partir da definição; <b>dê sua decisão</b> sobre uma cena; <b>leia o número</b> em uma tabela. Nenhum grupo é vencido enquanto suas definições não estiverem dominadas.</dd>
+        <dt>Lições</dt><dd><b>62 lições de referência, 82 páginas</b> — uma na entrada de cada grupo, em inglês.</dd>
+        <dt>SRS de Fibonacci</dt><dd>Avalie cada cartão de 0 a 5. Quanto melhor você conhece uma regra, mais ela demora a voltar.</dd>
+        <dt>Áudio</dt><dd>The Guide é lido em voz alta com sua própria voz incluída. Há amostras na <a href="voices.pt.html">página de vozes</a>.</dd>
+        <dt>O conjunto de regras</dt><dd>A <b>revisão de 2024</b> como está hoje — os termos, os números e os procedimentos esperados agora. Se o seu conhecimento das regras tem dez anos, você reaprende o que mudou treinando o que vale.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Perguntas</span>
+      <h2>Antes de comprar</h2>
+      <details>
+        <summary>Que edição das regras é esta?</summary>
+        <p class="a">A <b>revisão de 2024</b>, feita a partir do System Reference Document 5.2. Condições, magias, espécies e blocos de estatísticas foram revistos entre as regras de 2014 e estas, então, se a sua mesa usa a edição antiga, alguns destes cartões vão treinar você em números que você não usa. Confira qual a sua mesa joga antes de comprar.</p>
+      </details>
+      <details>
+        <summary>Preciso do jogo base?</summary>
+        <p class="a">Sim. The Guide é um DLC do FlashBoss, então você precisa também do jogo base. No Windows 10 você também precisa do <a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows Terminal</a>, um download gratuito da Microsoft Store.</p>
+      </details>
+      <details>
+        <summary>Sou jogador, e não mestre de jogo. Serve para mim?</summary>
+        <p class="a">Ele é feito para quem conduz a mesa, e é aí que rende mais. Um jogador que quer parar de perguntar o que uma condição faz, ou que vai conduzir seu primeiro jogo, recebe os mesmos cartões — a ordem dos níveis só importa menos.</p>
+      </details>
+      <details>
+        <summary>Existe uma edição em português?</summary>
+        <p class="a">Ainda não: com a interface em português, os cartões e as lições ficam em inglês. O alemão é a edição completa. <b>Japonês, chinês simplificado, russo e espanhol</b> perguntam no idioma e pedem a resposta em inglês, com a tradução a uma tecla de distância e as lições no idioma — e cada um traz também uma edição bônus toda no idioma, em beta, com áudio em inglês e sem exercícios. A <a href="#editions">seção de idiomas</a> acima diz exatamente o que cada um oferece.</p>
+      </details>
+      <details>
+        <summary>Posso ver os cartões antes de comprar?</summary>
+        <p class="a">As listas de cartões e as lições de referência dos pacotes do FlashBoss estão neste site, gratuitas e imprimíveis, e há uma <a href="https://flashboss-demo.pages.dev/">luta contra o chefe jogável</a> se você quiser ver a mecânica antes de tudo.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- PARTII-TBD: The Guide Part II — 927 cards, three tiers (Grimoire, Bestiary,
+       Treasury), bilingual English and German, item 1318030. Written but NOT
+       released; add a card here and a line in the FAQ the day its depot is live. -->
+
+  <section class="final wrap reveal">
+    <h2>Saiba de cor.</h2>
+    <p>1.205 cartões, 62 grupos e uma luta contra o chefe em cada um deles.</p>
+    <a class="btn warm" href="https://store.steampowered.com/app/4564340/?utm_source=website-guide&l=brazilian" target="_blank" rel="noopener">The Guide na Steam →</a>
+  </section>
+
+</main>
+
+<footer>
+  <p class="legal">Compatível com 5E. Feito a partir do System Reference Document 5.2. O FlashBoss não é afiliado a nenhuma editora de regras, nem endossado ou patrocinado por alguma.</p>
+  <span class="footer-links">
+    <a href="home.pt.html">início</a><span class="div">·</span>
+    <a href="packs.pt.html">pacotes</a><span class="div">·</span>
+    <a href="lessons.pt.html">lições</a><span class="div">·</span>
+    <a href="voices.pt.html">vozes</a>
+  </span>
+</footer>
+
+<script>
+(function(){
+  var sw=document.querySelector('.lang-switch'); if(!sw) return;
+  var btn=sw.querySelector('.lang-toggle'), menu=sw.querySelector('.lang-menu');
+  function close(){ menu.hidden=true; btn.setAttribute('aria-expanded','false'); }
+  btn.addEventListener('click', function(e){ e.stopPropagation(); var o=menu.hidden; menu.hidden=!o; btn.setAttribute('aria-expanded', String(o)); });
+  document.addEventListener('click', function(e){ if(!sw.contains(e.target)) close(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+})();
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e);});
+})();
+</script>
+</body>
+</html>

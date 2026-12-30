@@ -1,0 +1,756 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Etimologi Bahasa Inggris: Kartu Belajar German Roots | FlashBoss</title>
+<meta name="description" content="Pelajari etimologi bahasa Inggris dari lapisan tertuanya: 1.000 kata Anglo-Saxon, dari awalan asli dan kata majemuk sampai phrasal verb, dalam kartu belajar dengan pertarungan bos.">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://odiin2024.github.io/flashboss-site/german-roots.id.html">
+<link rel="alternate" hreflang="en" href="https://odiin2024.github.io/flashboss-site/german-roots.html">
+<link rel="alternate" hreflang="de" href="https://odiin2024.github.io/flashboss-site/german-roots.de.html">
+<link rel="alternate" hreflang="es" href="https://odiin2024.github.io/flashboss-site/german-roots.es.html">
+<link rel="alternate" hreflang="ja" href="https://odiin2024.github.io/flashboss-site/german-roots.ja.html">
+<link rel="alternate" hreflang="zh" href="https://odiin2024.github.io/flashboss-site/german-roots.zh.html">
+<link rel="alternate" hreflang="ru" href="https://odiin2024.github.io/flashboss-site/german-roots.ru.html">
+<link rel="alternate" hreflang="pt" href="https://odiin2024.github.io/flashboss-site/german-roots.pt.html">
+<link rel="alternate" hreflang="id" href="https://odiin2024.github.io/flashboss-site/german-roots.id.html">
+<link rel="alternate" hreflang="x-default" href="https://odiin2024.github.io/flashboss-site/german-roots.html">
+
+<!-- House font. If self-hosting, swap this for your local JetBrains Mono. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+
+<style>
+/* ============================================================
+   FlashBoss — German Roots page
+   Sibling to latin-roots.html / norman-roots.html. Same phosphor-
+   terminal chrome. The Latin page enacts OPAQUE -> LEGIBLE; the
+   Norman page enacts GROUND -> COURT. This one enacts Blake's
+   INNOCENCE -> EXPERIENCE: it opens pale and fresh — the first
+   words a child learns, the green-screen dawn — and deepens into
+   warm gold heartwood, the old tongue underneath everything.
+   The oldest layer, rendered in the oldest phosphor: green.
+   "Wordhord onleac."
+
+   TUNE THESE FIRST:
+   --root / --affix  -> the two-colour legend (plain word / native bolt).
+   --steam-url       -> set in the CTA links below (app 4475060).
+   Hero background: home.png (the house lamplit-classroom splash,
+   shared with home / packs / resources, darkened by the ::after
+   wash). Falls back to a dark green solid if that file is absent.
+   ============================================================ */
+:root{
+  --mono: 'JetBrains Mono', ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace;
+
+  /* two-colour teaching legend. The plain root word reads green —
+     fresh, alive, already yours; the bit that bolts on reads gold.
+     RETUNE to the game's palette. */
+  --root:#83b6dd;    /* fresh green — the plain root word */
+  --affix:#e0a93f;   /* warm gold  — prefix, ending, or particle */
+
+  /* INNOCENCE palette (top of page) — pale, fresh, the green dawn */
+  --in-bg:#100d08;
+  --in-ink:#ecdcb6;
+  --in-dim:#b3a075;
+  --in-accent:#83b6dd;   /* spring green — the first words */
+
+  /* EXPERIENCE palette (bottom of page) — deep, weathered heartwood */
+  --ex-bg:#171421;
+  --ex-ink:#ecdcb6;
+  --ex-dim:#b3a075;
+  --ex-accent:#e0a93f;   /* deep gold — the old root, the word-hoard */
+
+  /* FlashBoss blue — the manual's link/button accent */
+  --fb-blue:#83b6dd;
+
+  /* mood: 0 = innocence, 1 = experience. Driven by scroll. */
+  --mood:0;
+
+  --line: color-mix(in oklab, #3a3120, #3a3120 calc(var(--mood) * 100%));
+}
+
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:var(--mono);
+  background:#100d08; /* fallback */
+  background:color-mix(in oklab, var(--in-bg), var(--ex-bg) calc(var(--mood) * 100%));
+  color:
+    color-mix(in oklab, var(--in-ink), var(--ex-ink) calc(var(--mood) * 100%));
+  line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+  transition:background 120ms linear, color 120ms linear;
+  overflow-x:hidden;
+}
+
+/* CRT scanline + grain overlay */
+.overlay{
+  position:fixed; inset:0; pointer-events:none; z-index:9999;
+  background:
+    repeating-linear-gradient(
+      to bottom,
+      rgba(0,0,0,0) 0px,
+      rgba(0,0,0,0) 2px,
+      rgba(0,0,0,.045) 3px,
+      rgba(0,0,0,0) 4px);
+  mix-blend-mode:multiply;
+}
+.vignette{
+  position:fixed; inset:0; pointer-events:none; z-index:9998;
+  background:radial-gradient(120% 90% at 50% 35%, transparent 55%, rgba(0,0,0,.55) 100%);
+}
+
+.wrap{max-width:880px; margin:0 auto; padding:0 24px;}
+.accent{color:color-mix(in oklab, var(--in-accent), var(--ex-accent) calc(var(--mood)*100%));}
+.rt{color:var(--root);} .af{color:var(--affix);}
+
+/* ---- nav ---- */
+nav{
+  display:flex; align-items:center;
+  padding:18px 24px; font-size:13px; letter-spacing:.04em;
+  border-bottom:1px solid var(--line);
+}
+nav .brand{font-weight:500; letter-spacing:.1em; color:var(--in-dim); margin-right:auto;}
+nav .brand a, nav .brand .sep{color:var(--in-dim); text-decoration:none;}
+nav .brand a:hover{color:var(--in-ink);}
+nav .brand .here{font-weight:800; color:var(--in-ink);}
+nav .brand .logo{font-weight:800; letter-spacing:.18em; color:var(--in-ink);}
+nav .brand .logo:hover{color:var(--in-accent);}
+nav .brand .pipe{color:var(--in-dim); margin:0 11px;}
+.nav-mobile{display:none;}
+.nav-mobile a{color:inherit; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:.08em; opacity:.85;}
+.nav-mobile a:hover{opacity:1; color:var(--in-accent);}
+@media(max-width:640px){ nav .brand, nav .links{display:none;} .nav-mobile{display:flex; flex:1; justify-content:space-between; align-items:center;} .nav-mobile .r{display:flex; gap:18px;} }
+nav .links a{ color:inherit; text-decoration:none; opacity:.7; margin-left:22px; }
+nav .links a:hover{opacity:1; text-decoration:underline; text-underline-offset:4px;}
+nav .links a.steam{font-weight:800; opacity:1; color:var(--in-ink);}
+nav .lang-switch{position:relative; margin-left:22px;}
+nav .lang-toggle{display:inline-flex; align-items:center; gap:5px; font-family:var(--mono); font-size:12px; font-weight:700; letter-spacing:.1em; color:var(--in-ink); background:var(--in-bg); border:1px solid var(--in-dim); padding:5px 8px; line-height:1; cursor:pointer;}
+nav .lang-toggle:hover, nav .lang-toggle[aria-expanded="true"]{background:var(--in-ink); color:var(--in-bg);}
+nav .lang-caret{font-size:8px; line-height:1; transition:transform .15s ease;}
+nav .lang-toggle[aria-expanded="true"] .lang-caret{transform:rotate(180deg);}
+nav .lang-menu{position:absolute; top:calc(100% + 5px); right:0; margin:0; padding:4px; list-style:none; background:var(--in-bg); border:1px solid var(--in-dim); min-width:120px; z-index:50;}
+nav .lang-menu[hidden]{display:none;}
+nav .lang-menu li{margin:0; padding-left:0; position:static;}
+nav .lang-menu li::before{content:none;}
+nav .lang-menu a{display:block; font-family:var(--mono); font-size:12px; letter-spacing:.06em; color:var(--in-ink); text-decoration:none; padding:7px 10px; white-space:nowrap; opacity:1; margin:0;}
+nav .lang-menu a:hover{background:var(--in-ink); color:var(--in-bg); text-decoration:none;}
+nav .lang-menu a[aria-current="true"]{color:var(--in-accent);}
+nav .lang-menu a[aria-current="true"]:hover{color:var(--in-bg);}
+
+/* ---- reveal on scroll ---- */
+.reveal{opacity:0; transform:translateY(14px); transition:opacity .7s ease, transform .7s ease;}
+.reveal.in{opacity:1; transform:none;}
+
+/* ---- HERO ---- */
+.hero{position:relative; padding:84px 0 36px; overflow:hidden;}
+.hero::before{content:""; position:absolute; inset:0; z-index:0;
+  background:#100d08 url('english.webp') center 30% / cover no-repeat;}
+.hero::after{content:""; position:absolute; inset:0; z-index:1;
+  background:linear-gradient(180deg, rgba(15,20,16,.58) 0%, rgba(15,20,16,.82) 55%, #100d08 100%);}
+.hero .wrap{position:relative; z-index:2;}
+.kicker{
+  font-size:12px; letter-spacing:.32em; text-transform:uppercase;
+  color:var(--in-dim); opacity:.9; margin-bottom:26px;
+}
+.kicker b{color:var(--in-accent); font-weight:700;}.hero h1, .hero .h1{
+  font-size:clamp(44px, 11vw, 104px);
+  line-height:.92; margin:0; font-weight:800; letter-spacing:-.01em;
+}.hero h1 .small, .hero .h1 .small{display:block; font-size:.30em; letter-spacing:.42em; font-weight:500; opacity:.6; margin-top:18px;}
+.cursor{
+  display:inline-block; width:.6em; height:1em; vertical-align:-.08em;
+  background:color-mix(in oklab, var(--in-accent), transparent 30%); margin-left:.12em;
+  animation:blink 1.05s steps(1) infinite;
+}
+@keyframes blink{50%{opacity:0;}}
+.hero .tagline{
+  font-size:clamp(17px,2.7vw,23px); max-width:44ch; margin:30px 0 0;
+  color:var(--in-ink); font-weight:500;
+}
+.hero .sig{
+  font-size:13px; letter-spacing:.24em; text-transform:uppercase;
+  color:var(--in-accent); margin:14px 0 0; opacity:.9;
+}
+.hero .lede{
+  font-size:clamp(15px,2.2vw,18px); max-width:52ch; margin:24px 0 0;
+  color:var(--in-dim);
+}
+.hero .lede b{color:var(--in-ink); font-weight:700;}
+.hero .lede .rt{color:var(--root); font-weight:700;}
+.hero .lede .af{color:var(--affix); font-weight:700;}
+
+.btn{
+  display:inline-block; margin-top:40px;
+  font-family:var(--mono); font-size:14px; font-weight:700; letter-spacing:.08em;
+  color:#100d08; background:color-mix(in oklab, var(--in-accent), transparent 22%);
+  padding:14px 26px; text-decoration:none; border:0;
+  box-shadow:6px 6px 0 color-mix(in oklab, var(--in-accent), #000 60%);
+  transition:transform .12s ease, box-shadow .12s ease;
+}
+.btn:hover{transform:translate(-2px,-2px); box-shadow:8px 8px 0 color-mix(in oklab, var(--in-accent), #000 60%);}
+.btn:active{transform:translate(3px,3px); box-shadow:2px 2px 0 color-mix(in oklab, var(--in-accent), #000 60%);}
+.hero .actions{display:grid; grid-template-columns:repeat(3,1fr); gap:9px; margin-top:40px; max-width:520px;}
+.hero .actions .btn{margin-top:0; width:100%; padding:13px 6px; text-align:center; font-size:clamp(11px,3.2vw,14px); letter-spacing:.01em; white-space:nowrap;}
+.btn.warm{color:#171421; background:var(--ex-accent);
+  box-shadow:6px 6px 0 color-mix(in oklab, var(--ex-accent), #000 60%);}
+.btn.warm:hover{box-shadow:8px 8px 0 color-mix(in oklab, var(--ex-accent), #000 60%);}
+
+/* ---- section frame (box-drawing) ---- */
+section{padding:64px 0;}
+section.wrap{padding-top:64px; padding-bottom:64px;}  /* .wrap's padding:0 24px outranks section{}; without this every wrapped section lost its spacing and the frame tags sat on the text above */
+.hero + section{padding-top:48px;}
+.frame{
+  border:1px solid var(--line);
+  position:relative;
+  padding:34px 30px 32px;
+}
+.frame > .tag{
+  position:absolute; top:-12px; left:22px;
+  background:color-mix(in oklab, var(--in-bg), var(--ex-bg) calc(var(--mood)*100%));
+  padding:4px 12px; line-height:1; font-size:11px; letter-spacing:.3em; text-transform:uppercase;
+  color:color-mix(in oklab, var(--in-accent), var(--ex-accent) calc(var(--mood)*100%));
+}
+h2{
+  font-size:clamp(26px,5vw,40px); margin:0 0 8px; font-weight:800; letter-spacing:-.01em;
+}
+section > .reveal:not(.frame) > h2{margin-top:24px;}
+.sub{color:var(--in-dim); font-size:14px; letter-spacing:.04em; margin:0 0 26px;}
+p.body{font-size:16px; max-width:62ch; margin:0 0 18px;
+  color:color-mix(in oklab, var(--in-ink), var(--ex-ink) calc(var(--mood)*100%));}
+p.body b{color:color-mix(in oklab, var(--in-accent), var(--ex-accent) calc(var(--mood)*100%));}
+p.body .rt{color:var(--root); font-weight:700;}
+p.body .af{color:var(--affix); font-weight:700;}
+.oe{font-style:italic; opacity:.95;}
+
+/* ---- the two movements: what you learned first / how it builds ---- */
+.movements{display:grid; grid-template-columns:1fr 1fr; gap:0; border:1px solid var(--line);}
+.mv{padding:30px 26px;}
+.mv:first-child{border-right:1px solid var(--line); background:rgba(131,182,221,.05);}
+.mv:last-child{background:rgba(224,169,63,.05);}
+.mv .h{font-size:12px; letter-spacing:.3em; text-transform:uppercase; margin-bottom:14px;}
+.mv.first .h{color:var(--root);}
+.mv.build .h{color:var(--affix);}
+.mv p{font-size:14.5px; margin:0;}
+@media(max-width:640px){
+  .movements{grid-template-columns:1fr;}
+  .mv:first-child{border-right:0; border-bottom:1px solid var(--line);}
+}
+
+/* ---- DECOMPOSITION demo: tap a word, it comes apart into real words ---- */
+.legend{display:flex; gap:20px; flex-wrap:wrap; font-size:12px; margin:0 0 24px; color:var(--in-dim);}
+.legend span{display:inline-flex; align-items:center; gap:7px;}
+.legend i{width:11px; height:11px; display:inline-block;}
+.legend .lrt{background:var(--root);} .legend .laf{background:var(--affix);}
+
+.decomps{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+@media(max-width:640px){.decomps{grid-template-columns:1fr;}}
+.decomp{
+  border:1px solid var(--line); padding:22px 20px 18px; cursor:pointer;
+  background:rgba(255,255,255,.015); transition:border-color .15s ease, background .15s ease;
+}
+.decomp:hover{border-color:color-mix(in oklab, var(--in-accent), var(--ex-accent) calc(var(--mood)*100%));}
+.decomp .whole{font-size:26px; font-weight:800; letter-spacing:.01em; transition:opacity .25s ease;}
+.decomp .whole .rt{color:var(--root);} .decomp .whole .af{color:var(--affix);}
+.decomp .gloss-top{font-size:12.5px; color:var(--in-dim); margin-top:4px; font-style:italic;}
+.decomp .parts{
+  display:flex; flex-wrap:wrap; gap:6px; margin-top:14px;
+  max-height:0; overflow:hidden; opacity:0;
+  transition:max-height .35s ease, opacity .3s ease, margin-top .3s ease;
+}
+.decomp.split .parts{max-height:260px; opacity:1;}
+.decomp.split .whole{opacity:.28;}
+.decomp .m{
+  display:inline-flex; flex-direction:column; align-items:flex-start;
+  border:1px solid currentColor; padding:6px 9px; line-height:1.2;
+  font-weight:800; font-size:16px;
+}
+.decomp .m i{font-style:normal; font-weight:500; font-size:10.5px; letter-spacing:.04em; opacity:.85; margin-top:3px;}
+.decomp .m.rt{color:var(--root);} .decomp .m.af{color:var(--affix);}
+.decomp .sum{
+  font-size:13px; color:var(--ex-accent); margin-top:14px; font-weight:500;
+  max-height:0; overflow:hidden; opacity:0; transition:max-height .35s ease, opacity .3s ease, margin-top .3s ease;
+}
+.decomp.split .sum{max-height:140px; opacity:1; margin-top:14px;}
+.decomp .hint{font-size:10px; letter-spacing:.2em; text-transform:uppercase; opacity:.45; margin-top:14px;}
+.decomp.split .hint{opacity:0;}
+
+/* ---- the prefix toolkit (console table) ---- */
+.console{
+  border:1px solid var(--line); font-size:13.5px;
+  background:rgba(224,169,63,.03);
+}
+.console .head{
+  display:flex; justify-content:space-between; padding:12px 18px;
+  border-bottom:1px solid var(--line); font-size:11px; letter-spacing:.18em; text-transform:uppercase;
+  color:var(--affix);
+}
+.console .row{display:grid; grid-template-columns:max-content 1fr; border-bottom:1px dashed var(--line);}
+.console .row:last-child{border-bottom:0;}
+.console .row > div{padding:11px 18px;}
+.console .row .k{border-right:1px dashed var(--line); color:var(--affix); font-weight:800; min-width:7ch;}
+.console .row .v{color:color-mix(in oklab, var(--in-ink), var(--ex-ink) 60%);}
+.console .row .v b{color:var(--in-ink); font-weight:700;}
+@media(max-width:560px){
+  .console .row{grid-template-columns:1fr;}
+  .console .row .k{border-right:0; border-bottom:1px dashed var(--line);}
+}
+
+/* ---- root family / cognate bridge ---- */
+.family{border:1px solid var(--line); background:rgba(131,182,221,.03); padding:26px 24px;}
+.family + .family{margin-top:16px;}
+.family .stem{display:flex; align-items:baseline; gap:14px; flex-wrap:wrap; margin-bottom:6px;}
+.family .stem .glyph{font-size:28px; font-weight:800; letter-spacing:.01em;}
+.family .stem .glyph .rt{color:var(--root);} .family .stem .glyph .af{color:var(--affix);}
+.family .stem .mean{font-size:14px; color:var(--in-dim); letter-spacing:.02em;}
+.family .fan{display:flex; flex-wrap:wrap; gap:10px; margin-top:18px;}
+.pair{display:inline-flex; align-items:center; border:1px solid var(--line);}
+.pair .w{padding:6px 11px; font-size:13.5px; font-weight:800;}
+.pair .w.rt{color:var(--root);}
+.pair .w.af{color:var(--affix);}
+.pair .arr{padding:0 3px; font-size:11px; color:var(--in-dim); opacity:.7;}
+.family .note{font-size:13px; color:var(--in-dim); margin:18px 0 0; max-width:62ch;}
+.family .note b{color:color-mix(in oklab, var(--in-ink), var(--ex-ink) calc(var(--mood)*100%)); font-weight:700;}
+
+/* ---- depth ladder ---- */
+.ladder{list-style:none; margin:0; padding:0; counter-reset:tier;}
+.ladder li{
+  counter-increment:tier;
+  border-left:2px solid var(--line);
+  padding:16px 0 16px 26px; margin-left:8px;
+  position:relative;
+}
+.ladder li::before{
+  content:"T" counter(tier);
+  position:absolute; left:-15px; top:16px;
+  background:color-mix(in oklab, var(--in-bg), var(--ex-bg) calc(var(--mood)*100%));
+  font-size:11px; font-weight:700; letter-spacing:.05em; padding:2px 0;
+  color:color-mix(in oklab, var(--in-accent), var(--ex-accent) calc(var(--mood)*100%));
+}
+.ladder .wd{font-weight:700;}
+.ladder li:nth-child(1) .wd{font-size:15px;}
+.ladder li:nth-child(2) .wd{font-size:16px;}
+.ladder li:nth-child(3) .wd{font-size:17px;}
+.ladder li:nth-child(4) .wd{font-size:18px;}
+.ladder li:nth-child(5) .wd{font-size:19px; font-weight:800;}
+.ladder .df{display:block; color:var(--in-dim); font-size:13px; margin-top:5px;}
+
+/* ---- packs (Roots Series) ---- */
+.packs{display:grid; grid-template-columns:repeat(4,1fr); gap:0; border:1px solid var(--line);}
+@media(max-width:720px){.packs{grid-template-columns:1fr 1fr;}}
+@media(max-width:460px){.packs{grid-template-columns:1fr;}}
+.pack{padding:22px 18px; border-right:1px solid var(--line);}
+.pack:last-child{border-right:0;}
+.pack .n{font-size:16px; font-weight:800;}
+.pack .lvl{font-size:11px; letter-spacing:.04em; color:var(--in-dim); margin:4px 0 10px;}
+.pack p{font-size:12.5px; color:var(--in-dim); margin:0;}
+.pack .here{display:inline-block; font-size:10px; letter-spacing:.16em; text-transform:uppercase;
+  color:var(--ex-accent); border:1px solid var(--ex-accent); padding:3px 8px; margin-top:10px;}
+.pack .soon{display:inline-block; font-size:10px; letter-spacing:.16em; text-transform:uppercase;
+  color:var(--in-dim); border:1px solid var(--in-dim); padding:3px 8px; margin-top:10px;}
+a.pack{text-decoration:none; color:inherit; display:block; transition:background .15s ease, border-color .15s ease;}
+a.pack:hover{background:rgba(131,182,221,.06); border-color:var(--in-accent);}
+@media(max-width:720px){.pack{border-bottom:1px solid var(--line);} }
+
+/* ---- method ---- */
+.method dl{display:grid; grid-template-columns:max-content 1fr; gap:14px 22px; margin:0;}
+.method dt{font-weight:700; color:var(--ex-accent); white-space:nowrap;}
+@media (max-width:560px){.method dt{white-space:normal;}}  /* a long term (Интервальное повторение по Фибоначчи) pushed the phone page sideways */
+.method .frame > .tag{color:var(--ex-accent);}
+.method dd{margin:0; font-size:14.5px; color:var(--in-dim);}
+@media(max-width:560px){.method dl{grid-template-columns:1fr; gap:4px 0;} .method dd{margin-bottom:14px;}}
+
+/* ---- final CTA ---- */
+.final{text-align:center; padding:90px 0 100px;}
+.final h2{font-size:clamp(28px,6vw,52px);}
+.final p{color:var(--ex-dim); max-width:48ch; margin:14px auto 30px; font-size:15px;}
+
+footer{
+  border-top:1px solid var(--line); padding:28px 24px;
+  font-size:12px; color:var(--ex-dim); text-align:center; letter-spacing:.04em;
+}
+footer .epi{font-style:italic; opacity:.78; max-width:52ch; margin:0 auto 12px;}
+footer .epi-cite{font-style:normal; font-size:11px; letter-spacing:.12em; text-transform:uppercase; opacity:.75; display:inline-block; margin-top:8px;}
+footer .footer-links{display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap;}
+footer .footer-links a{color:inherit; text-decoration:none; opacity:.75; letter-spacing:.04em;}
+footer .footer-links a:hover{opacity:1; text-decoration:underline; text-underline-offset:4px;}
+footer .footer-links .div{opacity:.4;}
+
+.pairline{margin:0 0 18px;}
+.hublink{font-size:13px; color:var(--in-dim); margin:18px 0 0; letter-spacing:.01em;}
+.hublink a{font-weight:700;}
+:where(a){color:inherit; text-decoration-color:currentColor;}  /* unstyled links inherit the text colour instead of browser blue (~2:1 on this background); zero specificity, so any page rule wins */
+</style>
+<!-- LEARNH1:start -->
+<style>
+.hero h1.learn{font-size:13px; line-height:1.45; letter-spacing:.22em; text-transform:uppercase; font-weight:700; margin:0 0 14px; opacity:.85;}
+.hero h1.learn::before,.hero h1.learn::after{content:none;}
+</style>
+<!-- LEARNH1:end -->
+<!-- FBNAV:start (scripts/stamp_nav.py — edit there, not here) -->
+<style>
+nav.fbnav{display:flex; align-items:center; gap:10px 22px; flex-wrap:wrap;}
+nav.fbnav .fb-logo{color:inherit; text-decoration:none; font-weight:800; letter-spacing:.18em;}
+nav.fbnav .fb-crumbs{display:flex; align-items:baseline; flex-wrap:wrap; gap:0; font-size:13px; letter-spacing:.04em;}
+nav.fbnav .fb-crumbs a:not(.fb-logo){color:inherit; text-decoration:none; opacity:.72;}
+nav.fbnav .fb-crumbs a:not(.fb-logo):hover{opacity:1;}
+nav.fbnav .fb-pipe{opacity:.4; margin:0 10px;}
+nav.fbnav .fb-sep{opacity:.45; margin:0 .5em;}
+nav.fbnav .fb-here{opacity:1;}
+nav.fbnav .fb-links{display:flex; align-items:center; gap:8px 20px; flex-wrap:wrap; margin-left:auto;}
+nav.fbnav .fb-links a{color:inherit; text-decoration:none; opacity:.72; font-size:13px; letter-spacing:.04em; white-space:nowrap;}
+nav.fbnav .fb-links a:hover{opacity:1;}
+nav.fbnav .fb-links a[aria-current]{opacity:1; text-decoration:underline; text-underline-offset:5px;}
+nav.fbnav a.fb-steam{opacity:1; text-decoration:none; font-size:13px; letter-spacing:.04em; color:#100d08; background:#e0a93f; padding:4px 11px; border-radius:3px; font-weight:700;}
+nav.fbnav a.fb-steam:hover{background:#ecbd5c;}
+nav.fbnav .fb-steam-m{display:none;}
+nav.fbnav .lang-switch{margin-left:0;}
+@media (max-width:700px){
+  nav.fbnav .fb-links{order:3; width:100%; margin-left:0; gap:6px 16px;}
+  nav.fbnav .fb-links .fb-steam{display:none;}
+  nav.fbnav .fb-crumbs .fb-pipe, nav.fbnav .fb-crumbs a:not(.fb-logo), nav.fbnav .fb-crumbs .fb-sep, nav.fbnav .fb-crumbs .fb-here{display:none;}
+  nav.fbnav .fb-steam-m{display:inline-block; margin-left:auto;}
+}
+</style>
+<!-- FBNAV:end -->
+</head>
+<body>
+<div class="overlay"></div>
+<div class="vignette"></div>
+
+<nav class="fbnav">
+  <span class="fb-crumbs"><a class="fb-logo" href="index.id.html">FLASHBOSS</a><span class="fb-pipe">|</span><a href="home.id.html">beranda</a><span class="fb-sep"> · </span><a href="packs.id.html">paket</a><span class="fb-sep"> · </span><span class="fb-here">German Roots</span></span>
+  <span class="fb-links">
+    <a href="home.id.html">beranda</a>
+    <a href="packs.id.html" aria-current="page">paket</a>
+    <a href="wordlists.id.html">daftar kata</a>
+    <a href="lessons.id.html">pelajaran</a>
+    <a href="manual/">panduan</a>
+    <a class="fb-extra" href="resources.id.html">sumber belajar</a>
+    <a class="fb-steam" href="https://store.steampowered.com/app/4475060/FlashBoss__German_Roots/?utm_source=website-german-roots&l=indonesian" target="_blank" rel="noopener">steam</a>
+  </span>
+  <a class="fb-steam fb-steam-m" href="https://store.steampowered.com/app/4475060/FlashBoss__German_Roots/?utm_source=website-german-roots&l=indonesian" target="_blank" rel="noopener">steam</a>
+  <div class="lang-switch">
+    <button class="lang-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Pilih bahasa">ID<span class="lang-caret">▾</span></button>
+    <ul class="lang-menu" hidden>
+      <li><a href="german-roots.html">English</a></li>
+      <li><a href="german-roots.de.html">Deutsch</a></li>
+      <li><a href="german-roots.es.html">Español</a></li>
+      <li><a href="german-roots.ja.html">日本語</a></li>
+      <li><a href="german-roots.zh.html">简体中文</a></li>
+      <li><a href="german-roots.ru.html">Русский</a></li>
+      <li><a href="german-roots.pt.html">Português</a></li>
+      <li><a href="german-roots.id.html" aria-current="true">Bahasa Indonesia</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="wrap">
+      <p class="kicker reveal">Seri Roots · <b>German</b></p>
+      <h1 class="learn reveal">Pelajari akar Jermanik bahasa Inggris</h1>
+      <p class="h1 reveal" aria-hidden="true">German Roots<span class="cursor"></span></p>
+      <p class="tagline reveal">Separuh bahasa Inggris yang dipakai untuk berpikir.</p>
+      <p class="sig reveal">Dengarkan · Baca · Ulangi · Nilai · Bertarung</p>
+      <p class="lede reveal">Kata-kata yang keluar tanpa dipikir — <b>house, drink, fight, begin</b> — adalah yang tertua dalam bahasa Inggris, lapisan yang sudah ada sebelum 1066. Pendek, lugas, dan bisa dirakit: gabungkan dua menjadi <span class="rt">house</span><span class="af">hold</span> dan <span class="af">fore</span><span class="rt">cast</span>, pasang akhiran menjadi <span class="rt">king</span><span class="af">dom</span> dan <span class="rt">fear</span><span class="af">less</span>. Pelajari cara bagian-bagiannya mengunci, dan inti bahasa Inggris sehari-hari terbuka seperti engsel.</p>
+      <div class="actions reveal">
+        <a class="btn" href="wordlists.id.html?lang=English&amp;set=German%20Roots">Daftar kata</a>
+        <a class="btn" href="lessons.id.html?lang=English&amp;set=German%20Roots">Pelajaran</a>
+        <a class="btn" href="https://flashboss-demo.pages.dev/">Coba demonya</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- THE ARGUMENT -->
+  <section class="wrap">
+    <div class="frame">
+      <span class="tag">lapisan tertua</span>
+      <h2>Kata-kata yang sudah ada di sana</h2>
+      <p class="sub">Sebelum bahasa Prancis, sebelum bahasa Latin — batuan dasar Jermanik bahasa Inggris.</p>
+      <p class="body">Sebelum 1066 bahasa Inggris adalah bahasa Jermanik, dan kata-kata yang bertahan darinya masih menjadi kata yang pertama dipakai: <b>house, drink, eat, fight, begin, understand</b>. Pendek. Konkret. Kata-kata yang dipelajari anak-anak, kata-kata untuk berpikir, kata-kata yang berbobot tanpa perlu usaha.</p>
+      <p class="body">Lapisan ini juga yang paling produktif. Bahasa Inggris Jermanik membangun dengan mengaitkan kata utuh — <span class="rt">break</span><span class="af">through</span>, <span class="af">under</span><span class="rt">stand</span>, <span class="rt">week</span><span class="rt">end</span> — dan dengan memasang perangkat kecil bagian asli: awalan <b>fore-, over-, un-, mis-</b> dan akhiran <b>-ness, -dom, -hood, -ful</b>. Tambahkan phrasal verb — <b>give up, find out, get over</b>, keputusasaan setiap pelajar — dan kamu memegang mesin di balik sebagian besar bahasa Inggris sehari-hari.</p>
+
+      <div class="movements reveal">
+        <div class="mv first">
+          <div class="h">Yang dipelajari lebih dulu</div>
+          <p>house, drink, fight. Kata-kata sederhana dan awal — separuh bahasa Inggris yang tidak pernah perlu dipelajari penutur aslinya.</p>
+        </div>
+        <div class="mv build">
+          <div class="h">Cara membangunnya</div>
+          <p>Kaitkan satu dengan lainnya, pasang akhiran aslinya, tambahkan partikel — dan inti kecil yang tua itu menghasilkan separuh isi kamus.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DECOMPOSITION DEMO -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Kata yang terbuat dari kata</span>
+      <h2>Sebuah kata adalah rakitan</h2>
+      <p class="sub">Bahasa Inggris Jermanik membangun dari bagian-bagian sederhana. Ketuk salah satu untuk membongkarnya.</p>
+      <div class="legend">
+        <span><i class="lrt"></i> akar — kata sederhananya, biasanya yang sudah kamu kenal</span>
+        <span><i class="laf"></i> imbuhan atau partikel — bagian asli yang dipasangkan</span>
+      </div>
+      <div class="decomps">
+        <div class="decomp reveal">
+          <div class="whole"><span class="af">under</span><span class="rt">stand</span></div>
+          <div class="gloss-top">menangkap makna sesuatu</div>
+          <div class="parts">
+            <span class="m af">under<i>di antara, di bawah</i></span>
+            <span class="m rt">stand<i>berdiri</i></span>
+          </div>
+          <div class="sum">Metafora yang halus karena sering dipakai: berdiri di tengah-tengah sesuatu, entah bagaimana, berarti memahaminya.</div>
+          <div class="hint">ketuk untuk membongkar</div>
+        </div>
+
+        <div class="decomp reveal">
+          <div class="whole"><span class="af">fore</span><span class="rt">cast</span></div>
+          <div class="gloss-top">mengatakan lebih dulu apa yang akan terjadi</div>
+          <div class="parts">
+            <span class="m af">fore<i>sebelum, di depan</i></span>
+            <span class="m rt">cast<i>melempar</i></span>
+          </div>
+          <div class="sum">Melemparkan pandangan ke depan. fore- yang sama membentuk foresee, foreword, foreboding.</div>
+          <div class="hint">ketuk untuk membongkar</div>
+        </div>
+
+        <div class="decomp reveal">
+          <div class="whole"><span class="rt">king</span><span class="af">dom</span></div>
+          <div class="gloss-top">negeri yang diperintah seorang raja</div>
+          <div class="parts">
+            <span class="m rt">king<i>sang penguasa</i></span>
+            <span class="m af">-dom<i>wilayah, keadaan</i></span>
+          </div>
+          <div class="sum">Satu akhiran, satu rak penuh nomina: freedom, wisdom, boredom, stardom — keadaan atau wilayah sesuatu.</div>
+          <div class="hint">ketuk untuk membongkar</div>
+        </div>
+
+        <div class="decomp reveal">
+          <div class="whole"><span class="rt">give</span> <span class="af">up</span></div>
+          <div class="gloss-top">berhenti mencoba; menyerah</div>
+          <div class="parts">
+            <span class="m rt">give<i>verba sederhana</i></span>
+            <span class="m af">up<i>partikel</i></span>
+          </div>
+          <div class="sum">Phrasal verb — verba sederhana ditambah kata kecil, dan maknanya berputar pada engselnya. give in, give out, give up: tiga cara menyerah yang berbeda.</div>
+          <div class="hint">ketuk untuk membongkar</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE PREFIX TOOLKIT -->
+  <section class="wrap">
+    <div class="reveal">
+      <h2>Baut-baut asli</h2>
+      <p class="sub">Segelintir awalan tua yang bisa dipasang pada hampir semua kata sederhana — dan mengubahnya.</p>
+      <div class="console">
+        <div class="head"><span>Awalan</span><span>Fungsinya</span></div>
+        <div class="row"><div class="k">fore-</div><div class="v"><b>sebelum, di depan</b> — forecast, foresee, foresight, forewarn</div></div>
+        <div class="row"><div class="k">over-</div><div class="v"><b>di atas; terlalu banyak</b> — overflow, overlook, overthrow, overpower</div></div>
+        <div class="row"><div class="k">under-</div><div class="v"><b>di bawah; terlalu sedikit</b> — understand, undertake, undergo, underdog</div></div>
+        <div class="row"><div class="k">out-</div><div class="v"><b>melampaui; mengungguli</b> — outdo, outlast, outweigh, outwit</div></div>
+        <div class="row"><div class="k">un-</div><div class="v"><b>pembalikan; membatalkan</b> — undo, uncover, unfold, unleash</div></div>
+        <div class="row"><div class="k">mis-</div><div class="v"><b>salah; buruk</b> — mistake, misjudge, misbehave, mistrust</div></div>
+        <div class="row"><div class="k">be-</div><div class="v"><b>sepenuhnya; menjadikan</b> — befriend, behold, bewitch, bewilder</div></div>
+        <div class="row"><div class="k">up-</div><div class="v"><b>ke atas; menjadi ada</b> — uphold, upgrade, upheaval, uprising</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COGNATE BRIDGE -->
+  <section class="wrap">
+    <div class="reveal">
+      <h2>Kata-kata yang sudah kamu kenal</h2>
+      <p class="sub">Kalau kamu sudah menguasai sebuah bahasa Jermanik, lapisan ini tidak pernah asing — ia sepupu yang belum diperkenalkan kepadamu.</p>
+
+      <div class="family">
+        <div class="stem">
+          <span class="glyph"><span class="rt">father</span> · <span class="af">Vater</span></span>
+          <span class="mean">bukan pinjaman — kata yang sama, terpisah selama 1.500 tahun</span>
+        </div>
+        <div class="fan">
+          <span class="pair"><span class="w rt">hand</span><span class="arr">≈</span><span class="w af">Hand</span></span>
+          <span class="pair"><span class="w rt">house</span><span class="arr">≈</span><span class="w af">Haus</span></span>
+          <span class="pair"><span class="w rt">water</span><span class="arr">≈</span><span class="w af">Wasser</span></span>
+          <span class="pair"><span class="w rt">drink</span><span class="arr">≈</span><span class="w af">trinken</span></span>
+          <span class="pair"><span class="w rt">book</span><span class="arr">≈</span><span class="w af">Buch</span></span>
+          <span class="pair"><span class="w rt">mother</span><span class="arr">≈</span><span class="w af">Mutter</span></span>
+          <span class="pair"><span class="w rt">daughter</span><span class="arr">≈</span><span class="w af">Tochter</span></span>
+        </div>
+        <p class="note">Kalau kamu menguasai bahasa Jerman, Belanda, atau salah satu bahasa Nordik, sebagian besar paket ini <b>sudah milikmu</b> — tinggal ditunjukkan sambungannya. Paket ini memperlihatkan para sepupunya dan mengubah leluhur bersama menjadi keuntungan yang tidak adil.</p>
+      </div>
+
+      <div class="family">
+        <div class="stem">
+          <span class="glyph"><span class="af">p</span> &rarr; <span class="rt">f</span></span>
+          <span class="mean">Hukum Grimm — pergeseran bunyi yang memisahkan rumpun Jermanik dari bahasa Latin</span>
+        </div>
+        <div class="fan">
+          <span class="pair"><span class="w af">pater</span><span class="arr">→</span><span class="w rt">father</span></span>
+          <span class="pair"><span class="w af">piscis</span><span class="arr">→</span><span class="w rt">fish</span></span>
+          <span class="pair"><span class="w af">ped-</span><span class="arr">→</span><span class="w rt">foot</span></span>
+          <span class="pair"><span class="w af">tres</span><span class="arr">→</span><span class="w rt">three</span></span>
+          <span class="pair"><span class="w af">cornu</span><span class="arr">→</span><span class="w rt">horn</span></span>
+          <span class="pair"><span class="w af">canis</span><span class="arr">→</span><span class="w rt">hound</span></span>
+        </div>
+        <p class="note">Satu hukum mengalir di bawah setiap kata seasal. <b>p</b> dalam bahasa Latin adalah <b>f</b> dalam bahasa Inggris; <b>t</b>-nya adalah <b>th</b>; <b>c</b> kerasnya adalah <b>h</b>. Begitu kamu mendengar pergeserannya, seluruh pohon keluarga menjadi jelas — dan paket Latin Roots mulai berima dengan yang ini.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPTH LADDER -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Lihat lapisannya makin dalam</span>
+      <h2>Dari kata pertama sampai lapisan terdalam</h2>
+      <p class="sub">Paket ini menempuh lima tingkat, T1 sampai T5 — dari kata yang pertama ditemui seorang anak sampai akar tua di bawah semuanya.</p>
+      <ol class="ladder">
+        <li class="reveal"><span class="wd">sunlight</span><span class="df">sun + light — kata majemuk paling sederhana, jelas bagi anak lima tahun</span></li>
+        <li class="reveal"><span class="wd">understand</span><span class="df">under + stand — kata sehari-hari dengan metafora yang sudah halus di dalamnya</span></li>
+        <li class="reveal"><span class="wd">freedom</span><span class="df">free + dom — abstraksi yang dibangun dari akhiran tua yang berarti “wilayah, keadaan”</span></li>
+        <li class="reveal"><span class="wd">wyrd</span><span class="df">kata Inggris Kuno untuk takdir; bertahan, sudah aus, sebagai kata modern “weird”</span></li>
+        <li class="reveal"><span class="wd">word-hoard</span><span class="df">wordhord — kenning Inggris Kuno untuk simpanan kata yang kamu bawa di dalam dirimu</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="wrap method">
+    <div class="frame reveal">
+      <span class="tag">Cara kata itu melekat</span>
+      <h2>Kartu belajar sebagai satu sistem terpadu</h2>
+      <dl>
+        <dt>Kartu</dt><dd>1.000 kata dalam 47 kelompok — setiap kartu membawa definisi, contoh kalimat, dan catatan pemakaian yang menempatkan kata itu dengan tepat. Dalam bahasa Inggris.</dd>
+        <dt>SRS Fibonacci</dt><dd>Nilai setiap kartu 0–5. Makin baik kamu mengenal sebuah kata, makin lama ia kembali — pengulangan berjarak dengan interval Fibonacci.</dd>
+        <dt>Pertarungan bos</dt><dd>Setiap kelompok — sebuah awalan, sekeluarga kata majemuk, sekumpulan phrasal verb — dijaga duel yang hanya bisa kamu menangkan bersama anggota-anggota tersulitnya.</dd>
+        <dt>Kelulusan</dt><dd>Taklukkan satu kelompok dan kartunya meninggalkan dek harianmu untuk selamanya. Deknya mengecil seiring kamu belajar.</dd>
+        <dt>Cara kata dibangun</dt><dd>Kalau sebuah kata berupa kata majemuk atau membawa awalan atau akhiran asli, catatannya menunjukkan bagian-bagiannya — jadi understand terurai menjadi under + stand.</dd>
+        <dt>Audio</dt><dd>Teks-ke-suara Piper yang jernih untuk setiap kata dan contoh kalimat.</dd>
+        <dt>Pelajaran</dt><dd>Pelajaran rujukan muncul di titik urutan tempat ia membuka jalan ke bacaan berikutnya.</dd>
+      </dl>
+    </div>
+  </section>
+
+
+  <!-- ENGLISH IN ENGLISH -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Imersi</span>
+      <h2>Bahasa Inggris diajarkan dalam bahasa Inggris</h2>
+      <dl>
+        <dt>Kartunya</dt><dd>Sepenuhnya dalam bahasa Inggris — kata utama, definisi, contoh kalimat, dan catatan pemakaian. Kamu menemui bahasa Inggris dalam bahasa Inggris, seperti kamu akan menemuinya di mana-mana.</dd>
+        <dt>Antarmukanya</dt><dd>FlashBoss sendiri tersedia dalam bahasa <b>Indonesia, Portugis, Inggris, Jerman, Spanyol, Rusia, Arab, Jepang, dan Tionghoa Sederhana</b>. Jelajahi gamenya dalam bahasa Indonesia sementara bahasa Inggris di kartunya tetap bahasa Inggris.</dd>
+        <dt>Britania atau Amerika</dt><dd><b>Lapisan Inggris Britania</b> mencakup semua paket bahasa Inggris. Mainkan yang ini dengan suara dan ejaan Britania kalau kamu lebih suka — kartunya membawa keduanya.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- ROOTS SERIES -->
+  <section class="wrap">
+    <div class="reveal">
+      <h2>Bagian dari Seri Roots</h2>
+      <p class="sub">Bentuk bahasa Inggris dan tetangganya, dibuat terlihat. Empat paket, <b>tanpa urutan</b> — mulailah dari lapisan yang paling dekat dengan bahasa yang sudah kamu kuasai; untuk yang ini, bahasa Belanda, Jerman, Frisia, atau salah satu bahasa Skandinavia.</p>
+      <p class="body pairline"><b>German Roots dan Norman Roots adalah pasangan di dalam kursus.</b> Keduanya adalah dua lapisan yang menjalin bahasa Inggris — yang dipertahankannya dari masa sebelum 1066, dan yang mendarat bersama Penaklukan Norman — dan keduanya berada di antara <b>English Advance</b> dan <b>English Adept</b>, yang gratis di game dasar.</p>
+      <div class="packs">
+        <a class="pack" href="https://store.steampowered.com/app/4475060/FlashBoss__German_Roots/?utm_source=website-german-roots&l=indonesian">
+          <div class="n">German Roots</div>
+          <div class="lvl">1.000 kata · 47 kelompok</div>
+          <p>Tulang punggung Jermanik bahasa Inggris sehari-hari — kata-kata yang sudah setengah kamu kenal.</p>
+          <span class="here">Kamu di sini</span>
+        </a>
+        <a class="pack" href="https://store.steampowered.com/app/4587720/FlashBoss__Norman_Roots/?utm_source=website-german-roots&l=indonesian">
+          <div class="n">Norman Roots</div>
+          <div class="lvl">1.000 kata · 48 kelompok</div>
+          <p>Bahasa Inggris yang kedua — tahun 1066 dan bahasa Prancis yang datang bersamanya.</p>
+        </a>
+        <a class="pack" href="https://store.steampowered.com/app/4475070/FlashBoss__Latin_Roots/?utm_source=website-german-roots&l=indonesian">
+          <div class="n">Latin Roots</div>
+          <div class="lvl">500 kartu = 1.000 kata · 30 kelompok</div>
+          <p>Bahasa Inggris yang dibangun dari bagian-bagiannya — lapisan klasik dan ilmiah, dirakit.</p>
+        </a>
+        <a class="pack" href="https://store.steampowered.com/app/4992480?utm_source=website-german-roots&l=indonesian">
+          <div class="n">Greek Roots</div>
+          <div class="lvl">1.000 kata · 56 kelompok</div>
+          <p>Kosakata sains, kedokteran, dan abstraksi — lapisan di atas Latin.</p>
+        </a>
+      </div>
+      <p class="hublink">Seluruh jalurnya — English Advance, German Roots, Norman Roots, English Adept, Latin Roots, Greek Roots — ada di <a href="immersion.id.html">sistem imersi bahasa Inggris</a>.</p>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final wrap reveal">
+    <h2>Pelajari kata-kata yang dipakai bahasa Inggris untuk berpikir.</h2>
+    <p>1.000 kata · 47 kelompok · awalan asli, kata majemuk, dan phrasal verb · cara setiap kata dibangun. Daftar kata lengkap, semua pelajaran rujukan, dan demo pertarungan bos yang bisa dimainkan ada di situs ini.</p>
+    <a class="btn warm" href="https://store.steampowered.com/app/4475060/FlashBoss__German_Roots/?utm_source=website-german-roots&l=indonesian">Dapatkan German Roots di Steam →</a>
+  </section>
+
+</main>
+
+<footer>
+  <p class="epi">“Wordhord onlēac.”<br>Ia membuka kunci simpanan katanya.<br><span class="epi-cite">— Beowulf, Inggris Kuno, sekitar abad ke-8–11</span></p>
+  <span class="footer-links">
+    <a href="home.id.html">beranda</a>
+    <span class="div">·</span>
+    <a href="packs.id.html">paket</a>
+    <span class="div">·</span>
+    <a href="manual/">panduan bermain (beta)</a>
+    <span class="div">·</span>
+    <a href="https://store.steampowered.com/app/4475060/FlashBoss__German_Roots/?utm_source=website-german-roots&l=indonesian">steam</a>
+  </span>
+</footer>
+
+<script>
+// Staggered reveal on scroll
+(function(){
+  var els = document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){ els.forEach(function(e){e.classList.add('in');}); return; }
+  var io = new IntersectionObserver(function(entries){
+    entries.forEach(function(en){
+      if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+    });
+  }, {threshold:.12, rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){ io.observe(e); });
+})();
+
+// Tap-to-split decomposition cards
+document.querySelectorAll('.decomp').forEach(function(d){
+  d.addEventListener('click', function(){ d.classList.toggle('split'); });
+});
+
+// Innocence -> Experience: drive --mood from scroll position
+(function(){
+  var root = document.documentElement, ticking = false;
+  function update(){
+    var max = document.body.scrollHeight - window.innerHeight;
+    var p = max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)) : 0;
+    root.style.setProperty('--mood', (p*p*(3-2*p)).toFixed(3));
+    ticking = false;
+  }
+  window.addEventListener('scroll', function(){
+    if(!ticking){ requestAnimationFrame(update); ticking = true; }
+  }, {passive:true});
+  update();
+})();
+</script>
+<script>
+// language dropdown: button toggles the menu; click-away / Esc closes it
+(function(){
+  var sw=document.querySelector('.lang-switch'); if(!sw) return;
+  var btn=sw.querySelector('.lang-toggle'), menu=sw.querySelector('.lang-menu');
+  function close(){ menu.hidden=true; btn.setAttribute('aria-expanded','false'); }
+  btn.addEventListener('click', function(e){ e.stopPropagation(); var willOpen=menu.hidden; menu.hidden=!willOpen; btn.setAttribute('aria-expanded', String(willOpen)); });
+  document.addEventListener('click', function(e){ if(!sw.contains(e.target)) close(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
+</body>
+</html>
