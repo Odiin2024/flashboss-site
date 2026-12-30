@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- Reddit Pixel -->
+<script>
+!function(w,d){if(!w.rdt){var p=w.rdt=function(){p.sendEvent?p.sendEvent.apply(p,arguments):p.callQueue.push(arguments)};p.callQueue=[];var t=d.createElement("script");t.src="https://www.redditstatic.com/ads/pixel.js?pixel_id=a2_ijrvgbcmsu06",t.async=!0;var s=d.getElementsByTagName("script")[0];s.parentNode.insertBefore(t,s)}}(window,document);rdt('init','a2_ijrvgbcmsu06');rdt('track', 'PageVisit');
+</script>
+<!-- DO NOT MODIFY UNLESS TO REPLACE A USER IDENTIFIER -->
+<!-- End Reddit Pixel -->
+<!-- Reddit Pixel — custom events: ClickedSteam, Engaged30s -->
+<script>
+(function(){
+  function rt(name){ if(window.rdt) rdt('track','Custom',{customEventName:name}); }
+  setTimeout(function(){ rt('Engaged30s'); }, 30000);
+  function wire(){
+    var links=document.querySelectorAll('a[href*="store.steampowered.com"]');
+    for(var i=0;i<links.length;i++){ links[i].addEventListener('click', function(){ rt('ClickedSteam'); }); }
+  }
+  if(document.readyState==='loading') document.addEventListener('DOMContentLoaded', wire); else wire();
+})();
+</script>
+<title>Belajar kosakata bahasa Italia dengan pertarungan bos | FlashBoss</title>
+<meta name="description" content="Belajar kosakata bahasa Italia: 3.000 kata paling berguna dalam kartu belajar dengan pengulangan berjarak, dengan warna gender, pelajaran, dan pertarungan bos.">
+<link rel="canonical" href="https://odiin2024.github.io/flashboss-site/italian.id.html">
+<link rel="alternate" hreflang="en" href="https://odiin2024.github.io/flashboss-site/italian.html">
+<link rel="alternate" hreflang="de" href="https://odiin2024.github.io/flashboss-site/italian.de.html">
+<link rel="alternate" hreflang="es" href="https://odiin2024.github.io/flashboss-site/italian.es.html">
+<link rel="alternate" hreflang="ja" href="https://odiin2024.github.io/flashboss-site/italian.ja.html">
+<link rel="alternate" hreflang="zh" href="https://odiin2024.github.io/flashboss-site/italian.zh.html">
+<link rel="alternate" hreflang="ru" href="https://odiin2024.github.io/flashboss-site/italian.ru.html">
+<link rel="alternate" hreflang="pt" href="https://odiin2024.github.io/flashboss-site/italian.pt.html">
+<link rel="alternate" hreflang="id" href="https://odiin2024.github.io/flashboss-site/italian.id.html">
+<link rel="alternate" hreflang="x-default" href="https://odiin2024.github.io/flashboss-site/italian.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   FlashBoss — Italian page.  Same chassis as the German page;
+   own soul. Palette warms from sunlit "visit" (dolce vita) to
+   terracotta "belong" (hearth) as you scroll.
+   TUNE: --masc/--fem to the game palette.
+   Pack buttons are placeholders — Code wires the three Steam links.
+   ============================================================ */
+:root{
+  --mono:'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --masc:#83b6dd; --fem:#ff8fa3;
+  --vis-bg:#100d08; --vis-ink:#ecdcb6; --vis-dim:#b3a075; --vis-accent:#83b6dd;
+  --bel-bg:#171421; --bel-ink:#ecdcb6; --bel-dim:#b3a075; --bel-accent:#e0a93f;
+  --mood:0;
+  --line:color-mix(in oklab, #3a3120, #3a3120 calc(var(--mood) * 100%));
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{margin:0; font-family:var(--mono);
+  background:color-mix(in oklab, var(--vis-bg), var(--bel-bg) calc(var(--mood)*100%));
+  color:color-mix(in oklab, var(--vis-ink), var(--bel-ink) calc(var(--mood)*100%));
+  line-height:1.6; -webkit-font-smoothing:antialiased; transition:background .12s linear,color .12s linear; overflow-x:hidden;}
+.overlay{position:fixed; inset:0; pointer-events:none; z-index:9999;
+  background:repeating-linear-gradient(to bottom,rgba(0,0,0,0) 0 2px,rgba(0,0,0,.045) 3px,rgba(0,0,0,0) 4px); mix-blend-mode:multiply;}
+.vignette{position:fixed; inset:0; pointer-events:none; z-index:9998;
+  background:radial-gradient(120% 90% at 50% 35%, transparent 55%, rgba(0,0,0,.5) 100%);}
+.wrap{max-width:880px; margin:0 auto; padding:0 24px;}
+nav{display:flex; align-items:center; padding:18px 24px; font-size:13px; letter-spacing:.04em; border-bottom:1px solid var(--line);}
+nav .brand{font-weight:500; letter-spacing:.1em; color:var(--vis-dim); margin-right:auto;}
+nav .brand a, nav .brand .sep{color:var(--vis-dim); text-decoration:none;}
+nav .brand a:hover{color:var(--vis-ink);}
+nav .brand .here{font-weight:800; color:var(--vis-ink);}
+nav .brand .logo{font-weight:800; letter-spacing:.18em; color:var(--vis-ink);}
+nav .brand .logo:hover{color:var(--vis-accent);}
+nav .brand .pipe{color:var(--vis-dim); margin:0 11px;}
+.nav-mobile{display:none;}
+.nav-mobile a{color:inherit; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:.08em; opacity:.85;}
+.nav-mobile a:hover{opacity:1; color:var(--vis-accent);}
+@media(max-width:640px){ nav .brand, nav .links{display:none;} .nav-mobile{display:flex; flex:1; justify-content:space-between; align-items:center;} .nav-mobile .r{display:flex; gap:18px;} }
+nav .links a{color:inherit; text-decoration:none; opacity:.7; margin-left:22px;}
+nav .links a:hover{opacity:1; text-decoration:underline; text-underline-offset:4px;}
+nav .links a.steam{font-weight:800; opacity:1; color:var(--vis-ink);}
+nav .lang-switch{position:relative; margin-left:22px;}
+nav .lang-toggle{display:inline-flex; align-items:center; gap:5px; font-family:var(--mono); font-size:12px; font-weight:700; letter-spacing:.1em; color:var(--vis-ink); background:var(--vis-bg); border:1px solid var(--vis-dim); padding:5px 8px; line-height:1; cursor:pointer;}
+nav .lang-toggle:hover, nav .lang-toggle[aria-expanded="true"]{background:var(--vis-ink); color:var(--vis-bg);}
+nav .lang-caret{font-size:8px; line-height:1; transition:transform .15s ease;}
+nav .lang-toggle[aria-expanded="true"] .lang-caret{transform:rotate(180deg);}
+nav .lang-menu{position:absolute; top:calc(100% + 5px); right:0; margin:0; padding:4px; list-style:none; background:var(--vis-bg); border:1px solid var(--vis-dim); min-width:120px; z-index:50;}
+nav .lang-menu[hidden]{display:none;}
+nav .lang-menu li{margin:0; padding-left:0; position:static;}
+nav .lang-menu li::before{content:none;}
+nav .lang-menu a{display:block; font-family:var(--mono); font-size:12px; letter-spacing:.06em; color:var(--vis-ink); text-decoration:none; padding:7px 10px; white-space:nowrap; opacity:1; margin:0;}
+nav .lang-menu a:hover{background:var(--vis-ink); color:var(--vis-bg); text-decoration:none;}
+nav .lang-menu a[aria-current="true"]{color:var(--vis-accent);}
+nav .lang-menu a[aria-current="true"]:hover{color:var(--vis-bg);}
+.reveal{opacity:0; transform:translateY(14px); transition:opacity .7s ease, transform .7s ease;}
+.reveal.in{opacity:1; transform:none;}
+
+.hero{position:relative; padding:84px 0 36px; overflow:hidden;}
+.hero::before{content:""; position:absolute; inset:0; z-index:0;
+  background:#100d08 url('italian.webp') center 30% / cover no-repeat;}
+.hero::after{content:""; position:absolute; inset:0; z-index:1;
+  background:linear-gradient(180deg, rgba(23,20,33,.62) 0%, rgba(23,20,33,.82) 55%, #171421 100%);}
+.hero .wrap{position:relative; z-index:2;}
+.crumb{font-size:12px; letter-spacing:.18em; text-transform:uppercase; color:var(--vis-accent); opacity:.85;}.hero h1, .hero .h1{font-size:clamp(46px,12vw,112px); line-height:.9; margin:14px 0 0; font-weight:800; letter-spacing:-.01em;}
+.cursor{display:inline-block; width:.58em; height:1em; vertical-align:-.08em; background:color-mix(in oklab, var(--vis-accent), transparent 30%); margin-left:.1em; animation:blink 1.05s steps(1) infinite;}
+@keyframes blink{50%{opacity:0;}}
+.hero .tagline{font-size:clamp(17px,2.7vw,23px); max-width:46ch; margin:28px 0 0; color:var(--vis-ink); font-weight:500;}
+.hero .sig{font-size:13px; letter-spacing:.24em; text-transform:uppercase; color:var(--vis-accent); margin:14px 0 0; opacity:.9;}
+.hero .lede{font-size:clamp(15px,2.2vw,18px); max-width:48ch; margin:24px 0 0; color:var(--vis-dim);}
+.hero .lede b{color:var(--vis-ink); font-weight:700;}
+
+.btn{display:inline-block; margin-top:38px; font-family:var(--mono); font-size:14px; font-weight:700; letter-spacing:.08em;
+  color:#100d08; background:color-mix(in oklab, var(--vis-accent), transparent 30%); padding:14px 26px; text-decoration:none; border:0;
+  box-shadow:6px 6px 0 color-mix(in oklab, var(--vis-accent), #000 60%); transition:transform .12s ease, box-shadow .12s ease;}
+.btn:hover{transform:translate(-2px,-2px); box-shadow:8px 8px 0 color-mix(in oklab, var(--vis-accent), #000 60%);}
+.btn:active{transform:translate(3px,3px); box-shadow:2px 2px 0 color-mix(in oklab, var(--vis-accent), #000 60%);}
+.hero .actions{display:grid; grid-template-columns:repeat(3,1fr); gap:9px; margin-top:38px; max-width:520px;}
+.hero .actions .btn{margin-top:0; width:100%; padding:13px 6px; text-align:center; font-size:clamp(11px,3.2vw,14px); letter-spacing:.01em; white-space:nowrap;}
+.btn.warm{color:#171421; background:var(--bel-accent); box-shadow:6px 6px 0 color-mix(in oklab, var(--bel-accent), #000 60%);}
+.btn.warm:hover{box-shadow:8px 8px 0 color-mix(in oklab, var(--bel-accent), #000 60%);}
+
+section{padding:60px 0;}
+section.wrap{padding-top:60px; padding-bottom:60px;}  /* .wrap's padding:0 24px outranks section{}; without this every wrapped section lost its spacing and the frame tags sat on the text above */
+.hero + section{padding-top:48px;}  /* buffer so the first frame's border-tag clears the hero */
+.frame{border:1px solid var(--line); position:relative; padding:34px 30px 32px;}
+.frame > .tag{position:absolute; top:-12px; left:22px;
+  background:color-mix(in oklab, var(--vis-bg), var(--bel-bg) calc(var(--mood)*100%));
+  padding:4px 12px; line-height:1; font-size:11px; letter-spacing:.3em; text-transform:uppercase;
+  color:color-mix(in oklab, var(--vis-accent), var(--bel-accent) calc(var(--mood)*100%));}
+h2{font-size:clamp(26px,5vw,40px); margin:0 0 8px; font-weight:800; letter-spacing:-.01em;}
+.sub{color:var(--vis-dim); font-size:14px; letter-spacing:.04em; margin:0 0 26px;}
+.sub.it{font-style:italic; font-size:16px; opacity:.9;}
+p.body{font-size:16px; max-width:62ch; margin:0 0 18px; color:color-mix(in oklab, var(--vis-ink), var(--bel-ink) calc(var(--mood)*100%));}
+p.body b{color:var(--vis-accent);}
+.it{font-style:italic; opacity:.96;}
+
+.movements{display:grid; grid-template-columns:1fr 1fr; gap:0; border:1px solid var(--line);}
+.mv{padding:30px 26px;}
+.mv:first-child{border-right:1px solid var(--line); background:rgba(224,169,63,.05);}
+.mv:last-child{background:rgba(224,169,63,.06);}
+.mv .h{font-size:12px; letter-spacing:.3em; text-transform:uppercase; margin-bottom:14px;}
+.mv.vis .h{color:var(--vis-accent);} .mv.bel .h{color:var(--bel-accent);}
+.mv p{font-size:14.5px; margin:0;}
+@media(max-width:640px){.movements{grid-template-columns:1fr;} .mv:first-child{border-right:0; border-bottom:1px solid var(--line);}}
+
+.ladder{list-style:none; margin:0; padding:0; counter-reset:tier;}
+.ladder li{counter-increment:tier; border-left:2px solid var(--line); padding:18px 0 18px 26px; margin-left:8px; position:relative;}
+.ladder li::before{content:"T" counter(tier); position:absolute; left:-15px; top:18px;
+  background:color-mix(in oklab, var(--vis-bg), var(--bel-bg) calc(var(--mood)*100%)); font-size:11px; font-weight:700; padding:2px 0;
+  color:color-mix(in oklab, var(--vis-accent), var(--bel-accent) calc(var(--mood)*100%));}
+.ladder .ger{font-weight:500;}
+.ladder li:nth-child(1) .ger{font-size:15px;} .ladder li:nth-child(2) .ger{font-size:16px;}
+.ladder li:nth-child(3) .ger{font-size:17px;} .ladder li:nth-child(4) .ger{font-size:18px;}
+.ladder li:nth-child(5) .ger{font-size:18.5px; font-weight:700;}
+.ladder .en{display:block; color:var(--vis-dim); font-size:13px; margin-top:6px;}
+
+.cards{display:grid; grid-template-columns:repeat(3,1fr); gap:16px;}
+.cards.four{grid-template-columns:repeat(4,1fr);}
+@media(max-width:760px){.cards.four{grid-template-columns:repeat(2,1fr);}}
+@media(max-width:640px){.cards{grid-template-columns:1fr;}}
+.card{border:1px solid var(--line); padding:20px 18px; cursor:pointer; background:rgba(255,255,255,.015); transition:border-color .15s ease; min-height:150px;}
+.card:hover{border-color:color-mix(in oklab, var(--vis-accent), var(--bel-accent) calc(var(--mood)*100%));}
+.card .art{font-size:14px; letter-spacing:.1em; font-weight:700;}
+.card.m .art{color:var(--masc);} .card.f .art{color:var(--fem);}
+.card .word{font-size:21px; font-weight:800; margin:2px 0 12px;}
+.card .ex{font-size:13px; color:var(--vis-dim); font-style:italic;}
+.card .trans{font-size:12.5px; color:var(--vis-dim); margin-top:10px; max-height:0; overflow:hidden; opacity:0; transition:max-height .3s ease, opacity .3s ease;}
+.card.flipped .trans{max-height:240px; opacity:1;}
+.card .hint{font-size:10px; letter-spacing:.2em; text-transform:uppercase; opacity:.45; margin-top:12px;}
+.card.idiom .word{font-size:19px;}
+.card.idiom .art{color:color-mix(in oklab, var(--vis-accent), var(--bel-accent) calc(var(--mood)*100%)); font-style:italic; font-weight:500; font-size:12px; letter-spacing:.04em;}
+.legend{display:flex; gap:20px; flex-wrap:wrap; font-size:12px; margin:0 0 14px; color:var(--vis-dim);}
+.legend span{display:inline-flex; align-items:center; gap:7px;}
+.legend i{width:11px; height:11px; display:inline-block;}
+.legend .lm{background:var(--masc);} .legend .lf{background:var(--fem);}
+.elision-note{font-size:13px; color:var(--vis-dim); margin:18px 0 0; max-width:60ch;}
+.elision-note b{color:var(--vis-ink);}
+
+/* lesson arc */
+.arc{display:grid; grid-template-columns:1fr 1fr; gap:0; border:1px solid var(--line);}
+.arc .col{padding:26px 24px;}
+.arc .col:first-child{border-right:1px solid var(--line); background:rgba(224,169,63,.04);}
+.arc .col:last-child{background:rgba(224,169,63,.05);}
+.arc .h{font-size:12px; letter-spacing:.28em; text-transform:uppercase; margin-bottom:16px;}
+.arc .col.vis .h{color:var(--vis-accent);} .arc .col.bel .h{color:var(--bel-accent);}
+.arc ol{margin:0; padding:0; list-style:none; counter-reset:l;}
+.arc li{font-size:13.5px; padding:5px 0; color:var(--vis-dim); display:flex; gap:10px;}
+.arc li b{color:color-mix(in oklab, var(--vis-ink), var(--bel-ink) calc(var(--mood)*100%)); font-weight:600;}
+.arc li .num{color:var(--faint,#7a6c4d); min-width:2.2em; font-variant-numeric:tabular-nums;}
+@media(max-width:640px){.arc{grid-template-columns:1fr;} .arc .col:first-child{border-right:0; border-bottom:1px solid var(--line);}}
+
+/* three-pack buttons */
+.packs{display:grid; grid-template-columns:repeat(3,1fr); gap:14px;}
+@media(max-width:640px){.packs{grid-template-columns:1fr;}}
+.pack{border:1px solid var(--line); padding:24px 20px; display:flex; flex-direction:column; gap:6px; background:rgba(255,255,255,.015);}
+a.pack{text-decoration:none; color:inherit; transition:border-color .15s ease, background .15s ease;}
+a.pack:hover{border-color:color-mix(in oklab, var(--vis-accent), var(--bel-accent) calc(var(--mood)*100%)); background:rgba(255,255,255,.03);}
+.pack .n{font-size:19px; font-weight:800;}
+.pack .lvl{font-size:12px; letter-spacing:.06em; color:var(--vis-dim);}
+.pack p{font-size:13px; color:var(--vis-dim); margin:6px 0 16px; flex:1;}
+.pack .pbtn{display:inline-block; text-align:center; font-family:var(--mono); font-size:12.5px; font-weight:700; letter-spacing:.08em;
+  text-transform:uppercase; text-decoration:none; padding:11px 14px;
+  color:color-mix(in oklab, var(--vis-accent), var(--bel-accent) calc(var(--mood)*100%));
+  border:1px solid color-mix(in oklab, var(--vis-accent), var(--bel-accent) calc(var(--mood)*100%));
+  cursor:pointer; transition:background .15s ease, color .15s ease;}
+.pack .pbtn:hover{background:color-mix(in oklab, var(--vis-accent), var(--bel-accent) calc(var(--mood)*100%)); color:#100d08;}
+
+.method dl{display:grid; grid-template-columns:max-content 1fr; gap:14px 22px; margin:0;}
+.method dt{font-weight:700; color:var(--bel-accent); white-space:nowrap;}
+@media (max-width:560px){.method dt{white-space:normal;}}  /* a long term (Интервальное повторение по Фибоначчи) pushed the phone page sideways */
+.method dd{margin:0; font-size:14.5px; color:var(--vis-dim);}
+@media(max-width:560px){.method dl{grid-template-columns:1fr; gap:4px 0;} .method dd{margin-bottom:14px;}}
+
+.final{text-align:center; padding:88px 0 96px;}
+.final h2{font-size:clamp(28px,6vw,52px);}
+.final p{color:var(--bel-dim); max-width:48ch; margin:14px auto 0; font-size:15px;}
+footer{border-top:1px solid var(--line); padding:30px 24px; font-size:12px; color:var(--bel-dim); text-align:center; letter-spacing:.04em;}
+footer .dante{font-style:italic; opacity:.78; max-width:58ch; margin:0 auto 8px; line-height:1.7;}
+footer .dante .tr{font-style:normal; opacity:.85; display:block; margin-top:10px; font-size:11.5px;}
+footer .src{display:block; margin:6px auto 16px; opacity:.6; font-size:11px;}
+footer a{color:var(--bel-dim);}
+
+/* bundle line in the closing call to action — one Steam bundle per course */
+.bundleline{font-size:14.5px; max-width:56ch; margin:0 auto 22px; opacity:.95;}
+.bundleline b{font-weight:800;}
+:where(a){color:inherit; text-decoration-color:currentColor;}  /* unstyled links inherit the text colour instead of browser blue (~2:1 on this background); zero specificity, so any page rule wins */
+</style>
+<!-- LEARNH1:start -->
+<style>
+.hero h1.learn{font-size:13px; line-height:1.45; letter-spacing:.22em; text-transform:uppercase; font-weight:700; margin:0 0 14px; opacity:.85;}
+.hero h1.learn::before,.hero h1.learn::after{content:none;}
+</style>
+<!-- LEARNH1:end -->
+<!-- FBNAV:start (scripts/stamp_nav.py — edit there, not here) -->
+<style>
+nav.fbnav{display:flex; align-items:center; gap:10px 22px; flex-wrap:wrap;}
+nav.fbnav .fb-logo{color:inherit; text-decoration:none; font-weight:800; letter-spacing:.18em;}
+nav.fbnav .fb-crumbs{display:flex; align-items:baseline; flex-wrap:wrap; gap:0; font-size:13px; letter-spacing:.04em;}
+nav.fbnav .fb-crumbs a:not(.fb-logo){color:inherit; text-decoration:none; opacity:.72;}
+nav.fbnav .fb-crumbs a:not(.fb-logo):hover{opacity:1;}
+nav.fbnav .fb-pipe{opacity:.4; margin:0 10px;}
+nav.fbnav .fb-sep{opacity:.45; margin:0 .5em;}
+nav.fbnav .fb-here{opacity:1;}
+nav.fbnav .fb-links{display:flex; align-items:center; gap:8px 20px; flex-wrap:wrap; margin-left:auto;}
+nav.fbnav .fb-links a{color:inherit; text-decoration:none; opacity:.72; font-size:13px; letter-spacing:.04em; white-space:nowrap;}
+nav.fbnav .fb-links a:hover{opacity:1;}
+nav.fbnav .fb-links a[aria-current]{opacity:1; text-decoration:underline; text-underline-offset:5px;}
+nav.fbnav a.fb-steam{opacity:1; text-decoration:none; font-size:13px; letter-spacing:.04em; color:#100d08; background:#e0a93f; padding:4px 11px; border-radius:3px; font-weight:700;}
+nav.fbnav a.fb-steam:hover{background:#ecbd5c;}
+nav.fbnav .fb-steam-m{display:none;}
+nav.fbnav .lang-switch{margin-left:0;}
+@media (max-width:700px){
+  nav.fbnav .fb-links{order:3; width:100%; margin-left:0; gap:6px 16px;}
+  nav.fbnav .fb-links .fb-steam{display:none;}
+  nav.fbnav .fb-crumbs .fb-pipe, nav.fbnav .fb-crumbs a:not(.fb-logo), nav.fbnav .fb-crumbs .fb-sep, nav.fbnav .fb-crumbs .fb-here{display:none;}
+  nav.fbnav .fb-steam-m{display:inline-block; margin-left:auto;}
+}
+</style>
+<!-- FBNAV:end -->
+</head>
+<body>
+<div class="overlay"></div>
+<div class="vignette"></div>
+
+<nav class="fbnav">
+  <span class="fb-crumbs"><a class="fb-logo" href="index.id.html">FLASHBOSS</a><span class="fb-pipe">|</span><a href="home.id.html">beranda</a><span class="fb-sep"> · </span><a href="packs.id.html">paket</a><span class="fb-sep"> · </span><span class="fb-here">Italia</span></span>
+  <span class="fb-links">
+    <a href="home.id.html">beranda</a>
+    <a href="packs.id.html" aria-current="page">paket</a>
+    <a href="wordlists.id.html">daftar kata</a>
+    <a href="lessons.id.html">pelajaran</a>
+    <a href="manual/">panduan</a>
+    <a class="fb-extra" href="resources.id.html">sumber belajar</a>
+    <a class="fb-steam" href="https://store.steampowered.com/app/4475030/FlashBoss__Italian_Core/?utm_source=website-italian&l=indonesian" target="_blank" rel="noopener">steam</a>
+  </span>
+  <a class="fb-steam fb-steam-m" href="https://store.steampowered.com/app/4475030/FlashBoss__Italian_Core/?utm_source=website-italian&l=indonesian" target="_blank" rel="noopener">steam</a>
+  <div class="lang-switch">
+    <button class="lang-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Pilih bahasa">ID<span class="lang-caret">▾</span></button>
+    <ul class="lang-menu" hidden>
+      <li><a href="italian.html">English</a></li>
+      <li><a href="italian.de.html">Deutsch</a></li>
+      <li><a href="italian.es.html">Español</a></li>
+      <li><a href="italian.ja.html">日本語</a></li>
+      <li><a href="italian.zh.html">简体中文</a></li>
+      <li><a href="italian.ru.html">Русский</a></li>
+      <li><a href="italian.pt.html">Português</a></li>
+      <li><a href="italian.id.html" aria-current="true">Bahasa Indonesia</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <header class="hero">
+    <div class="wrap">
+      <h1 class="learn reveal">Belajar bahasa Italia dengan FlashBoss</h1>
+      <p class="h1 reveal" aria-hidden="true">Italiano<span class="cursor"></span></p>
+      <p class="tagline reveal">Pelajari bahasa yang kamu butuhkan untuk merasa di rumah.</p>
+      <p class="sig reveal">Dengarkan · Baca · Ulangi · Nilai · Bertarung</p>
+      <p class="lede reveal">Kamu mulai dengan <b class="it">Sono uno studente.</b> Pada akhirnya kamu naik kereta pukul sembilan ke rumah <b>nonna</b>-mu.</p>
+      <div class="actions reveal">
+        <a class="btn" href="wordlists.id.html?lang=Italian">Daftar kata</a>
+        <a class="btn" href="lessons.id.html?lang=Italian">Pelajaran</a>
+        <a class="btn" href="https://flashboss-demo.pages.dev/">Coba demonya</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- DESIGN -->
+  <section class="wrap">
+    <div class="frame">
+      <span class="tag">Rancangan Italian Core</span>
+      <h2>Dari tamu menjadi keluarga</h2>
+      <p class="sub it">Da ospite a famiglia.</p>
+      <p class="body">Italian Core adalah seribu kata dalam lima tingkat, disusun seperti sebuah kepulangan. Tiga tingkat pertama adalah Italia yang kamu <b>kunjungi</b> — piazza, meja makan, pasar pukul delapan pagi. Bertahan hidup, kehidupan sehari-hari, lalu percakapan nyata pertama dan kala lampau untuk menceritakannya. <span class="it">La dolce vita</span>, diajarkan apa adanya.</p>
+      <p class="body">Lalu arahnya berbelok ke dalam. Tingkat selanjutnya adalah Italia tempat kamu <b>menjadi bagiannya</b> — <span class="it">imperfetto</span> yang membuatmu bisa mengisahkan musim panasmu, idiom yang tak pernah diterjemahkan untuk orang luar, dan ragam bahasa yang diam-diam memisahkan keluarga dari turis. Selesaikan Core dan kamu sudah membaca <b>lebih dari 12.000 kata bahasa Italia dalam konteks</b>; ketiga paket bersama-sama memuat lebih dari 48.000.</p>
+      <div class="movements reveal">
+        <div class="mv vis">
+          <div class="h">Tingkat 1–3 · Berkunjung</div>
+          <p>Bertahan hidup, kehidupan sehari-hari, bepergian — lalu <span class="it">passato prossimo</span>, refleksif, modal, dan pronomina klitik. Italia yang membuatmu datang.</p>
+        </div>
+        <div class="mv bel">
+          <div class="h">Tingkat 4–5 · Menjadi bagian</div>
+          <p>Peralihan ragam <span class="it">tu</span>/<span class="it">Lei</span>, <span class="it">imperfetto</span>, idiom, lalu kala depan, kondisional, dan subjungtif pertama. Italia yang membuatmu tinggal.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SENTENCE LADDER -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Lihat ia tumbuh</span>
+      <h2>Maju bersama FlashBoss</h2>
+      <p class="sub">Contoh kalimatnya makin rumit dari tingkat ke tingkat.</p>
+      <ol class="ladder">
+        <li class="reveal"><span class="ger it">Sono uno studente.</span><span class="en">Aku mahasiswa.</span></li>
+        <li class="reveal"><span class="ger it">Ogni mattina compro il pane fresco al mercato vicino a casa.</span><span class="en">Setiap pagi aku membeli roti segar di pasar dekat rumah.</span></li>
+        <li class="reveal"><span class="ger it">Ieri ho preso il treno delle nove per andare a trovare mia nonna.</span><span class="en">Kemarin aku naik kereta pukul sembilan untuk mengunjungi nenekku.</span></li>
+        <li class="reveal"><span class="ger it">Da bambino, passavo le estati al mare con i miei cugini in Sicilia.</span><span class="en">Waktu kecil, aku menghabiskan musim panas di pantai bersama sepupu-sepupuku di Sisilia.</span></li>
+        <li class="reveal"><span class="ger it">Spero che tu possa venire alla festa, anche se so che sei molto impegnato.</span><span class="en">Kuharap kamu bisa datang ke pesta, meskipun aku tahu kamu sangat sibuk.</span></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- GENDER + ELISION -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Baca sekilas pandang</span>
+      <h2>il · la · l', berwarna</h2>
+      <p class="sub">Setiap nomina membawa artikelnya dengan warna sesuai gender. Ketuk kartu untuk membaliknya.</p>
+      <div class="legend">
+        <span><i class="lm"></i> biru — maskulin (il, lo)</span>
+        <span><i class="lf"></i> merah muda — feminin (la)</span>
+      </div>
+      <div class="cards four">
+        <div class="card m reveal"><div class="art">il</div><div class="word">libro</div>
+          <div class="ex it">Il libro è sul tavolo.</div>
+          <div class="trans">buku — “Buku itu ada di atas meja.” Maskulin, sebelum konsonan.</div><div class="hint">ketuk untuk membalik</div></div>
+        <div class="card f reveal"><div class="art">la</div><div class="word">casa</div>
+          <div class="ex it">La casa di mia nonna è in Sicilia.</div>
+          <div class="trans">rumah — “Rumah nenekku ada di Sisilia.” Feminin, sebelum konsonan.</div><div class="hint">ketuk untuk membalik</div></div>
+        <div class="card m reveal"><div class="art">l'</div><div class="word">amico</div>
+          <div class="ex it">L'amico di Marco abita a Roma.</div>
+          <div class="trans">teman (lk.) — “Teman Marco tinggal di Roma.” Artikelnya luluh menjadi <b>l'</b>, tetapi warnanya tetap biru: masih maskulin.</div><div class="hint">ketuk untuk membalik</div></div>
+        <div class="card f reveal"><div class="art">l'</div><div class="word">amica</div>
+          <div class="ex it">L'amica di Anna studia a Bologna.</div>
+          <div class="trans">teman (pr.) — “Teman Anna kuliah di Bologna.” <b>l'</b> yang sama, tetapi merah muda: feminin.</div><div class="hint">ketuk untuk membalik</div></div>
+      </div>
+      <p class="elision-note">Bahasa Italia menyembunyikan gender begitu artikel bertemu vokal: <span class="it">lo amico</span> dan <span class="it">la amica</span> sama-sama luluh menjadi <span class="it">l'</span>. FlashBoss menjaga petunjuknya tetap hidup dengan <b>mewarnai apostrofnya</b> — <span class="it">l'</span> biru maskulin, <span class="it">l'</span> merah muda feminin — jadi gendernya tak pernah hilang.</p>
+    </div>
+  </section>
+
+  <!-- CULTURAL CONCEPTS -->
+  <section class="wrap">
+    <div class="reveal">
+      <h2>Bahasa sebuah budaya</h2>
+      <p class="sub">Mengulang bahasa dalam konteks baru adalah kuncinya. Ketuk untuk membalik.</p>
+      <div class="cards reveal">
+        <div class="card idiom"><div class="art">idiom</div><div class="word">In bocca al lupo</div>
+          <div class="ex it">— In bocca al lupo! — Crepi!</div>
+          <div class="trans">Semoga berhasil — harfiahnya “ke dalam mulut serigala”. Jawabannya <i>crepi (il lupo)</i> — semoga serigalanya mati. Orang Italia hampir tak pernah mengatakan <i>buona fortuna</i>.</div><div class="hint">ketuk untuk membalik</div></div>
+        <div class="card idiom"><div class="art">verba · konsep</div><div class="word">arrangiarsi</div>
+          <div class="ex it">Non preoccuparti, mi arrangio.</div>
+          <div class="trans">Mengatasi sendiri, mengakali keadaan — “Jangan khawatir, aku bisa mengatasinya.” Seni khas Italia untuk menyelesaikannya sendiri dengan apa pun yang ada.</div><div class="hint">ketuk untuk membalik</div></div>
+        <div class="card idiom"><div class="art">penanda</div><div class="word">magari</div>
+          <div class="ex it">— Vieni in Italia quest'estate? — Magari!</div>
+          <div class="trans">Andai saja / semoga / mungkin — satu kata yang memuat harapan dan kerinduan sekaligus. “Magari!” saja berarti “Andai saja!”</div><div class="hint">ketuk untuk membalik</div></div>
+        <div class="card idiom"><div class="art">kata pengecoh</div><div class="word">simpatico</div>
+          <div class="ex it">Tuo cugino è molto simpatico.</div>
+          <div class="trans">Menyenangkan, enak diajak bergaul — <b>bukan</b> “simpatik”. “Sepupumu sangat menyenangkan.” Pujian besar, dan kata pengecoh klasik.</div><div class="hint">ketuk untuk membalik</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COURSE NOTE (expound on core) -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">Lebih dari sekadar daftar kata</span>
+      <h2>Pelajaran rujukan, muncul berurutan</h2>
+      <p class="sub">FlashBoss Italian adalah kursus terstruktur, lebih dari sekadar kartu belajar. Pelajaran rujukan terbuka tepat di kartu tempat kamu pertama kali membutuhkannya — dan semuanya gratis dibaca di <a href="resources.id.html" style="color:var(--vis-accent);">Sumber belajar</a>.</p>
+    </div>
+  </section>
+
+  <!-- PARETO / THREE BUTTONS -->
+  <section class="wrap">
+    <div class="reveal">
+      <h2>Prinsip Pareto</h2>
+      <p class="sub">3 paket. 10% kosakata Italia untuk 90% pemakaian bahasa Italia.</p>
+      <div class="packs">
+        <a class="pack" href="wordlists.id.html?lang=Italian&amp;set=Core">
+          <div class="n">Core</div><div class="lvl">A1–A2 · 1.000 kata</div>
+          <p>Dari bertahan hidup sampai rasa memiliki, dalam lima tingkat, dengan dua puluh pelajaran rujukan. Jalan masuknya.</p>
+        </a>
+        <a class="pack" href="wordlists.id.html?lang=Italian&amp;set=Pareto%201">
+          <div class="n">Pareto 1</div><div class="lvl">B1–B2 · 1.000 kata</div>
+          <p>Perjalanan, pekerjaan, dan kehidupan sosial — cukup untuk mengobrol dengan <span class="it">nonni</span>-mu sepenuh hati.</p>
+        </a>
+        <a class="pack" href="wordlists.id.html?lang=Italian&amp;set=Pareto%202">
+          <div class="n">Pareto 2</div><div class="lvl">B2–C1 · 1.000 kata</div>
+          <p>Jangkauan abstrak, sastra, dan mendekati penutur asli. Tiga ribu kata penuh.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="wrap method">
+    <div class="frame reveal">
+      <span class="tag">Cara kata itu melekat</span>
+      <h2>Kartu belajar sebagai satu sistem terpadu</h2>
+      <dl>
+        <dt>SRS Fibonacci</dt><dd>Nilai setiap kartu 0–5. Makin baik kamu mengenal sebuah kata, makin lama ia kembali — pengulangan berjarak dengan interval Fibonacci.</dd>
+        <dt>Pertarungan bos</dt><dd>Setiap kelompok dijaga duel yang hanya bisa kamu menangkan dengan menghadapi dan menaklukkan kata-kata tersulitmu.</dd>
+        <dt>Kelulusan</dt><dd>Taklukkan satu kelompok dan kartunya meninggalkan dek harianmu untuk selamanya. Deknya mengecil seiring kamu belajar.</dd>
+        <dt>Audio</dt><dd>Teks-ke-suara Piper berbahasa Italia yang jernih untuk setiap kata dan setiap kalimat.</dd>
+        <dt>Pelajaran</dt><dd>Dua puluh pelajaran rujukan muncul di titik urutan tempat ia membuka jalan ke bacaan berikutnya.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final wrap reveal">
+    <a class="btn warm" href="https://store.steampowered.com/app/4475030/FlashBoss__Italian_Core/?utm_source=website-italian&l=indonesian" target="_blank" rel="noopener">Dapatkan FlashBoss di Steam →</a>
+    <p class="bundleline">Semuanya dalam satu pembelian: <a href="https://store.steampowered.com/bundle/87744/?utm_source=website-bundle&l=indonesian" target="_blank" rel="noopener"><b>FlashBoss Italian — The Complete Course</b></a>. Sudah punya sebagian? Steam hanya menagih sisanya.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p class="dante">“Tu proverai sì come sa di sale / lo pane altrui, e come è duro calle / lo scendere e 'l salir per l'altrui scale.” <span class="tr">Kau akan merasakan betapa asinnya roti orang lain — dan betapa berat jalan menuruni dan menaiki tangga rumah orang.</span>
+  </p>
+  <span class="src">— Dante, Paradiso XVII</span>
+  <span class="nav"><a href="home.id.html">beranda</a> · <a href="manual/">panduan bermain (beta)</a> · <a href="https://store.steampowered.com/app/4475030/FlashBoss__Italian_Core/?utm_source=website-italian&l=indonesian" target="_blank" rel="noopener">steam</a></span>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e);});
+})();
+document.querySelectorAll('.card').forEach(function(c){c.addEventListener('click',function(){c.classList.toggle('flipped');});});
+(function(){
+  var root=document.documentElement,ticking=false;
+  function update(){var max=document.body.scrollHeight-window.innerHeight;var p=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;root.style.setProperty('--mood',(p*p*(3-2*p)).toFixed(3));ticking=false;}
+  window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(update);ticking=true;}},{passive:true});update();
+})();
+</script>
+<script>
+// language dropdown: button toggles the menu; click-away / Esc closes it
+(function(){
+  var sw=document.querySelector('.lang-switch'); if(!sw) return;
+  var btn=sw.querySelector('.lang-toggle'), menu=sw.querySelector('.lang-menu');
+  function close(){ menu.hidden=true; btn.setAttribute('aria-expanded','false'); }
+  btn.addEventListener('click', function(e){ e.stopPropagation(); var willOpen=menu.hidden; menu.hidden=!willOpen; btn.setAttribute('aria-expanded', String(willOpen)); });
+  document.addEventListener('click', function(e){ if(!sw.contains(e.target)) close(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
+</body>
+</html>

@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aprenda vocabulário de inglês com lutas contra chefes | FlashBoss</title>
+<meta name="description" content="Aprenda vocabulário de inglês em português: 3.000 palavras essenciais em flashcards, com traduções, notas e lições no seu idioma e lutas contra chefes.">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://odiin2024.github.io/flashboss-site/english.pt.html">
+<link rel="alternate" hreflang="en" href="https://odiin2024.github.io/flashboss-site/english.html">
+<link rel="alternate" hreflang="de" href="https://odiin2024.github.io/flashboss-site/english.de.html">
+<link rel="alternate" hreflang="es" href="https://odiin2024.github.io/flashboss-site/english.es.html">
+<link rel="alternate" hreflang="ja" href="https://odiin2024.github.io/flashboss-site/english.ja.html">
+<link rel="alternate" hreflang="zh" href="https://odiin2024.github.io/flashboss-site/english.zh.html">
+<link rel="alternate" hreflang="ru" href="https://odiin2024.github.io/flashboss-site/english.ru.html">
+<link rel="alternate" hreflang="pt" href="https://odiin2024.github.io/flashboss-site/english.pt.html">
+<link rel="alternate" hreflang="id" href="https://odiin2024.github.io/flashboss-site/english.id.html">
+<link rel="alternate" hreflang="x-default" href="https://odiin2024.github.io/flashboss-site/english.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+/* ============================================================
+   FlashBoss — English program page
+   Aesthetic: phosphor terminal, sibling to french.html.
+   The through-line is the program's own store ruling: this
+   course is NOT available in English — the page you read in
+   English is a signpost for somebody else. The page opens in
+   SIGNAL (cold procedural blue — the language of forms,
+   airports, error messages) and warms into SPOKEN (amber —
+   the same language, finally yours across a table).
+
+   NOTE: the de/es/ja/zh siblings are the real sales pages;
+   this English page is deliberately written over the reader's
+   shoulder, at the learner behind them.
+
+   Hero: background.png (the site's root backdrop) — English has
+   no flag asset by convention; pattern B <img> + onerror.
+   ============================================================ */
+:root{
+  --mono:'JetBrains Mono', ui-monospace, 'SF Mono', 'Cascadia Mono', Menlo, Consolas, monospace;
+
+  /* SIGNAL palette (top — the cold English of forms and airports) */
+  --v-bg:#100d08;
+  --v-ink:#ecdcb6;
+  --v-dim:#b3a075;
+  --v-accent:#83b6dd;   /* phosphor blue — the FlashBoss signal */
+
+  /* SPOKEN palette (bottom — the same language, warmed to yours) */
+  --t-bg:#171421;
+  --t-ink:#ecdcb6;
+  --t-dim:#b3a075;
+  --t-accent:#e0a93f;   /* amber — the lamp over the table */
+
+  /* mood: 0 = signal, 1 = spoken. Driven by scroll. */
+  --mood:0;
+
+  --line:color-mix(in oklab, #3a3120, #3a3120 calc(var(--mood) * 100%));
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0; font-family:var(--mono);
+  background:#100d08;
+  background:color-mix(in oklab, var(--v-bg), var(--t-bg) calc(var(--mood)*100%));
+  color:color-mix(in oklab, var(--v-ink), var(--t-ink) calc(var(--mood)*100%));
+  line-height:1.6; -webkit-font-smoothing:antialiased;
+  transition:background 120ms linear, color 120ms linear; overflow-x:hidden;
+}
+.overlay{position:fixed; inset:0; pointer-events:none; z-index:9999;
+  background:repeating-linear-gradient(to bottom,rgba(0,0,0,0) 0 2px,rgba(0,0,0,.045) 3px,rgba(0,0,0,0) 4px); mix-blend-mode:multiply;}
+.vignette{position:fixed; inset:0; pointer-events:none; z-index:9998;
+  background:radial-gradient(120% 90% at 50% 35%, transparent 55%, rgba(0,0,0,.5) 100%);}
+.wrap{max-width:880px; margin:0 auto; padding:0 24px;}
+
+nav{display:flex; align-items:center; padding:18px 24px; font-size:13px; letter-spacing:.04em; border-bottom:1px solid var(--line);}
+nav .brand{font-weight:500; letter-spacing:.1em; color:var(--v-dim); margin-right:auto;}
+nav .brand a, nav .brand .sep{color:var(--v-dim); text-decoration:none;}
+nav .brand a:hover{color:var(--v-ink);}
+nav .brand .here{font-weight:800; color:var(--v-ink);}
+nav .brand .logo{font-weight:800; letter-spacing:.18em; color:var(--v-ink);}
+nav .brand .logo:hover{color:var(--v-accent);}
+nav .brand .pipe{color:var(--v-dim); margin:0 11px;}
+.nav-mobile{display:none;}
+.nav-mobile a{color:inherit; text-decoration:none; font-size:13px; font-weight:700; letter-spacing:.08em; opacity:.85;}
+.nav-mobile a:hover{opacity:1; color:var(--v-accent);}
+@media(max-width:640px){ nav .brand, nav .links{display:none;} .nav-mobile{display:flex; flex:1; justify-content:space-between; align-items:center;} .nav-mobile .r{display:flex; gap:18px;} }
+nav .links a{color:inherit; text-decoration:none; opacity:.7; margin-left:22px;}
+nav .links a:hover{opacity:1; text-decoration:underline; text-underline-offset:4px;}
+nav .links a.steam{font-weight:800; opacity:1; color:var(--v-ink);}
+nav .lang-switch{position:relative; margin-left:22px;}
+nav .lang-toggle{display:inline-flex; align-items:center; gap:5px; font-family:var(--mono); font-size:12px; font-weight:700; letter-spacing:.1em; color:var(--v-ink); background:var(--v-bg); border:1px solid var(--v-dim); padding:5px 8px; line-height:1; cursor:pointer;}
+nav .lang-toggle:hover, nav .lang-toggle[aria-expanded="true"]{background:var(--v-ink); color:var(--v-bg);}
+nav .lang-caret{font-size:8px; line-height:1; transition:transform .15s ease;}
+nav .lang-toggle[aria-expanded="true"] .lang-caret{transform:rotate(180deg);}
+nav .lang-menu{position:absolute; top:calc(100% + 5px); right:0; margin:0; padding:4px; list-style:none; background:var(--v-bg); border:1px solid var(--v-dim); min-width:120px; z-index:50;}
+nav .lang-menu[hidden]{display:none;}
+nav .lang-menu li{margin:0; padding-left:0; position:static;}
+nav .lang-menu li::before{content:none;}
+nav .lang-menu a{display:block; font-family:var(--mono); font-size:12px; letter-spacing:.06em; color:var(--v-ink); text-decoration:none; padding:7px 10px; white-space:nowrap; opacity:1; margin:0;}
+nav .lang-menu a:hover{background:var(--v-ink); color:var(--v-bg); text-decoration:none;}
+nav .lang-menu a[aria-current="true"]{color:var(--v-accent);}
+nav .lang-menu a[aria-current="true"]:hover{color:var(--v-bg);}
+
+.reveal{opacity:0; transform:translateY(14px); transition:opacity .7s ease, transform .7s ease;}
+.reveal.in{opacity:1; transform:none;}
+
+/* HERO — image band. The <img> carries the alt text; the gradient
+   sits over it so the type stays legible whatever the art is. */
+.hero{position:relative; padding:84px 0 36px; overflow:hidden; background:#100d08;}
+.hero .hero-img{position:absolute; inset:0; z-index:0; width:100%; height:100%; object-fit:cover; object-position:center 30%;}
+.hero::after{content:""; position:absolute; inset:0; z-index:1;
+  background:linear-gradient(180deg, rgba(13,17,23,.62) 0%, rgba(13,17,23,.84) 55%, #100d08 100%);}
+.hero .wrap{position:relative; z-index:2;}
+.kicker{font-size:12px; letter-spacing:.32em; text-transform:uppercase; color:var(--v-dim); opacity:.9; margin-bottom:26px;}
+.kicker b{color:var(--v-accent); font-weight:700;}.hero h1, .hero .h1{font-size:clamp(44px,11vw,104px); line-height:.92; margin:0; font-weight:800; letter-spacing:-.01em;}
+.cursor{display:inline-block; width:.6em; height:1em; vertical-align:-.08em; background:color-mix(in oklab, var(--v-accent), transparent 30%); margin-left:.12em; animation:blink 1.05s steps(1) infinite;}
+@keyframes blink{50%{opacity:0;}}
+.hero .tagline{font-size:clamp(17px,2.7vw,23px); max-width:44ch; margin:30px 0 0; color:var(--v-ink); font-weight:500;}
+.hero .sig{font-size:13px; letter-spacing:.24em; text-transform:uppercase; color:var(--v-accent); margin:14px 0 0; opacity:.9;}
+.hero .lede{font-size:clamp(15px,2.2vw,18px); max-width:52ch; margin:24px 0 0; color:var(--v-dim);}
+.hero .lede b{color:var(--v-ink); font-weight:700;}
+.btn{display:inline-block; font-family:var(--mono); font-size:14px; font-weight:700; letter-spacing:.08em; color:#100d08; background:color-mix(in oklab, var(--v-accent), transparent 22%);
+  padding:14px 26px; text-decoration:none; border:0; box-shadow:6px 6px 0 color-mix(in oklab, var(--v-accent), #000 62%); transition:transform .12s ease, box-shadow .12s ease;}
+.btn:hover{transform:translate(-2px,-2px); box-shadow:8px 8px 0 color-mix(in oklab, var(--v-accent), #000 62%);}
+.btn:active{transform:translate(3px,3px); box-shadow:2px 2px 0 color-mix(in oklab, var(--v-accent), #000 62%);}
+.btn.hot{color:#171421; background:var(--t-accent); box-shadow:6px 6px 0 color-mix(in oklab, var(--t-accent), #000 60%);}
+.btn.hot:hover{box-shadow:8px 8px 0 color-mix(in oklab, var(--t-accent), #000 60%);}
+.hero .actions{display:grid; grid-template-columns:repeat(auto-fit,minmax(0,1fr)); gap:9px; margin-top:40px; max-width:520px;}
+.hero .actions .btn{margin-top:0; width:100%; padding:13px 6px; text-align:center; font-size:clamp(11px,3.2vw,14px); letter-spacing:.01em; white-space:nowrap;}
+
+section{padding:64px 0;}
+section.wrap{padding-top:64px; padding-bottom:64px;}  /* .wrap's padding:0 24px outranks section{}; without this every wrapped section lost its spacing and the frame tags sat on the text above */
+.hero + section{padding-top:48px;}
+.frame{border:1px solid var(--line); position:relative; padding:34px 30px 32px;}
+.frame > .tag{position:absolute; top:-12px; left:22px;
+  background:color-mix(in oklab, var(--v-bg), var(--t-bg) calc(var(--mood)*100%));
+  padding:4px 12px; line-height:1; font-size:11px; letter-spacing:.3em; text-transform:uppercase;
+  color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+h2{font-size:clamp(26px,5vw,40px); margin:0 0 8px; font-weight:800; letter-spacing:-.01em;}
+.sub{color:var(--v-dim); font-size:14px; letter-spacing:.04em; margin:0 0 26px;}
+.sub a{color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%)); text-decoration:none; border-bottom:1px solid currentColor;}
+p.body{font-size:16px; max-width:62ch; margin:0 0 18px; color:color-mix(in oklab, var(--v-ink), var(--t-ink) calc(var(--mood)*100%));}
+p.body b{color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+p.body a{color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%)); text-decoration:none; border-bottom:1px solid currentColor;}
+
+/* the two movements — learner vs native */
+.movements{display:grid; grid-template-columns:1fr 1fr; gap:0; border:1px solid var(--line);}
+.mv{padding:30px 26px;}
+.mv:first-child{border-right:1px solid var(--line); background:rgba(131,182,221,.045);}
+.mv:last-child{background:rgba(224,169,63,.045);}
+.mv .h{font-size:12px; letter-spacing:.3em; text-transform:uppercase; margin-bottom:14px;}
+.mv.learner .h{color:var(--v-accent);}
+.mv.native .h{color:var(--t-accent);}
+.mv p{font-size:14.5px; margin:0;}
+.mv p a{color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%)); text-decoration:none; border-bottom:1px solid currentColor;}
+@media(max-width:640px){
+  .movements{grid-template-columns:1fr;}
+  .mv:first-child{border-right:0; border-bottom:1px solid var(--line);}
+}
+
+/* gradient run — the five tiers as one movement */
+.run{border:1px solid var(--line); display:grid; grid-template-columns:repeat(5,1fr); overflow:hidden;}
+.run .step{padding:22px 16px; border-right:1px solid var(--line); position:relative;}
+.run .step:last-child{border-right:0;}
+.run .step:nth-child(1){background:color-mix(in oklab, transparent, var(--v-accent) 6%);}
+.run .step:nth-child(2){background:color-mix(in oklab, transparent, var(--v-accent) 9%);}
+.run .step:nth-child(3){background:color-mix(in oklab, transparent, var(--t-accent) 8%);}
+.run .step:nth-child(4){background:color-mix(in oklab, transparent, var(--t-accent) 12%);}
+.run .step:nth-child(5){background:color-mix(in oklab, transparent, var(--t-accent) 17%);}
+.run .t{font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%)); margin-bottom:10px; font-weight:700;}
+.run .step p{font-size:12.5px; margin:0; color:color-mix(in oklab, var(--v-dim), var(--t-dim) calc(var(--mood)*100%));}
+@media(max-width:640px){.run{grid-template-columns:1fr;} .run .step{border-right:0; border-bottom:1px solid var(--line);} .run .step:last-child{border-bottom:0;}}
+
+/* one card, five languages — the meta-layer proof */
+.quad{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+@media(max-width:640px){.quad{grid-template-columns:1fr;}}
+.qcard{border:1px solid var(--line); padding:20px 18px; background:rgba(255,255,255,.015);}
+.qcard .lang{font-size:11px; letter-spacing:.2em; text-transform:uppercase; font-weight:700; color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+.qcard .word{font-size:24px; font-weight:800; margin:4px 0 2px;}
+.qcard .tr{font-size:14.5px; font-weight:700; color:color-mix(in oklab, var(--v-ink), var(--t-ink) calc(var(--mood)*100%)); margin-bottom:12px;}
+.qcard .ex{font-size:13px; color:var(--v-dim);}
+.qcard .ex .en{font-style:italic;}
+.qcard .ex .arrow{opacity:.6; margin:0 4px;}
+.qcard .notes{font-size:12px; color:var(--v-dim); border-top:1px dashed var(--line); margin-top:12px; padding-top:10px;}
+.quad-note{font-size:13px; margin:18px 0 0; max-width:62ch; color:color-mix(in oklab, var(--v-dim), var(--t-dim) calc(var(--mood)*100%));}
+
+/* packs */
+.packs{display:grid; grid-template-columns:repeat(3,1fr); gap:0; border:1px solid var(--line);}
+@media(max-width:640px){.packs{grid-template-columns:1fr;}}
+.pack{padding:24px 20px; border-right:1px solid var(--line);}
+.pack:last-child{border-right:0;}
+.pack .n{font-size:18px; font-weight:800;}
+.pack .lvl{font-size:12px; letter-spacing:.06em; color:var(--v-dim); margin:4px 0 12px;}
+.pack p{font-size:13px; color:var(--v-dim); margin:0;}
+.pack .soon{display:inline-block; font-size:10px; letter-spacing:.2em; text-transform:uppercase; margin-top:12px; padding:3px 8px; border:1px solid var(--line);
+  color:color-mix(in oklab, var(--v-dim), var(--t-dim) calc(var(--mood)*100%));}
+.pack .now{display:inline-block; font-size:10px; letter-spacing:.2em; text-transform:uppercase; margin-top:12px; padding:3px 8px;
+  border:1px solid var(--t-accent); color:var(--t-accent);}
+.pack.locked{opacity:.66;}
+a.pack{text-decoration:none; color:inherit; display:block; transition:background .15s ease, border-color .15s ease;}
+a.pack:hover{background:rgba(224,169,63,.07); border-color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+@media(max-width:640px){.pack{border-right:0; border-bottom:1px solid var(--line);} .pack:last-child{border-bottom:0;}}
+
+.method dl{display:grid; grid-template-columns:max-content 1fr; gap:14px 22px; margin:0;}
+.method dt{font-weight:700; color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%)); white-space:nowrap;}
+@media (max-width:560px){.method dt{white-space:normal;}}  /* a long term (Интервальное повторение по Фибоначчи) pushed the phone page sideways */
+.method .frame > .tag{color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+.method dd{margin:0; font-size:14.5px; color:var(--v-dim);}
+@media(max-width:560px){.method dl{grid-template-columns:1fr; gap:4px 0;} .method dd{margin-bottom:14px;}}
+
+/* FAQ */
+.faq details{border-top:1px solid var(--line);}
+.faq details:last-of-type{border-bottom:1px solid var(--line);}
+.faq summary{list-style:none; cursor:pointer; padding:16px 30px 16px 0; font-size:15px; font-weight:700; position:relative;}
+.faq summary::-webkit-details-marker{display:none;}
+.faq summary::after{content:"+"; position:absolute; right:4px; top:14px; font-size:18px; font-weight:400;
+  color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+.faq details[open] summary::after{content:"\2212";}
+.faq summary:hover{color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%));}
+.faq .a{font-size:14px; margin:0 0 20px; max-width:64ch; color:color-mix(in oklab, var(--v-dim), var(--t-dim) calc(var(--mood)*100%));}
+.faq .a a{color:color-mix(in oklab, var(--v-accent), var(--t-accent) calc(var(--mood)*100%)); text-decoration:none; border-bottom:1px solid currentColor;}
+
+.final{text-align:center; padding:90px 0 100px;}
+.final h2{font-size:clamp(28px,6vw,52px);}
+.final p{color:var(--t-dim); max-width:48ch; margin:14px auto 0; font-size:15px;}
+.final .also{margin-top:22px; font-size:13px;}
+.final .also a{color:var(--t-dim); text-decoration:none; border-bottom:1px solid currentColor;}
+.final .also a:hover{color:var(--t-ink);}
+
+footer{border-top:1px solid var(--line); padding:28px 24px; font-size:12px; color:var(--t-dim); text-align:center; letter-spacing:.04em;}
+footer .epi{font-style:italic; opacity:.78; max-width:54ch; margin:0 auto 12px; line-height:1.7;}
+footer .epi .tr{font-style:normal; opacity:.85; display:block; margin-top:8px; font-size:11.5px;}
+footer .epi-cite{font-style:normal; font-size:11px; letter-spacing:.12em; text-transform:uppercase; opacity:.75; display:inline-block; margin-top:8px;}
+footer .footer-links{display:flex; justify-content:center; align-items:center; gap:12px; flex-wrap:wrap; margin-top:14px;}
+footer .footer-links a{color:inherit; text-decoration:none; opacity:.75; letter-spacing:.04em;}
+footer .footer-links a:hover{opacity:1; text-decoration:underline; text-underline-offset:4px;}
+footer .footer-links .div{opacity:.4;}
+
+/* bundle line in the closing call to action — one Steam bundle per course */
+.bundleline{font-size:14.5px; max-width:56ch; margin:0 auto 22px; opacity:.95;}
+.bundleline b{font-weight:800;}
+:where(a){color:inherit; text-decoration-color:currentColor;}  /* unstyled links inherit the text colour instead of browser blue (~2:1 on this background); zero specificity, so any page rule wins */
+</style>
+<!-- LEARNH1:start -->
+<style>
+.hero h1.learn{font-size:13px; line-height:1.45; letter-spacing:.22em; text-transform:uppercase; font-weight:700; margin:0 0 14px; opacity:.85;}
+.hero h1.learn::before,.hero h1.learn::after{content:none;}
+</style>
+<!-- LEARNH1:end -->
+<!-- FBNAV:start (scripts/stamp_nav.py — edit there, not here) -->
+<style>
+nav.fbnav{display:flex; align-items:center; gap:10px 22px; flex-wrap:wrap;}
+nav.fbnav .fb-logo{color:inherit; text-decoration:none; font-weight:800; letter-spacing:.18em;}
+nav.fbnav .fb-crumbs{display:flex; align-items:baseline; flex-wrap:wrap; gap:0; font-size:13px; letter-spacing:.04em;}
+nav.fbnav .fb-crumbs a:not(.fb-logo){color:inherit; text-decoration:none; opacity:.72;}
+nav.fbnav .fb-crumbs a:not(.fb-logo):hover{opacity:1;}
+nav.fbnav .fb-pipe{opacity:.4; margin:0 10px;}
+nav.fbnav .fb-sep{opacity:.45; margin:0 .5em;}
+nav.fbnav .fb-here{opacity:1;}
+nav.fbnav .fb-links{display:flex; align-items:center; gap:8px 20px; flex-wrap:wrap; margin-left:auto;}
+nav.fbnav .fb-links a{color:inherit; text-decoration:none; opacity:.72; font-size:13px; letter-spacing:.04em; white-space:nowrap;}
+nav.fbnav .fb-links a:hover{opacity:1;}
+nav.fbnav .fb-links a[aria-current]{opacity:1; text-decoration:underline; text-underline-offset:5px;}
+nav.fbnav a.fb-steam{opacity:1; text-decoration:none; font-size:13px; letter-spacing:.04em; color:#100d08; background:#e0a93f; padding:4px 11px; border-radius:3px; font-weight:700;}
+nav.fbnav a.fb-steam:hover{background:#ecbd5c;}
+nav.fbnav .fb-steam-m{display:none;}
+nav.fbnav .lang-switch{margin-left:0;}
+@media (max-width:700px){
+  nav.fbnav .fb-links{order:3; width:100%; margin-left:0; gap:6px 16px;}
+  nav.fbnav .fb-links .fb-steam{display:none;}
+  nav.fbnav .fb-crumbs .fb-pipe, nav.fbnav .fb-crumbs a:not(.fb-logo), nav.fbnav .fb-crumbs .fb-sep, nav.fbnav .fb-crumbs .fb-here{display:none;}
+  nav.fbnav .fb-steam-m{display:inline-block; margin-left:auto;}
+}
+</style>
+<!-- FBNAV:end -->
+</head>
+<body>
+<div class="overlay"></div>
+<div class="vignette"></div>
+
+<nav class="fbnav">
+  <span class="fb-crumbs"><a class="fb-logo" href="index.pt.html">FLASHBOSS</a><span class="fb-pipe">|</span><a href="home.pt.html">início</a><span class="fb-sep"> · </span><a href="packs.pt.html">pacotes</a><span class="fb-sep"> · </span><span class="fb-here">Inglês</span></span>
+  <span class="fb-links">
+    <a href="home.pt.html">início</a>
+    <a href="packs.pt.html" aria-current="page">pacotes</a>
+    <a href="wordlists.pt.html">listas de palavras</a>
+    <a href="lessons.pt.html">lições</a>
+    <a href="manual/">manual</a>
+    <a class="fb-extra" href="resources.pt.html">recursos</a>
+    <a class="fb-steam" href="https://store.steampowered.com/app/5086000/FlashBoss__English_Core/?utm_source=website-english&l=brazilian" target="_blank" rel="noopener">steam</a>
+  </span>
+  <a class="fb-steam fb-steam-m" href="https://store.steampowered.com/app/5086000/FlashBoss__English_Core/?utm_source=website-english&l=brazilian" target="_blank" rel="noopener">steam</a>
+  <div class="lang-switch">
+    <button class="lang-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Escolher idioma">PT<span class="lang-caret">▾</span></button>
+    <ul class="lang-menu" hidden>
+      <li><a href="english.html">English</a></li>
+      <li><a href="english.de.html">Deutsch</a></li>
+      <li><a href="english.es.html">Español</a></li>
+      <li><a href="english.ja.html">日本語</a></li>
+      <li><a href="english.zh.html">简体中文</a></li>
+      <li><a href="english.ru.html">Русский</a></li>
+      <li><a href="english.pt.html" aria-current="true">Português</a></li>
+      <li><a href="english.id.html">Bahasa Indonesia</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+
+  <!-- HERO -->
+  <header class="hero">
+    <img class="hero-img" src="english.webp" alt="FlashBoss — a escola sob uma bandeira inglesa, onde o programa de inglês é ensinado" loading="eager" decoding="async" onerror="this.style.display='none'">
+    <div class="wrap">
+      <p class="kicker reveal">English Core já disponível · <b>1.000 palavras</b> · 40 grupos · 38 lições</p>
+      <h1 class="learn reveal">Aprenda inglês com o FlashBoss</h1>
+      <p class="h1 reveal" aria-hidden="true">Inglês<span class="cursor"></span></p>
+      <p class="tagline reveal">A segunda língua do mundo, ensinada como tal.</p>
+      <p class="sig reveal">Ouça · Leia · Repita · Avalie · Lute</p>
+      <p class="lede reveal">O curso ensina <b>inglês como língua estrangeira</b> em português: traduções, notas, lições e menus. Ele nunca explica o inglês em inglês.</p>
+      <div class="actions reveal">
+        <a class="btn" href="wordlists.pt.html?lang=English&amp;set=Core">Listas de palavras</a>
+        <a class="btn" href="lessons.pt.html?lang=English&amp;set=Core">Lições</a>
+        <a class="btn" href="https://flashboss-demo.pages.dev/">Jogar a demo</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- THE RULING -->
+  <section class="wrap">
+    <div class="frame">
+      <span class="tag">a página da loja diz com todas as letras</span>
+      <h2>Indisponível em inglês</h2>
+      <p class="sub">Foi assim que o curso foi pensado.</p>
+      <p class="body">Cada cartão ensina uma palavra do inglês — com <b>tradução</b>, <b>frase de exemplo traduzida</b> e <b>notas de estudo</b> no idioma de quem aprende. O jogo inteiro também fala esse idioma, dos menus às lutas contra chefes. Desde o primeiro cartão, o inglês é o que se aprende, nunca o que explica.</p>
+      <p class="body">Se o inglês é a sua língua materna, este programa ensina palavras que você já conhece. Seus pacotes de inglês são <b>Adept</b> e <b>Advance</b> — já grátis no jogo base — e é na <a href="latin-roots.html">série Roots</a> que a sua subida continua.</p>
+
+      <div class="movements reveal">
+        <div class="mv learner">
+          <div class="h">Para quem aprende</div>
+          <p>As primeiras 3.000 palavras do inglês em três pacotes, inteiramente em português.</p>
+        </div>
+        <div class="mv native">
+          <div class="h">Para o falante nativo</div>
+          <p>Uma página para passar adiante — e <a href="packs.pt.html">Adept, Advance e a série Roots</a> para o inglês que você ainda não tem.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- THE ROAD -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">O desenho do English Core</span>
+      <h2>As primeiras mil palavras</h2>
+      <p class="sub">Cinco níveis, quarenta grupos de 25 cartões, cada grupo guardado por uma luta contra o chefe.</p>
+      <p class="body">O English Core são as mil palavras mais frequentes, percorridas em ordem: os verbos-motor e as palavrinhas que movem toda frase em inglês, depois as pessoas e a casa, a cidade e o dia de trabalho, e no quinto nível a linguagem da lei, do Estado e do mundo lá fora. As frases de exemplo crescem com você e nunca passam à frente do que já foi ensinado. Termine o Core e você terá lido <b>mais de 7.000 palavras de inglês em contexto</b>.</p>
+      <div class="run reveal">
+        <div class="step"><div class="t">Nível 1</div><p>O motor central — have, go, as palavrinhas — os primeiros passos, pessoas e casa, sentimentos.</p></div>
+        <div class="step"><div class="t">Nível 2</div><p>Corpo e coração, tempo e medida, parentes e amigos, mãos à obra, cidade e mesa.</p></div>
+        <div class="step"><div class="t">Nível 3</div><p>Trabalho, verbos em movimento, tempo e lugar, lei e ordem, mundo afora.</p></div>
+        <div class="step"><div class="t">Nível 4</div><p>Crime e tribunal, gente e sentimento, escola e trabalho, terra e lugar, ganhando ritmo.</p></div>
+        <div class="step"><div class="t">Nível 5</div><p>Conflito e lei, Estado e direito, cenas do dia a dia, a aposta sobe — até a última página.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ONE CARD, FOUR LANGUAGES -->
+  <section class="wrap">
+    <div class="frame reveal">
+      <span class="tag">um cartão, cinco idiomas</span>
+      <h2>O idioma de quem aprende, em cada cartão</h2>
+      <p class="sub">O cartão 1 do English Core — a palavra <b style="color:inherit;">have</b> — exatamente como vem no jogo, em cinco dos idiomas.</p>
+      <div class="quad">
+        <div class="qcard reveal">
+          <div class="lang">Português</div>
+          <div class="word">have</div>
+          <div class="tr">ter</div>
+          <div class="ex"><span class="en">I have time now.</span><span class="arrow">→</span>Eu tenho tempo agora.</div>
+          <div class="notes">verbo | ter, possuir. 'have got' significa o mesmo. Formas: has, had.</div>
+        </div>
+        <div class="qcard reveal">
+          <div class="lang">Español</div>
+          <div class="word">have</div>
+          <div class="tr">tener</div>
+          <div class="ex"><span class="en">I have time now.</span><span class="arrow">→</span>Ahora tengo tiempo.</div>
+          <div class="notes">verbo | tener, poseer. 'have got' es lo mismo. Formas: has, had.</div>
+        </div>
+        <div class="qcard reveal">
+          <div class="lang">日本語</div>
+          <div class="word">have</div>
+          <div class="tr">持っている、所有する</div>
+          <div class="ex"><span class="en">I have time now.</span><span class="arrow">→</span>今は時間があります。</div>
+          <div class="notes">動詞 | 持つ、所有する。'have got' も同義。活用: has, had。</div>
+        </div>
+        <div class="qcard reveal">
+          <div class="lang">简体中文</div>
+          <div class="word">have</div>
+          <div class="tr">有；拥有</div>
+          <div class="ex"><span class="en">I have time now.</span><span class="arrow">→</span>我现在有时间。</div>
+          <div class="notes">动词｜拥有、持有。「have got」意思相同。形式：has, had。</div>
+        </div>
+        <div class="qcard reveal">
+          <div class="lang">Русский</div>
+          <div class="word">have</div>
+          <div class="tr">иметь, обладать</div>
+          <div class="ex"><span class="en">I have time now.</span><span class="arrow">→</span>У меня сейчас есть время.</div>
+          <div class="notes">глагол | иметь, владеть. 'have got' — то же самое. Формы: has, had.</div>
+        </div>
+      </div>
+      <p class="quad-note">Todos os 3.000 cartões do programa trazem todos esses idiomas, sem lacunas.</p>
+    </div>
+  </section>
+
+  <!-- THE ROAD TO 3,000 -->
+  <section class="wrap">
+    <div class="reveal">
+      <h2>O caminho até 3.000</h2>
+      <p class="sub">Três pacotes de 1.000 palavras cada, em sequência. Todos os três já saíram.</p>
+      <div class="packs">
+        <a class="pack" href="https://store.steampowered.com/app/5086000/FlashBoss__English_Core/?utm_source=website-english&l=brazilian">
+          <div class="n">English Core</div>
+          <div class="lvl">A1–A2 · 1.000 palavras · 38 lições</div>
+          <p>As mil palavras mais frequentes, em cinco níveis — a base sobre a qual todo o resto se apoia. Requer o jogo base.</p>
+          <span class="now">já disponível</span>
+        </a>
+        <a class="pack" href="https://store.steampowered.com/app/5086010/?utm_source=website-english&l=brazilian" target="_blank" rel="noopener">
+          <div class="n">English Pareto 1</div>
+          <div class="lvl">1.000 palavras</div>
+          <p>As mil seguintes em frequência — o mesmo método, um degrau acima. Requer o Core.</p>
+          <span class="now">já disponível</span>
+        </a>
+        <a class="pack" href="https://store.steampowered.com/app/5086020/?utm_source=website-english&l=brazilian" target="_blank" rel="noopener">
+          <div class="n">English Pareto 2</div>
+          <div class="lvl">1.000 palavras</div>
+          <p>As terceiras mil da jornada — a cauda longa que já se lê como fluência. Requer o Pareto 1.</p>
+          <span class="now">já disponível</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- METHOD -->
+  <section class="wrap method">
+    <div class="frame reveal">
+      <span class="tag">Como fica na memória</span>
+      <h2>Flashcards como um sistema integrado</h2>
+      <dl>
+        <dt>SRS de Fibonacci</dt><dd>Avalie cada cartão de 0 a 5. Quanto melhor você conhece uma palavra, mais ela demora a voltar — repetição espaçada em intervalos de Fibonacci.</dd>
+        <dt>Lutas contra chefes</dt><dd>Cada um dos quarenta grupos é guardado por um duelo que você só vence encarando e superando suas palavras mais difíceis.</dd>
+        <dt>Formatura</dt><dd>Vença um grupo e os cartões dele saem de vez do seu baralho diário. O baralho diminui conforme você aprende.</dd>
+        <dt>Seu idioma</dt><dd>Tradução, exemplo traduzido e notas de estudo em português em cada cartão — e a interface também fala português.</dd>
+        <dt>Áudio</dt><dd>Síntese de voz Piper em inglês claro, em cada palavra e frase de exemplo. É síntese, sem gravação de locutor — e dizemos isso abertamente.</dd>
+        <dt>Duas grafias</dt><dd>Base em inglês americano, com opção completa de grafia britânica — colour ou color, com um único ajuste.</dd>
+        <dt>Lições</dt><dd>38 lições de referência — ordem das palavras, artigos, tempos verbais — cada uma aparece no cartão em que você precisa dela pela primeira vez, em português.</dd>
+        <dt>Frequência</dt><dd>As palavras chegam na ordem em que o inglês realmente as usa: as mil que mais carregam a língua vêm primeiro.</dd>
+      </dl>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="wrap faq">
+    <div class="reveal">
+      <h2>Perguntas</h2>
+      <p class="sub">O que as pessoas perguntam antes de comprar.</p>
+
+      <details>
+        <summary>O inglês é minha língua materna — devo comprar?</summary>
+        <p class="a">Não. Ele ensina os primeiros milhares de palavras do inglês — palavras que você já conhece. Seus pacotes de inglês são <b>Adept</b> e <b>Advance</b>, grátis no jogo base, e a <a href="latin-roots.html">série Roots</a> ensina de onde veio a sua língua.</p>
+      </details>
+
+      <details>
+        <summary>A partir de quais idiomas posso aprender inglês?</summary>
+        <p class="a">Português, alemão, espanhol, japonês, chinês simplificado, russo e indonésio. Cada cartão traz tradução, frase de exemplo traduzida e notas de estudo em todos eles, e a interface do jogo fala cada um. Não é preciso saber inglês para jogar.</p>
+      </details>
+
+      <details>
+        <summary>Preciso de mais alguma coisa para jogar?</summary>
+        <p class="a">Sim. O English Core é um DLC do jogo base FlashBoss, então você precisa também do jogo base. O Pareto 1 requer o Core, e o Pareto 2 requer o Pareto 1 — os pacotes se apoiam uns nos outros, em ordem. No Windows 10 você também precisa do <a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows Terminal</a> — um download gratuito e seguro da Microsoft Store.</p>
+      </details>
+
+
+
+      <details>
+        <summary>Posso ver as listas de palavras antes de comprar?</summary>
+        <p class="a">Sim — todas as três. Core, Pareto 1 e Pareto 2 estão na <a href="wordlists.pt.html?lang=English&amp;set=Core">página de listas de palavras</a>, com leitura gratuita antes da compra. Também há uma demo jogável da luta contra o chefe no navegador: <a href="https://flashboss-demo.pages.dev/">experimente a demo</a>.</p>
+      </details>
+    </div>
+  </section>
+
+  <!-- FINAL CTA -->
+  <section class="final wrap reveal">
+    <h2>Passe adiante.</h2>
+    <p>Mil palavras como chão firme, três mil em sequência — inteiramente no idioma de quem aprende.</p>
+    <p style="margin-top:26px;"><a class="btn hot" href="https://store.steampowered.com/app/5086000/FlashBoss__English_Core/?utm_source=website-english&l=brazilian" target="_blank" rel="noopener">Baixe o FlashBoss na Steam →</a></p>
+    <p class="also">ou entregue a quem aprende a página dele: <a href="english.de.html">Deutsch</a> · <a href="english.es.html">Español</a> · <a href="english.ja.html">日本語</a> · <a href="english.zh.html">简体中文</a> · <a href="english.ru.html">Русский</a></p>
+    <p class="bundleline">Tudo isto em uma só compra: <a href="https://store.steampowered.com/bundle/86442/?utm_source=website-bundle&l=brazilian" target="_blank" rel="noopener"><b>FlashBoss American English — The Complete Course</b></a>. Já tem uma parte? A Steam cobra só o que falta.</p>
+  </section>
+
+</main>
+
+<footer>
+  <p class="epi">“A whole world of books lies beyond the last page you have just read.”<span class="epi-cite">English Core · Tier 5 · the last card</span></p>
+  <span class="footer-links">
+    <a href="home.pt.html">início</a>
+    <span class="div">·</span>
+    <a href="packs.pt.html">pacotes</a>
+    <span class="div">·</span>
+    <a href="manual/">passo a passo (beta)</a>
+    <span class="div">·</span>
+    <a href="https://store.steampowered.com/app/5086000/FlashBoss__English_Core/?utm_source=website-english&l=brazilian" target="_blank" rel="noopener">steam</a>
+  </span>
+</footer>
+
+<script>
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e);});
+})();
+(function(){
+  var root=document.documentElement,ticking=false;
+  function update(){var max=document.body.scrollHeight-window.innerHeight;var p=max>0?Math.min(1,Math.max(0,window.scrollY/max)):0;root.style.setProperty('--mood',(p*p*(3-2*p)).toFixed(3));ticking=false;}
+  window.addEventListener('scroll',function(){if(!ticking){requestAnimationFrame(update);ticking=true;}},{passive:true});update();
+})();
+</script>
+<script>
+// language dropdown: button toggles the menu; click-away / Esc closes it
+(function(){
+  var sw=document.querySelector('.lang-switch'); if(!sw) return;
+  var btn=sw.querySelector('.lang-toggle'), menu=sw.querySelector('.lang-menu');
+  function close(){ menu.hidden=true; btn.setAttribute('aria-expanded','false'); }
+  btn.addEventListener('click', function(e){ e.stopPropagation(); var willOpen=menu.hidden; menu.hidden=!willOpen; btn.setAttribute('aria-expanded', String(willOpen)); });
+  document.addEventListener('click', function(e){ if(!sw.contains(e.target)) close(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+})();
+</script>
+</body>
+</html>
