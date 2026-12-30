@@ -44,7 +44,7 @@
     'greek-roots':    ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
     'english':        ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
     'affiliate':      ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
-    'in-development': ['de', 'es', 'ja', 'zh', 'ru'],
+    'in-development': ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
     'immersion':      ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
     'swahili':        ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
     'the-guide':      ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],

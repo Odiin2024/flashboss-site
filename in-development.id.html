@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<!-- In Development. Rewritten 2026-09-19 from a placeholder card into the real list.
+     EVERY pack named here was counted from knight/flashcard_sets on 2026-09-19 —
+     nothing is listed that does not exist as cards in the tree, and nothing carries
+     a date, because none of it has one. When a pack ships it moves to packs.html and
+     leaves this page; that is the only maintenance this page needs.
+     Polish and Portuguese are named without counts on purpose: their word lists are
+     locked but no cards are authored yet, so the folders are empty.
+     The locale siblings (.de .es .ja .zh .ru) still hold the old placeholder card
+     and need this content translated. -->
+<title>Dalam pengembangan — FlashBoss</title>
+<meta name="description" content="Yang sedang dibangun FlashBoss berikutnya: Yunani Kuno dan Yunani Modern, serta dua cabang Latin. Dihitung dari paketnya, tanpa tanggal rilis.">
+<link rel="icon" type="image/png" href="favicon.png"><link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://odiin2024.github.io/flashboss-site/in-development.id.html">
+<link rel="alternate" hreflang="en" href="https://odiin2024.github.io/flashboss-site/in-development.html">
+<link rel="alternate" hreflang="de" href="https://odiin2024.github.io/flashboss-site/in-development.de.html">
+<link rel="alternate" hreflang="es" href="https://odiin2024.github.io/flashboss-site/in-development.es.html">
+<link rel="alternate" hreflang="ja" href="https://odiin2024.github.io/flashboss-site/in-development.ja.html">
+<link rel="alternate" hreflang="zh" href="https://odiin2024.github.io/flashboss-site/in-development.zh.html">
+<link rel="alternate" hreflang="ru" href="https://odiin2024.github.io/flashboss-site/in-development.ru.html">
+<link rel="alternate" hreflang="pt" href="https://odiin2024.github.io/flashboss-site/in-development.pt.html">
+<link rel="alternate" hreflang="id" href="https://odiin2024.github.io/flashboss-site/in-development.id.html">
+<link rel="alternate" hreflang="x-default" href="https://odiin2024.github.io/flashboss-site/in-development.html">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;0,800;1,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --mono:'JetBrains Mono', ui-monospace, 'SF Mono', Menlo, Consolas, monospace;
+  --bg:#100d08; --panel:#16120b; --ink:#ecdcb6; --dim:#b3a075; --faint:#7a6c4d;
+  --accent:#e0a93f; --blue:#7ec8ff; --green:#83b6dd;  /* was #62d38a: the palette law, never green; the token name is kept so every use follows */ --line:#3a3120; --rule:#2a2417;
+}
+*{box-sizing:border-box; margin:0; padding:0;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--mono); background:linear-gradient(180deg, var(--bg) 0%, #171421 100%); background-color:var(--bg); color:var(--ink); line-height:1.6; -webkit-font-smoothing:antialiased; overflow-x:hidden;}
+.overlay{position:fixed; inset:0; pointer-events:none; z-index:9999;
+  background:repeating-linear-gradient(to bottom,rgba(0,0,0,0) 0 2px,rgba(0,0,0,.045) 3px,rgba(0,0,0,0) 4px); mix-blend-mode:multiply;}
+.wrap{max-width:900px; margin:0 auto; padding:0 24px;}
+a{color:var(--blue);}
+
+nav{display:flex; align-items:center; padding:18px 24px; font-size:13px; letter-spacing:.04em; border-bottom:1px solid var(--line); background:var(--bg); position:relative; z-index:5;}
+nav .brand{font-weight:500; letter-spacing:.1em; color:var(--dim); margin-right:auto;}
+nav .brand a{color:var(--dim); text-decoration:none;}
+nav .brand a:hover{color:var(--ink);}
+nav .brand .logo{font-weight:800; letter-spacing:.18em; color:var(--ink);}
+nav .brand .here{font-weight:800; color:var(--ink);}
+nav .brand .pipe{color:var(--dim); margin:0 11px;}
+nav .links a{color:var(--ink); text-decoration:none; opacity:.7; margin-left:22px;}
+nav .links a:hover{opacity:1; text-decoration:underline; text-underline-offset:4px;}
+@media(max-width:640px){ nav .links a:not(.keep){display:none;} nav .brand .pipe, nav .brand .here{display:none;} nav .brand a:not(.logo){display:none;} }
+.lang-switch{flex:none; margin-left:22px; position:relative;}
+.lang-toggle{display:inline-flex; align-items:center; gap:5px; font-family:var(--mono); font-size:12px; font-weight:700; letter-spacing:.1em; color:var(--ink); background:var(--bg); border:1px solid var(--dim); padding:5px 8px; line-height:1; cursor:pointer;}
+.lang-toggle:hover, .lang-toggle[aria-expanded="true"]{background:var(--ink); color:var(--bg);}
+.lang-caret{font-size:8px; line-height:1; transition:transform .15s ease;}
+.lang-toggle[aria-expanded="true"] .lang-caret{transform:rotate(180deg);}
+.lang-menu{position:absolute; top:calc(100% + 5px); right:0; margin:0; padding:4px; list-style:none; background:var(--bg); border:1px solid var(--dim); min-width:120px; z-index:50;}
+.lang-menu[hidden]{display:none;}
+.lang-menu a{display:block; font-size:12px; color:var(--ink); text-decoration:none; padding:7px 10px; white-space:nowrap;}
+.lang-menu a[aria-current="true"]{color:var(--accent);}
+
+.reveal{opacity:0; transform:translateY(12px); transition:opacity .6s ease, transform .6s ease;}
+.reveal.in{opacity:1; transform:none;}
+
+header.top{padding:64px 24px 10px;}  /* header.top outranks .wrap: keep the 24px gutter */
+header.top .kicker{font-size:12px; letter-spacing:.32em; text-transform:uppercase; color:var(--dim); margin-bottom:20px;}
+header.top h1{font-size:clamp(34px,8vw,64px); font-weight:800; letter-spacing:-.015em; line-height:1;}
+.cursor{display:inline-block; width:.5em; height:.9em; background:color-mix(in oklab, var(--accent), transparent 25%); vertical-align:-.06em; margin-left:.1em; animation:blink 1.05s steps(1) infinite;}
+@keyframes blink{50%{opacity:0;}}
+header.top .lede{font-size:clamp(15px,2.2vw,17px); color:var(--dim); max-width:62ch; margin-top:20px;}
+header.top .lede b{color:var(--ink); font-weight:700;}
+
+section{padding:40px 0 10px;}
+h2{font-size:12px; letter-spacing:.3em; text-transform:uppercase; color:var(--accent); font-weight:700; margin:0 0 6px;}
+.secnote{font-size:13px; color:var(--dim); margin:0 0 20px; max-width:66ch;}
+
+.item{border:1px solid var(--line); border-left:3px solid var(--line); padding:18px 20px 16px; margin-bottom:12px; background:rgba(255,255,255,.012);}
+.item.built{border-left-color:var(--green);}
+.item.writing{border-left-color:var(--accent);}  /* unused today: the state for a pack being written now */
+.item.planned{border-left-color:var(--faint); border-left-style:dashed;}
+.item .h{display:flex; align-items:baseline; gap:12px; flex-wrap:wrap;}
+.item .n{font-size:17px; font-weight:800;}
+.item .state{font-size:10px; letter-spacing:.18em; text-transform:uppercase; border:1px solid currentColor; padding:3px 8px; white-space:nowrap;}
+.item.built .state{color:var(--green);}
+.item.writing .state{color:var(--accent);}
+.item.planned .state{color:var(--faint);}
+.item .facts{font-size:12px; color:var(--dim); margin-top:6px; letter-spacing:.02em;}
+.item p{font-size:14px; color:var(--dim); margin-top:10px; max-width:70ch;}
+.item p b{color:var(--ink); font-weight:700;}
+
+.legend{border:1px solid var(--line); padding:16px 18px; margin:0 0 26px; font-size:13px; color:var(--dim); background:rgba(255,255,255,.012);}
+.legend div{padding:4px 0;}
+.legend b{color:var(--ink);}
+.legend .g{color:var(--green); font-weight:800;}
+.legend .a{color:var(--accent); font-weight:800;}
+.legend .f{color:var(--faint); font-weight:800;}
+
+.note{font-size:13px; color:var(--dim); border-top:1px solid var(--rule); padding-top:14px; margin-top:26px; max-width:70ch;}
+.note b{color:var(--ink);}
+.joke{font-size:13.5px; color:var(--dim); font-style:italic; margin-top:10px;}
+
+footer{border-top:1px solid var(--line); padding:28px 24px; margin-top:50px; font-size:12px; color:var(--dim); text-align:center; letter-spacing:.04em;}
+footer a{color:inherit; text-decoration:none; opacity:.75;}
+footer a:hover{opacity:1; text-decoration:underline; text-underline-offset:4px;}
+footer .div{opacity:.4; margin:0 8px;}
+:where(a){color:inherit; text-decoration-color:currentColor;}  /* unstyled links inherit the text colour instead of browser blue (~2:1 on this background); zero specificity, so any page rule wins */
+</style>
+<!-- FBNAV:start (scripts/stamp_nav.py — edit there, not here) -->
+<style>
+nav.fbnav{display:flex; align-items:center; gap:10px 22px; flex-wrap:wrap;}
+nav.fbnav .fb-logo{color:inherit; text-decoration:none; font-weight:800; letter-spacing:.18em;}
+nav.fbnav .fb-crumbs{display:flex; align-items:baseline; flex-wrap:wrap; gap:0; font-size:13px; letter-spacing:.04em;}
+nav.fbnav .fb-crumbs a:not(.fb-logo){color:inherit; text-decoration:none; opacity:.72;}
+nav.fbnav .fb-crumbs a:not(.fb-logo):hover{opacity:1;}
+nav.fbnav .fb-pipe{opacity:.4; margin:0 10px;}
+nav.fbnav .fb-sep{opacity:.45; margin:0 .5em;}
+nav.fbnav .fb-here{opacity:1;}
+nav.fbnav .fb-links{display:flex; align-items:center; gap:8px 20px; flex-wrap:wrap; margin-left:auto;}
+nav.fbnav .fb-links a{color:inherit; text-decoration:none; opacity:.72; font-size:13px; letter-spacing:.04em; white-space:nowrap;}
+nav.fbnav .fb-links a:hover{opacity:1;}
+nav.fbnav .fb-links a[aria-current]{opacity:1; text-decoration:underline; text-underline-offset:5px;}
+nav.fbnav a.fb-steam{opacity:1; text-decoration:none; font-size:13px; letter-spacing:.04em; color:#100d08; background:#e0a93f; padding:4px 11px; border-radius:3px; font-weight:700;}
+nav.fbnav a.fb-steam:hover{background:#ecbd5c;}
+nav.fbnav .fb-steam-m{display:none;}
+nav.fbnav .lang-switch{margin-left:0;}
+@media (max-width:700px){
+  nav.fbnav .fb-links{order:3; width:100%; margin-left:0; gap:6px 16px;}
+  nav.fbnav .fb-links .fb-steam{display:none;}
+  nav.fbnav .fb-crumbs .fb-pipe, nav.fbnav .fb-crumbs a:not(.fb-logo), nav.fbnav .fb-crumbs .fb-sep, nav.fbnav .fb-crumbs .fb-here{display:none;}
+  nav.fbnav .fb-steam-m{display:inline-block; margin-left:auto;}
+}
+</style>
+<!-- FBNAV:end -->
+</head>
+<body>
+<div class="overlay"></div>
+
+<nav class="fbnav">
+  <span class="fb-crumbs"><a class="fb-logo" href="index.id.html">FLASHBOSS</a><span class="fb-pipe">|</span><a href="home.id.html">beranda</a><span class="fb-sep"> · </span><a href="packs.id.html">paket</a><span class="fb-sep"> · </span><span class="fb-here">dalam pengembangan</span></span>
+  <span class="fb-links">
+    <a href="home.id.html">beranda</a>
+    <a href="packs.id.html" aria-current="page">paket</a>
+    <a href="wordlists.id.html">daftar kata</a>
+    <a href="lessons.id.html">pelajaran</a>
+    <a href="manual/">panduan</a>
+    <a class="fb-extra" href="immersion.id.html">jalur bahasa Inggris</a>
+    <a class="fb-extra" href="voices.id.html">suara</a>
+    <a class="fb-steam" href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-in-development&l=indonesian" target="_blank" rel="noopener">steam</a>
+  </span>
+  <a class="fb-steam fb-steam-m" href="https://store.steampowered.com/app/4134440/FlashBoss/?utm_source=website-in-development&l=indonesian" target="_blank" rel="noopener">steam</a>
+  <div class="lang-switch">
+    <button class="lang-toggle" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Pilih bahasa">ID<span class="lang-caret">&#9662;</span></button>
+    <ul class="lang-menu" hidden>
+      <li><a href="in-development.html">English</a></li>
+      <li><a href="in-development.de.html">Deutsch</a></li>
+      <li><a href="in-development.es.html">Español</a></li>
+      <li><a href="in-development.ja.html">日本語</a></li>
+      <li><a href="in-development.zh.html">简体中文</a></li>
+      <li><a href="in-development.ru.html">Русский</a></li>
+      <li><a href="in-development.pt.html">Português</a></li>
+      <li><a href="in-development.id.html" aria-current="true">Bahasa Indonesia</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main>
+  <header class="top wrap">
+    <p class="kicker reveal">Belum dirilis</p>
+    <h1 class="reveal">Dalam pengembangan<span class="cursor"></span></h1>
+    <p class="lede reveal">Apa yang sedang dibangun, dan sudah sejauh mana. <b>Tidak ada di halaman ini yang punya tanggal rilis</b>, karena memang belum ada — tanggal dipasang ketika paketnya siap, tidak sebelumnya. Semua yang tercantum di sini sudah ada hari ini sebagai kartu sungguhan; angkanya diambil dari paket itu sendiri.</p>
+  </header>
+
+  <section class="wrap">
+    <div class="legend reveal">
+      <div><span class="g">▍</span> <b>Kartu sudah ditulis</b> — paketnya sudah ditulis dan dihitung. Yang tersisa adalah pemeriksaan, audio, dan halaman toko.</div>
+      <div><span class="f">▍</span> <b>Direncanakan</b> — sudah diputuskan dan didata, belum dimulai. Kartunya belum ada.</div>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>Bahasa baru</h2>
+    <p class="secnote">Masing-masing adalah kursus lengkap dengan bentuk yang biasa — Core, lalu Pareto 1 dan Pareto 2, lima tingkat per paket.</p>
+
+    <div class="item built reveal">
+      <div class="h"><span class="n">Yunani Modern</span><span class="state">Kartu sudah ditulis</span></div>
+      <div class="facts">Core, Pareto 1, dan Pareto 2 · masing-masing 1.000 kata · masing-masing 40 kelompok</div>
+      <p>Ελληνικά, bahasa yang masih hidup, dengan tangga alfabet di pelajaran-pelajaran awal. Jangan tertukar dengan Yunani Kuno di bawah, atau dengan <a href="greek-roots.id.html">Greek Roots</a>, yang mengajarkan bahasa Yunani yang sudah ada di dalam bahasa Inggris.</p>
+    </div>
+
+    <div class="item built reveal">
+      <div class="h"><span class="n">Yunani Kuno</span><span class="state">Kartu sudah ditulis</span></div>
+      <div class="facts">Core dan Pareto 1 · masing-masing 1.000 kata · masing-masing 40 kelompok · Pareto 2 direncanakan</div>
+      <p>Kursus membaca, dengan bentuk seperti kursus <a href="latin.id.html">Latin</a>: kalimatnya mula-mula disusun untuk tingkatnya dan berakhir persis seperti yang ditulis para pengarangnya.</p>
+    </div>
+
+    <div class="item planned reveal">
+      <div class="h"><span class="n">Polandia dan Portugis</span><span class="state">Direncanakan</span></div>
+      <div class="facts">Daftar kata sudah ditetapkan · belum ada kartu yang ditulis</div>
+      <p>Tulang punggung frekuensinya sudah dipilih dan ditetapkan, dan itulah separuh pekerjaan yang menentukan apa yang diajarkan sebuah kursus. Kartunya sendiri belum ditulis.</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+    <h2>Melampaui batang utama Latin</h2>
+    <p class="secnote">Latin Core dan Latin Pareto adalah seluruh kursus membaca 2.000 kata, dengan tata bahasa lengkap di tingkat 10. Tangga ketiga memang sengaja tidak ada.</p>
+
+    <div class="item planned reveal">
+      <div class="h"><span class="n">Latin — dua cabang</span><span class="state">Direncanakan</span></div>
+      <div class="facts">Puisi klasik · atau Latin gerejawi</div>
+      <p>Setelah 2.000 kata, bahasa Latin benar-benar bercabang, dan seribu kata berikutnya bergantung pada apa yang ingin kamu baca: <b>puisi klasik</b> — Vergilius, Ovidius, Catullus, Horatius — atau <b>Latin gerejawi</b>, Vulgata, himne, dan liturgi. Keduanya sudah didata dan disiapkan tempatnya. Belum ada yang dibangun, dan tidak ada yang mensyaratkan yang lain.</p>
+    </div>
+  </section>
+
+  <section class="wrap">
+
+    <p class="note">Semua di atas dihitung dari paketnya pada <b>19 September 2026</b>. Sebuah paket meninggalkan halaman ini pada hari ia mulai dijual dan muncul di <a href="packs.id.html">daftar paket</a> — jadi kalau ada yang hilang dari sini, carilah di sana.</p>
+    <p class="joke">Dan ya — halaman yang mendaftar apa yang sedang dikembangkan ini dulunya juga sedang dikembangkan.</p>
+  </section>
+</main>
+
+<footer>
+  <a href="home.id.html">beranda</a><span class="div">·</span>
+  <a href="packs.id.html">paket</a><span class="div">·</span>
+  <a href="immersion.id.html">jalur bahasa Inggris</a><span class="div">·</span>
+  <a href="voices.id.html">suara</a><span class="div">·</span>
+  <a href="resources.id.html">sumber belajar</a>
+</footer>
+
+<script>
+(function(){
+  var sw=document.querySelector('.lang-switch'); if(!sw) return;
+  var btn=sw.querySelector('.lang-toggle'), menu=sw.querySelector('.lang-menu');
+  function close(){ menu.hidden=true; btn.setAttribute('aria-expanded','false'); }
+  btn.addEventListener('click', function(e){ e.stopPropagation(); var o=menu.hidden; menu.hidden=!o; btn.setAttribute('aria-expanded', String(o)); });
+  document.addEventListener('click', function(e){ if(!sw.contains(e.target)) close(); });
+  document.addEventListener('keydown', function(e){ if(e.key==='Escape') close(); });
+})();
+(function(){
+  var els=document.querySelectorAll('.reveal');
+  if(!('IntersectionObserver' in window)){els.forEach(function(e){e.classList.add('in');});return;}
+  var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}});},{threshold:.12,rootMargin:'0px 0px -8% 0px'});
+  els.forEach(function(e){io.observe(e);});
+})();
+</script>
+</body>
+</html>
