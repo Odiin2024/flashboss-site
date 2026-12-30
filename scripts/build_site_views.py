@@ -120,7 +120,8 @@ def ck(p):
     m = re.search(r'cluster(\d+)_(\d+)', os.path.basename(p))
     return (int(m.group(1)), int(m.group(2)))
 
-NAME_LOCALES = ("", "_de", "_es", "_ja", "_zh", "_ru", "_ar")   # _ar: wordlists.ar.html, 2026-11-02
+# _ar: wordlists.ar.html, 2026-11-02. _pt, _id: wordlists.pt/.id.html, 2026-12-30.
+NAME_LOCALES = ("", "_de", "_es", "_ja", "_zh", "_ru", "_ar", "_pt", "_id")
 
 def cluster_names(setdir):
     """The authored cluster labels, keyed by folder slug, per locale.
@@ -308,6 +309,16 @@ if __name__ == "__main__":
                   ("data/russian/CORE_FINAL.json",        ("de", "es", "ja", "zh", "ar"),       True),
                   ("data/russian/PARETO1_FINAL.json",     ("de", "es", "ja", "zh", "ar"),       True),
                   ("data/russian/PARETO2_FINAL.json",     ("de", "es", "ja", "zh", "ar"),       True)]
+        # Portuguese and Indonesian (2026-12-30). Every course the site lists carries both,
+        # except the Roots, Adept and Advance (English on purpose) and Indonesian itself,
+        # whose cards carry no Translation_id: it is their own language.
+        for _l in ("german", "spanish", "italian", "french", "esperanto", "swahili", "latin",
+                   "russian", "indonesian", "toki_pona", "english/core", "english/p1", "english/p2"):
+            for _f in ("CORE_FINAL.json", "PARETO1_FINAL.json", "PARETO2_FINAL.json"):
+                if os.path.isfile(f"data/{_l}/{_f}"):
+                    EXPECT.append((f"data/{_l}/{_f}",
+                                   ("pt",) if _l == "indonesian" else ("pt", "id"),
+                                   _l == "indonesian"))
         holes = []
         for rel, locs, wants_example in EXPECT:
             cards = [c for cl in _json.load(open(rel, encoding="utf-8"))["clusters"]

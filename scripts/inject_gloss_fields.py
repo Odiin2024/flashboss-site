@@ -36,7 +36,8 @@ DEFAULT_REPO = os.environ.get("FLASHBOSS_CARDS", "/home/odiin/Documents/Bootcamp
 
 # "ar" since 2026-11-02, for wordlists.ar.html: every foreign course's cards carry
 # Translation_ar upstream (the Arabic interface shipped in the new window).
-LOCALES = ("de", "es", "ja", "zh", "ru", "ar")
+# "pt" and "id" since 2026-12-30, for wordlists.pt.html and wordlists.id.html.
+LOCALES = ("de", "es", "ja", "zh", "ru", "ar", "pt", "id")
 
 # Russian comes from the card's own Translation_ru, like every other locale. Until
 # 2026-09-30 it was sourced from the English Translation (the stopgap from before a ru
@@ -61,6 +62,10 @@ SELF_LOCALE_SETS = {
     # sentence, exactly as the German page does for German.
     "data/russian/CORE_FINAL.json", "data/russian/PARETO1_FINAL.json",
     "data/russian/PARETO2_FINAL.json",
+    # Indonesian joined 2026-12-30: wordlists.id.html shows an Indonesian card its
+    # example sentence.
+    "data/indonesian/CORE_FINAL.json", "data/indonesian/PARETO1_FINAL.json",
+    "data/indonesian/PARETO2_FINAL.json",
 }
 
 # site data file (relative to site root) -> repo set dir (relative to flashcard_sets)

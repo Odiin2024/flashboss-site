@@ -14,7 +14,7 @@ import glob, os, re, shutil, sys
 # branch with local edits, so a site refresh reads an export of the release branch
 # (git archive origin/tauri-release flashcard_sets | tar -x -C <dir>) and points this at it.
 REPO = os.environ.get("FLASHBOSS_CARDS", "/home/odiin/Documents/Bootcamp/knight/flashcard_sets")
-LOCALES = ("", "_de", "_es", "_ja", "_zh", "_ru", "_ar", "_gb")   # _ar added 2026-11-02 for lessons.ar.html   # _gb is the British lesson twin, used by the UK/US toggle
+LOCALES = ("", "_de", "_es", "_ja", "_zh", "_ru", "_ar", "_pt", "_id", "_gb")   # _pt, _id added 2026-12-30   # _ar added 2026-11-02 for lessons.ar.html   # _gb is the British lesson twin, used by the UK/US toggle
 # _ru added 2026-09-19: every foreign pack has carried Russian lesson twins upstream
 # for a while, and none of them were being copied, so lessons.ru.html showed the
 # English lessons to a Russian reader. It asks for the twin now.

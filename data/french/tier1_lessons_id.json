@@ -1,0 +1,538 @@
+[
+  {
+    "lesson_id": "001",
+    "trigger_word": "bonjour",
+    "trigger_card_number": 1,
+    "title": "PELAJARAN 1: PELAFALAN PRANCIS",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "Bienvenue! Ejaan Prancis tampak rumit,",
+          "tetapi bunyinya sangat teratur.",
+          "",
+          "a = a pada 'mata'                        Tekan 1",
+          "   la, ça, table",
+          "",
+          "é = e pada 'sate' (tertutup, tegang)     Tekan 2",
+          "   café, été, désolé",
+          "",
+          "è/ê = e pada 'bebek' (lebih terbuka)     Tekan 3",
+          "   mère, père, être",
+          "",
+          "i = i pada 'ini'                         Tekan 4",
+          "   ici, midi, merci",
+          "",
+          "o/ô = o pada 'toko'                      Tekan 5",
+          "   mot, vélo, hôtel"
+        ],
+        "pronunciation": "Leçon un",
+        "pronunciation_mappings": {
+          "1": "La. Ça. Table.",
+          "2": "Café. Été. Désolé.",
+          "3": "Mère. Père. Être.",
+          "4": "Ici. Midi. Merci.",
+          "5": "Mot. Vélo. Hôtel."
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "VOKAL NASAL: udara lewat hidung. Ucapkan",
+          "vokalnya saja, tanpa n, m, atau ng di akhir:",
+          "",
+          "an/en = a nasal                          Tekan 1",
+          "   France, enfant, dans",
+          "",
+          "in/ain/ein = e nasal (e pada 'bebek')    Tekan 2",
+          "   fin, pain, main",
+          "",
+          "on = o nasal                             Tekan 3",
+          "   bon, maison, non",
+          "",
+          "un = e nasal dengan bibir agak bulat     Tekan 4",
+          "(banyak penutur menyamakannya dengan 'in')",
+          "   un, lundi, parfum",
+          "",
+          "ATURAN: n/m di akhir suku kata umumnya tidak",
+          "diucapkan, hanya membuat vokalnya nasal."
+        ],
+        "pronunciation_mappings": {
+          "1": "France. Enfant. Dans.",
+          "2": "Fin. Pain. Main.",
+          "3": "Bon. Maison. Non.",
+          "4": "Un. Lundi. Parfum."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "002",
+    "trigger_word": "père",
+    "trigger_card_number": 26,
+    "title": "PELAJARAN 2: MEMBACA KARTU",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "Setiap nomina Prancis tampil dengan kata",
+          "sandang yang berwarna sesuai gendernya.",
+          "Lihat warnanya, jangan menebak:",
+          "",
+          "le = maskulin (warna BIRU)               Tekan 1",
+          "   le nom, le pays, le métier",
+          "",
+          "la = feminin (warna MAGENTA)             Tekan 2",
+          "   la nationalité, la famille",
+          "",
+          "STRATEGI: jangan hafalkan nominanya saja.",
+          "Selalu hafalkan BERSAMA kata sandangnya",
+          "yang berwarna. Berkat warna itu, kamu",
+          "langsung tahu apakah itu le atau la."
+        ],
+        "pronunciation": "Leçon deux",
+        "pronunciation_mappings": {
+          "1": "le nom, le pays, le métier",
+          "2": "la nationalité, la famille"
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "ÉLISION: di depan bunyi vokal, le/la",
+          "kehilangan vokalnya dan menjadi l':",
+          "",
+          "le âge  →  l'âge                         Tekan 1",
+          "la adresse → l'adresse",
+          "",
+          "Warna gendernya tetap ada di balik",
+          "apostrof: l'âge tampil BIRU, l'adresse",
+          "tampil MAGENTA. Jadi, sekali lihat pun",
+          "kamu tetap tahu gendernya.",
+          "",
+          "Di catatan kartu: Pakai apostrof: l'âge.",
+          "Beberapa kata tetap memakai le/la utuh:",
+          "le héros, la honte (dibahas nanti:",
+          "beberapa kata yang diawali huruf h",
+          "menolak élision)."
+        ],
+        "pronunciation_mappings": {
+          "1": "l'âge, l'adresse"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "003",
+    "trigger_word": "copain",
+    "trigger_card_number": 42,
+    "title": "PELAJARAN 4: TU ATAU VOUS",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "Dalam bahasa Prancis ada DUA kata untuk 'kamu':",
+          "",
+          "TU = informal: teman, keluarga,          Tekan 1",
+          "anak-anak, orang seusiamu",
+          "   Tu es prêt ? (Kamu siap?)",
+          "",
+          "VOUS = formal (Anda) DAN jamak:          Tekan 2",
+          "orang tak dikenal, orang yang lebih tua,",
+          "urusan kerja, atau lebih dari satu orang",
+          "   Vous êtes prêt ? (Anda siap?)",
+          "",
+          "Kamu sudah memakai vous dalam 's'il vous",
+          "plaît', 'tolong' yang formal. Arti harfiahnya:",
+          "'jika Anda berkenan'.",
+          "",
+          "VOUS memakai bentuk verba yang sama seperti",
+          "untuk 'kalian': tak ada konjugasi baru yang",
+          "harus dipelajari, hanya penggunaan baru."
+        ],
+        "pronunciation": "Leçon trois",
+        "pronunciation_mappings": {
+          "1": "tu es prêt",
+          "2": "vous êtes prêt, s'il vous plaît"
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "KALAU RAGU, PAKAI VOUS:",
+          "",
+          "Memulai dengan vous selalu aman.         Tekan 1",
+          "Nanti kamu mungkin diajak beralih:",
+          "'On peut se tutoyer' (Kita bisa pakai tu)",
+          "",
+          "Sapa orang tak dikenal dengan sebutan:   Tekan 2",
+          "Bonjour, madame. / Bonjour, monsieur.",
+          "",
+          "Beralih dari tu ke vous di tengah obrolan",
+          "bisa terkesan dingin. Yang wajar itu dari",
+          "vous ke tu, dan biasanya ditawarkan lebih",
+          "dulu, tidak langsung dipakai."
+        ],
+        "pronunciation_mappings": {
+          "1": "on peut se tutoyer",
+          "2": "bonjour madame, bonjour monsieur"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "039",
+    "trigger_word": "enfant",
+    "trigger_card_number": 31,
+    "title": "PELAJARAN 3: KONSONAN",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "KONSONAN yang perlu kamu perhatikan:",
+          "",
+          "h = TIDAK PERNAH diucapkan               Tekan 1",
+          "   habiter, homme, heure",
+          "",
+          "c di depan e/i/y = s pada 'satu'         Tekan 2",
+          "   ici, cinéma, merci",
+          "c di depan a/o/u = k pada 'kaki'         Tekan 3",
+          "   café, comme, cousin",
+          "ç = selalu s, apa pun vokalnya           Tekan 4",
+          "   ça, français, garçon",
+          "",
+          "g di depan e/i/y = sy yang bersuara      Tekan 5",
+          "   âge, manger, gilet",
+          "g di depan a/o/u = g pada 'gigi'         Tekan 6",
+          "   gauche, gomme, légume",
+          "gn = ny pada 'nyanyi'                    Tekan 8",
+          "   montagne, gagner, ligne"
+        ],
+        "pronunciation_mappings": {
+          "1": "Habiter. Homme. Heure.",
+          "2": "Ici. Cinéma. Merci.",
+          "3": "Café. Comme. Cousin.",
+          "4": "Ça. Français. Garçon.",
+          "5": "Âge. Manger. Gilet.",
+          "6": "Gauche. Gomme. Légume.",
+          "8": "Montagne. Gagner. Ligne."
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "KONSONAN AKHIR YANG BISU: kebanyakan",
+          "konsonan di akhir kata TIDAK diucapkan:",
+          "",
+          "trop, beaucoup, nez, gros                Tekan 1",
+          "(p, p, z, s di akhir = bisu)",
+          "",
+          "KECUALI huruf 'CaReFuL' (kata Inggris),  Tekan 2",
+          "yang biasanya DIUCAPKAN di akhir kata:",
+          "c, r, f, l → avec, professeur, chef,",
+          "animal",
+          "",
+          "TEKANAN: selalu jatuh pada suku kata",
+          "TERAKHIR dari kata atau kelompok kata.",
+          "Satu aturan sederhana untuk semua kata.",
+          "",
+          "Dua bunyi lain ada pelajarannya sendiri nanti:",
+          "ÉLISION (l'ami) dan LIAISON (les amis), pada",
+          "kartu yang memerlukannya."
+        ],
+        "pronunciation_mappings": {
+          "1": "Trop. Beaucoup. Nez. Gros.",
+          "2": "Avec. Professeur. Chef. Animal."
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "040",
+    "trigger_word": "être",
+    "trigger_card_number": 76,
+    "title": "PELAJARAN 5: 4 VERBA UTAMA",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "4 VERBA UTAMA: tak beraturan dan selalu",
+          "dipakai. Hafalkan sampai di luar kepala:",
+          "",
+          "ÊTRE (adalah, berada):                   Tekan 1",
+          "suis, es, est, sommes, êtes, sont",
+          "",
+          "AVOIR (mempunyai):                       Tekan 2",
+          "ai, as, a, avons, avez, ont",
+          "",
+          "ALLER (pergi):                           Tekan 3",
+          "vais, vas, va, allons, allez, vont",
+          "",
+          "FAIRE (melakukan, membuat):              Tekan 4",
+          "fais, fais, fait, faisons, faites, font",
+          "",
+          "Nanti être, avoir, dan aller juga membentuk",
+          "kala lain (futur proche, passé composé).",
+          "Jadi, kuasai keempatnya sekarang."
+        ],
+        "pronunciation_mappings": {
+          "1": "suis, es, est, sommes, êtes, sont",
+          "2": "ai, as, a, avons, avez, ont",
+          "3": "vais, vas, va, allons, allez, vont",
+          "4": "fais, fais, fait, faisons, faites, font"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "004",
+    "trigger_word": "regarder",
+    "trigger_card_number": 89,
+    "title": "PELAJARAN 6: KALA KINI",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "Verba Prancis terbagi dalam 3 keluarga:",
+          "-ER (parler)  -IR (finir)  -RE (vendre)",
+          "",
+          "-ER keluarga terbesar: kebanyakan verba baru",
+          "berakhiran -ER. Buang -er, lalu tambahkan:",
+          "",
+          "je parle            = aku berbicara      Tekan 1",
+          "tu parles           = kamu berbicara",
+          "il/elle parle       = dia berbicara",
+          "nous parlons        = kami/kita berbicara",
+          "vous parlez         = Anda/kalian berbicara",
+          "ils/elles parlent   = mereka berbicara",
+          "",
+          "parle/parles/parle/parlent BUNYINYA sama.",
+          "Hanya nous dan vous yang mengubah bunyinya.",
+          "Dengarkan akhirannya."
+        ],
+        "pronunciation": "Leçon quatre",
+        "pronunciation_mappings": {
+          "1": "je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent"
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "Verba -IR (finir = menyelesaikan):       Tekan 1",
+          "",
+          "je finis            = aku menyelesaikan",
+          "tu finis            = kamu menyelesaikan",
+          "il/elle finit       = dia menyelesaikan",
+          "nous finissons      = kami/kita menyelesaikan",
+          "vous finissez       = Anda/kalian menyelesaikan",
+          "ils/elles finissent = mereka menyelesaikan",
+          "",
+          "Verba -RE (vendre = menjual):            Tekan 2",
+          "",
+          "je vends            = aku menjual",
+          "tu vends            = kamu menjual",
+          "il/elle vend        = dia menjual",
+          "nous vendons        = kami/kita menjual",
+          "ils/elles vendent   = mereka menjual"
+        ],
+        "pronunciation_mappings": {
+          "1": "je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent",
+          "2": "je vends, tu vends, il vend, nous vendons, ils vendent"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "005",
+    "trigger_word": "essayer",
+    "trigger_card_number": 99,
+    "title": "PELAJARAN 7: NEGASI",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "NE...PAS terdiri atas dua kata yang MENGAPIT",
+          "verba, seperti roti lapis:",
+          "",
+          "Je ne parle pas.                         Tekan 1",
+          "(Aku tidak berbicara / sedang tidak berbicara.)",
+          "",
+          "Je ne suis pas prêt.                     Tekan 2",
+          "(Aku tidak siap.)",
+          "",
+          "Dalam ragam lisan yang santai, 'ne' sering",
+          "hilang: 'Je parle pas'. Namun, di Core selalu",
+          "tulis kedua bagiannya.",
+          "",
+          "Dengan infinitif, kedua bagian berdampingan",
+          "tepat di depan infinitif itu:            Tekan 3",
+          "Je préfère ne pas essayer.",
+          "(Aku lebih suka tidak mencoba.)"
+        ],
+        "pronunciation": "Leçon cinq",
+        "pronunciation_mappings": {
+          "1": "je ne parle pas",
+          "2": "je ne suis pas prêt",
+          "3": "je préfère ne pas essayer"
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "NEGASI LAIN juga mengapit verba: ne...___,",
+          "hanya kata keduanya yang berbeda:",
+          "",
+          "ne...plus = tidak lagi, sudah tidak      Tekan 1",
+          "   Je n'ai plus faim.",
+          "",
+          "ne...jamais = tidak pernah               Tekan 2",
+          "   Je ne mange jamais de viande.",
+          "",
+          "ne...rien = tidak ... apa-apa            Tekan 3",
+          "   Je ne vois rien.",
+          "",
+          "ne...personne = tidak ... siapa pun      Tekan 4",
+          "   Je ne connais personne ici.",
+          "",
+          "Perhatikan: ne menjadi n' di depan bunyi",
+          "vokal: n'ai, n'aime, n'est."
+        ],
+        "pronunciation_mappings": {
+          "1": "je n'ai plus faim",
+          "2": "je ne mange jamais de viande",
+          "3": "je ne vois rien",
+          "4": "je ne connais personne ici"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "006",
+    "trigger_word": "heure",
+    "trigger_card_number": 151,
+    "title": "PELAJARAN 8: IL Y A DAN JAM",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 2,
+        "content": [
+          "IL Y A = ada. Ungkapan ini tidak",
+          "berubah, baik untuk tunggal",
+          "maupun jamak:",
+          "",
+          "Il y a un problème.                      Tekan 1",
+          "(Ada masalah.)",
+          "Il y a des livres.                       Tekan 2",
+          "(Ada buku-buku.)",
+          "",
+          "PERTANYAAN: cukup naikkan nada di akhir,",
+          "atau tambahkan est-ce que:",
+          "Il y a un problème ?                     Tekan 3",
+          "(Ada masalah?)",
+          "",
+          "NEGATIF: seperti biasa, ne...pas mengapit",
+          "'y a', dan un menjadi de:",
+          "Il n'y a pas de problème.                Tekan 4",
+          "(Tidak ada masalah.)"
+        ],
+        "pronunciation": "Leçon six",
+        "pronunciation_mappings": {
+          "1": "il y a un problème",
+          "2": "il y a des livres",
+          "3": "il y a un problème ?",
+          "4": "il n'y a pas de problème"
+        }
+      },
+      {
+        "page": 2,
+        "total_pages": 2,
+        "content": [
+          "JAM disebut dengan il est + heure(s):",
+          "",
+          "Il est une heure.                        Tekan 1",
+          "(Sekarang pukul satu.)",
+          "Il est deux heures.                      Tekan 2",
+          "(Sekarang pukul dua.)",
+          "",
+          "'Une heure' itu tunggal, jadi tanpa -s.",
+          "Mulai dari deux heures, heure mendapat -s.",
+          "",
+          "Il est midi. / Il est minuit.            Tekan 3",
+          "(Sekarang tengah hari. / Sekarang tengah malam.)",
+          "",
+          "Il est deux heures dix.                  Tekan 4",
+          "(2.10)",
+          "Il est trois heures moins dix.           Tekan 5",
+          "(2.50)"
+        ],
+        "pronunciation_mappings": {
+          "1": "il est une heure",
+          "2": "il est deux heures",
+          "3": "il est midi, il est minuit",
+          "4": "il est deux heures dix",
+          "5": "il est trois heures moins dix"
+        }
+      }
+    ]
+  },
+  {
+    "lesson_id": "041",
+    "trigger_word": "été",
+    "trigger_card_number": 178,
+    "title": "PELAJARAN 9: LIAISON",
+    "header_color": "green",
+    "pages": [
+      {
+        "page": 1,
+        "total_pages": 1,
+        "content": [
+          "LIAISON (bunyi sambung): konsonan akhir yang",
+          "bisu berbunyi lagi di depan bunyi vokal:",
+          "",
+          "deux heures → deux_heures [z]            Tekan 1",
+          "trois heures → trois_heures [z]          Tekan 2",
+          "six heures → six_heures [z]              Tekan 3",
+          "dix heures → dix_heures [z]              Tekan 4",
+          "",
+          "Selain pada angka, aturannya sama:",
+          "",
+          "un an → un_an [n]                        Tekan 5",
+          "les amis → les_amis [z]                  Tekan 6",
+          "très utile → très_utile [z]              Tekan 8",
+          "",
+          "Pelajaran 12 membahas liaison secara lengkap."
+        ],
+        "pronunciation_mappings": {
+          "1": "deux heures",
+          "2": "trois heures",
+          "3": "six heures",
+          "4": "dix heures",
+          "5": "un an",
+          "6": "les amis",
+          "8": "très utile"
+        }
+      }
+    ]
+  }
+]
