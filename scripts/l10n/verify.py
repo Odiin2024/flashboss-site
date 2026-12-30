@@ -38,7 +38,7 @@ WHAT IT CHECKS, and why each one is here:
       surface of the site and a translator reaching for a familiar frame is
       exactly how one gets in.
 """
-import re, sys, pathlib, html as H
+import json, re, sys, pathlib, html as H
 from collections import Counter
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parents[1]))
@@ -127,6 +127,17 @@ def declared_number_changes(base, loc):
     return ns.get("NUMBERS_CHANGED", {}) or {}
 
 
+def kept_english(loc):
+    """Pages built by segments.py: a segment catalogued "=" is English on purpose (a sample
+    sentence, a book title), and Portuguese opens lines with its own article "A"."""
+    f = pathlib.Path(__file__).with_name("catalog") / f"{loc}.json"
+    if not f.exists():
+        return ""
+    return " ".join(H.unescape(re.sub(r"</?\d+/?>", "", v if t == "=" else t)) for v, t in
+                    json.loads(f.read_text(encoding="utf-8"))["text"].items()
+                    if t == "=" or loc == "pt" or "<1>" in t)
+
+
 def check(base, loc):
     ep, lp = ROOT / page_name(base, "en"), ROOT / page_name(base, loc)
     en, lo = ep.read_text(encoding="utf-8"), lp.read_text(encoding="utf-8")
@@ -147,12 +158,13 @@ def check(base, loc):
     if loc in BETA and 'class="beta-note"' not in lo:   # pt and id carry none, by rule
         bad.append("beta-translation notice absent")
 
+    kept = kept_english(loc)
     left = [x for x in text_lines(lo)
-            if len(x) > 3 and FUNC.search(without_product_names(x))]
+            if len(x) > 3 and x not in kept and FUNC.search(without_product_names(x))]
     if left:
         bad.append(f"{len(left)} lines still English, first: {left[0][:70]!r}")
     strand = [x for x in text_lines(lo)
-              if len(x) > 3 and STRANDED.match(without_product_names(x).lstrip())]
+              if len(x) > 3 and x not in kept and STRANDED.match(without_product_names(x).lstrip())]
     if strand:
         bad.append(f"{len(strand)} lines open with a stranded English article, "
                    f"first: {strand[0][:60]!r}")
@@ -176,7 +188,7 @@ def check(base, loc):
         if dl.get(n, 0) < c and n not in allowed:
             bad.append(f"number {n} appears {c}x in English, {dl.get(n,0)}x here")
     for pat, what in BANNED:
-        if pat.search(body):
+        if pat.search(body) and not pat.search(" ".join(text_lines(en))):   # about.html states levels itself
             bad.append(f"banned {what}: {pat.search(body).group(0)!r}")
     return bad
 

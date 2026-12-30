@@ -24,11 +24,11 @@
    ============================================================ */
 (function () {
   var AVAIL = {
-    'home':           ['de', 'es', 'ja', 'zh', 'ru', 'ar'],
-    'packs':          ['de', 'es', 'ja', 'zh', 'ru'],
-    'voices':         ['de', 'es', 'ja', 'zh', 'ru', 'ar'],
-    'about':          ['de', 'es', 'ja', 'zh', 'ru', 'ar'],
-    'resources':      ['de', 'es', 'ja', 'zh', 'ru'],
+    'home':           ['de', 'es', 'ja', 'zh', 'ru', 'ar', 'pt', 'id'],
+    'packs':          ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
+    'voices':         ['de', 'es', 'ja', 'zh', 'ru', 'ar', 'pt', 'id'],
+    'about':          ['de', 'es', 'ja', 'zh', 'ru', 'ar', 'pt', 'id'],
+    'resources':      ['de', 'es', 'ja', 'zh', 'ru', 'pt', 'id'],
     'wordlists':      ['de', 'es', 'ja', 'zh', 'ru', 'ar', 'pt', 'id'],
     'lessons':        ['de', 'es', 'ja', 'zh', 'ru', 'ar', 'pt', 'id'],
     'latin-roots':    ['de', 'es', 'ja', 'zh', 'ru'],
@@ -40,7 +40,7 @@
     'spanish':        ['de', 'es', 'ja', 'zh', 'ru'],
     'italian':        ['de', 'es', 'ja', 'zh', 'ru'],
     'esperanto':      ['de', 'es', 'ja', 'zh', 'ru'],
-    'index':          ['de', 'es', 'ja', 'zh', 'ru', 'ar'],
+    'index':          ['de', 'es', 'ja', 'zh', 'ru', 'ar', 'pt', 'id'],
     'greek-roots':    ['de', 'es', 'ja', 'zh', 'ru'],
     'english':        ['de', 'es', 'ja', 'zh', 'ru'],
     'affiliate':      ['de', 'es', 'ja', 'zh', 'ru'],

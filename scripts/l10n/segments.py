@@ -35,7 +35,7 @@ PAGES = ["wordlists", "lessons", "index", "home", "packs", "voices", "about", "r
 INLINE = {"a", "b", "i", "em", "strong", "span", "br", "code", "small", "sup", "sub", "u",
           "abbr", "wbr", "kbd", "cite", "q", "mark", "s"}
 VOID = {"br", "wbr", "img", "meta", "link", "input", "hr", "source"}
-HOLES = re.compile(r'<!--.*?-->|<script\b.*?</script>|<style\b.*?</style>|<nav\b.*?</nav>'
+HOLES = re.compile(r'<!--.*?-->|<script\b.*?</script>|<style\b.*?</style>|<nav\b[^>]*fbnav[^>]*>.*?</nav>'
                    r'|<div class="lang-switch">.*?</ul>\s*</div>|<title>.*?</title>', re.S | re.I)
 TAG = re.compile(r'<(/?)([a-zA-Z][a-zA-Z0-9]*)[^>]*?(/?)>', re.S)
 ATTR = re.compile(r'\b(alt|aria-label|placeholder|title)="([^"]*)"')
