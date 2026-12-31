@@ -25,3 +25,5 @@
    - parts/02_contents.html: h1 "What this manual is for" -> "Overview"; "If you read only three pages" -> "Useful Pages"; the four page names stand in single quote marks, each with its page number (span.ref to five, study, rate, keys).
    - parts/03_five.html: h1 "Five things, and you can play" -> "Five things to know", with id="five"; the whole "False keystrokes of note" box is removed.
    - The h1 of the other three pages must keep the ids study, rate, keys.
+
+**2026-12-31:** all of the above is now in the six older translations (de, es, ja, ru, ar, zh); pt and id were written from this English. Still open in the six: seven pictures show the menus from before January (`opt_<lc>/`: A/01, A/03, A/06, A/45, C/02, D/10, m03_sanctum). When C/02 is retaken, add the caption "The bar under a game shows how many of its words you have reviewed." (translations ready in the kit, `upd/<lc>.txt`, line #CAP).

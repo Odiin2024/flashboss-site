@@ -94,6 +94,8 @@ footer .div{opacity:.4; margin:0 8px;}
     <li data-lang="zh"><a href="FlashBoss_Player_Manual_ZH.pdf" hreflang="zh" type="application/pdf"><span class="name" lang="zh-Hans">简体中文</span><span class="meta">PDF · 9.9 MB</span></a></li>
     <li data-lang="ru"><a href="FlashBoss_Player_Manual_RU.pdf" hreflang="ru" type="application/pdf"><span class="name" lang="ru">Русский</span><span class="meta">PDF · 8.5 MB</span></a></li>
     <li data-lang="ar"><a href="FlashBoss_Player_Manual_AR.pdf" hreflang="ar" type="application/pdf"><span class="name" lang="ar" dir="rtl">العربية</span><span class="meta">PDF · 8.5 MB</span></a></li>
+    <li data-lang="pt"><a href="FlashBoss_Player_Manual_PT.pdf" hreflang="pt" type="application/pdf"><span class="name" lang="pt-BR">Português (Brasil)</span><span class="meta">PDF · 7.7 MB</span></a></li>
+    <li data-lang="id"><a href="FlashBoss_Player_Manual_ID.pdf" hreflang="id" type="application/pdf"><span class="name" lang="id">Bahasa Indonesia</span><span class="meta">PDF · 7.7 MB</span></a></li>
   </ul>
   <p class="note">The illustrated web manual is being rebuilt.</p>
 </main>
@@ -108,7 +110,7 @@ footer .div{opacity:.4; margin:0 8px;}
 // Reader's language first: #de etc. from a voices twin, else the browser's language.
 (function(){
   var list = document.getElementById('pdfs'); if(!list) return;
-  var codes = ['en','de','es','ja','zh','ru','ar'];
+  var codes = ['en','de','es','ja','zh','ru','ar','pt','id'];
   var want = (location.hash || '').slice(1).toLowerCase();
   if(codes.indexOf(want) < 0){
     want = '';

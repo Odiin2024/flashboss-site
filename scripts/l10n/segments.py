@@ -217,6 +217,9 @@ def build(page, loc):
         elif en in cat["js"].get(page, {}):
             raise SystemExit(f"{page}.{loc}: script string not found any more: {en[:90]}")
     out = L.build(page, loc, {}, title, description, src=s)
+    pdf = f"FlashBoss_Player_Manual_{loc.upper()}.pdf"          # the manual in the page's own language
+    if (ROOT / "manual" / pdf).exists():
+        out = out.replace("FlashBoss_Player_Manual_EN.pdf", pdf)
     (ROOT / L.page_name(page, loc)).write_text(out, encoding="utf-8")
     print(f"  wrote {L.page_name(page, loc)}  ({len(out):,} bytes)")
     return True
