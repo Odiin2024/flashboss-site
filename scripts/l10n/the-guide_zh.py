@@ -182,8 +182,8 @@ STRINGS = {
  "The <b>2024 revision</b>, built from the System Reference Document 5.2. Conditions, spells, species and stat blocks were revised between the 2014 rules and these, so if your table runs the older edition some of these cards will drill you on numbers you do not use. Check which one your table plays before you buy.":
    "<b>2024年修订版</b>，依据 System Reference Document 5.2 构建。状态、法术、物种与属性块在 2014年规则和这一版之间经过修订，所以如果你那桌跑的是旧版，其中一些卡片会让你去练你用不到的数字。买之前先确认你那桌玩的是哪一版。",
  "<summary>Do I need the base game?</summary>": "<summary>我需要基础游戏吗？</summary>",
- 'Yes. The Guide is DLC for FlashBoss, so you need the base game as well. On Windows 10 you also need <a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows Terminal</a>, a free download from the Microsoft Store.':
-   '需要。The Guide 是 FlashBoss 的 DLC，所以你还需要基础游戏。在 Windows 10 上你还需要 <a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows Terminal</a>，可以从 Microsoft Store 免费下载。',
+ 'Yes. The Guide is DLC for FlashBoss, so you need the base game as well.':
+   '需要。The Guide 是 FlashBoss 的 DLC，所以你还需要基础游戏。',
  "<summary>I am a player, not a game master. Is it for me?</summary>":
    "<summary>我是玩家，不是游戏主持人。这适合我吗？</summary>",
  "It is built for the person running the table, and that is where it pays most. A player who wants to stop asking what a condition does, or who is about to run their first game, gets the same cards — the tiers just matter less in that order.":

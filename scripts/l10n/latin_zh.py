@@ -349,8 +349,8 @@ mālum 的 ā 是长音，指的是苹果。</span>''',
    "古典读音——凯撒时代罗马的复原读音，课程与语音都是如此：c 与 g 始终读硬音，v 读作英语的 w，<i>Caesar</i> 读得像德语的 <i>Kaiser</i>。教会读音的语音另有计划，而真正的教会拉丁语自成一条分支，不是这门课程里的一个选项。",
 
  ">Do I need anything else to play it?<": ">游玩还需要别的什么吗？<",
- """Yes. Latin Core is a DLC for the FlashBoss base game, so you need the base game as well. Latin Pareto requires Core — the packs build on each other in order. Everything else — the lessons, the audio, the boss fights — is inside the pack. On Windows 10 you also need <a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows Terminal</a> — a free, secure download from the Microsoft Store.""":
-   """需要。Latin Core 是 FlashBoss 基础游戏的 DLC，所以你还需要基础游戏。Latin Pareto 需要 Core——这些卡包按顺序层层相叠。其余的一切——课程、语音、Boss 战——都在卡包里面。在 Windows 10 上，你还需要 <a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows Terminal</a>——可以从 Microsoft Store 免费、安全地下载。""",
+ """Yes. Latin Core is a DLC for the FlashBoss base game, so you need the base game as well. Latin Pareto requires Core — the packs build on each other in order. Everything else — the lessons, the audio, the boss fights — is inside the pack.""":
+   """需要。Latin Core 是 FlashBoss 基础游戏的 DLC，所以你还需要基础游戏。Latin Pareto 需要 Core——这些卡包按顺序层层相叠。其余的一切——课程、语音、Boss 战——都在卡包里面。""",
 
  ">Is the Latin real, or written for the course?<": ">这些拉丁语是真的，还是为课程写的？<",
  "Both, in a stated order. Tiers 1 to 3 are constructed to the grammar you have been taught — no real author writes at that ceiling, and the cards claim none. Caesar enters at Tier 4, lightly trimmed. From Tier 8 on, almost every sentence is an author's own unaltered words. Across the two packs 1,052 of 2,000 sentences carry a citation and 813 of those are unadapted.":

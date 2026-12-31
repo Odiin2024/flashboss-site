@@ -181,8 +181,8 @@ STRINGS = {
  "The <b>2024 revision</b>, built from the System Reference Document 5.2. Conditions, spells, species and stat blocks were revised between the 2014 rules and these, so if your table runs the older edition some of these cards will drill you on numbers you do not use. Check which one your table plays before you buy.":
    "La <b>revisión de 2024</b>, basada en el System Reference Document 5.2. Los estados, los hechizos, las especies y los bloques de estadísticas se revisaron entre las reglas de 2014 y estas, así que si tu mesa juega la edición anterior algunas de estas tarjetas te entrenarán con números que no usas. Comprueba cuál juega tu mesa antes de comprar.",
  "<summary>Do I need the base game?</summary>": "<summary>¿Necesito el juego base?</summary>",
- 'Yes. The Guide is DLC for FlashBoss, so you need the base game as well. On Windows 10 you also need <a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows Terminal</a>, a free download from the Microsoft Store.':
-   'Sí. The Guide es DLC de FlashBoss, así que también necesitas el juego base. En Windows 10 necesitas además <a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows Terminal</a>, una descarga gratuita de la Microsoft Store.',
+ 'Yes. The Guide is DLC for FlashBoss, so you need the base game as well.':
+   'Sí. The Guide es DLC de FlashBoss, así que también necesitas el juego base.',
  "<summary>I am a player, not a game master. Is it for me?</summary>":
    "<summary>Soy jugador, no director de juego. ¿Es para mí?</summary>",
  "It is built for the person running the table, and that is where it pays most. A player who wants to stop asking what a condition does, or who is about to run their first game, gets the same cards — the tiers just matter less in that order.":

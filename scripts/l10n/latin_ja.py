@@ -326,8 +326,8 @@ mālumは長いāで、りんごのこと。</span>''',
    "古典式 — カエサルのローマの復元発音です。レッスンでも音声でも同じで、cとgはつねに硬音、vは英語のwのように、<i>Caesar</i>はドイツ語の<i>Kaiser</i>のように読みます。教会式の音声は別に計画していますし、教会ラテン語そのものは、このコース内の選択肢ではなく独立した枝です。",
 
  ">Do I need anything else to play it?<": ">遊ぶのに他に必要なものはありますか?<",
- """Yes. Latin Core is a DLC for the FlashBoss base game, so you need the base game as well. Latin Pareto requires Core — the packs build on each other in order. Everything else — the lessons, the audio, the boss fights — is inside the pack. On Windows 10 you also need <a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows Terminal</a> — a free, secure download from the Microsoft Store.""":
-   """はい。Latin CoreはFlashBoss基本ゲームのDLCなので、基本ゲームも必要です。Latin ParetoはCoreを前提とします — パックは順に積み上がります。それ以外 — レッスン、音声、ボス戦 — はすべてパックの中に入っています。Windows 10では<a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows Terminal</a>も必要です — Microsoft Storeから無料・安全にダウンロードできます。""",
+ """Yes. Latin Core is a DLC for the FlashBoss base game, so you need the base game as well. Latin Pareto requires Core — the packs build on each other in order. Everything else — the lessons, the audio, the boss fights — is inside the pack.""":
+   """はい。Latin CoreはFlashBoss基本ゲームのDLCなので、基本ゲームも必要です。Latin ParetoはCoreを前提とします — パックは順に積み上がります。それ以外 — レッスン、音声、ボス戦 — はすべてパックの中に入っています。""",
 
  ">Is the Latin real, or written for the course?<": ">ラテン語は本物ですか、それともコースのために書かれたものですか?<",
  "Both, in a stated order. Tiers 1 to 3 are constructed to the grammar you have been taught — no real author writes at that ceiling, and the cards claim none. Caesar enters at Tier 4, lightly trimmed. From Tier 8 on, almost every sentence is an author's own unaltered words. Across the two packs 1,052 of 2,000 sentences carry a citation and 813 of those are unadapted.":

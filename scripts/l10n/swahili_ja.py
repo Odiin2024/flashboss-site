@@ -202,8 +202,8 @@ STRINGS = {
  "Questions": "質問",
  "Before you buy": "買う前に",
  "<summary>Do I need the base game?</summary>": "<summary>基本ゲームは必要ですか？</summary>",
- 'Yes. Swahili Core is DLC for FlashBoss, so you need the base game as well. Everything else — the lessons, the audio, the drills, the boss fights — is inside the pack. On Windows 10 you also need <a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows Terminal</a>, a free download from the Microsoft Store.':
-   'はい。Swahili CoreはFlashBossのDLCなので、基本ゲームも必要です。それ以外 — レッスン、音声、ドリル、ボス戦 — はすべてパックの中に入っています。Windows 10では<a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows Terminal</a>も必要です。Microsoft Storeから無料でダウンロードできます。',
+ 'Yes. Swahili Core is DLC for FlashBoss, so you need the base game as well. Everything else — the lessons, the audio, the drills, the boss fights — is inside the pack.':
+   'はい。Swahili CoreはFlashBossのDLCなので、基本ゲームも必要です。それ以外 — レッスン、音声、ドリル、ボス戦 — はすべてパックの中に入っています。',
  "<summary>Can I study it in my own language?</summary>":
    "<summary>自分の言語で学べますか？</summary>",
  "Fully. Every card carries its translation, its example translation and its study notes in <b>German, Japanese, Russian, Simplified Chinese and Spanish</b> as well as English, with no gaps, and all 20 reference lessons carry the same six. The game's own interface speaks them too.":
