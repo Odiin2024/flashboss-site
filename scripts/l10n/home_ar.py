@@ -25,9 +25,7 @@ STRINGS = {
  ">steam<": ">Steam<",
 
  # ---- the announcement strip ----
- '<a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows&nbsp;Terminal</a> required for Windows&nbsp;10':
-   'يلزم <a href="https://apps.microsoft.com/detail/9n0dx20hk701" target="_blank" rel="noopener">Windows&nbsp;Terminal</a> على Windows&nbsp;10',
- " &mdash; Available on Steam &mdash; ": " &mdash; متاحة على Steam&rlm; &mdash; ",  # RLM: keeps Steam out of the Windows/Mac/Linux run
+ "Available on Steam &mdash; ": "متاحة على Steam&rlm; &mdash; ",  # RLM: keeps Steam out of the Windows/Mac/Linux run
 
  # ---- hero ----
  # the brand + its terminal cursor read left to right; RTL_CSS keeps it on the right edge
