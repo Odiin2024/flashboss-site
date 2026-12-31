@@ -20,3 +20,8 @@
 4. parts/30_extras.html, the "Three similar names" box named only two screens: now "Two similar names" ... "the only one of the two that feeds the streak".
 
 5. parts/60_keys.html (page 20): Ctrl+P and Ctrl+E were one row; now two rows ("Text to speech" / "Esperanto word analyser").
+
+6. January 2027 round (Odiin), pages 2 and 3. Items 1 and 2 above no longer apply: the box is gone.
+   - parts/02_contents.html: h1 "What this manual is for" -> "Overview"; "If you read only three pages" -> "Useful Pages"; the four page names stand in single quote marks, each with its page number (span.ref to five, study, rate, keys).
+   - parts/03_five.html: h1 "Five things, and you can play" -> "Five things to know", with id="five"; the whole "False keystrokes of note" box is removed.
+   - The h1 of the other three pages must keep the ids study, rate, keys.
